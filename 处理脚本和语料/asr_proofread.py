@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""
+宁波口音佛教讲经 ASR 自动校对工具 v1.0
+
+用法：
+    python3 asr_proofread.py <input.txt> [output.txt]
+    python3 asr_proofread.py <input.txt> --report   # 仅生成校对报告，不修改
+
+依赖：
+    宁波口音佛教讲经_ASR词典.json （需与本脚本在同一目录）
+
+工作流：
+    Step 1: 按 priority 从高到低，逐条全局替换
+    Step 2: 输出修订版 + 校对报告（哪些规则触发、各触发几次）
+    Step 3: 高风险规则（带 warning 字段）单独列出，提示人工复核
+"""
+import json
+import sys
+import os
+import re
+from collections import defaultdict
+
+
+def load_dict(dict_path):
+    with open(dict_path, 'r', encoding='utf-8') as f:
+        return json.load(f)
+
+
+def apply_rules(text, rules):
+    """
+    按优先级排序后逐条替换。
+    返回：(修订文本, 触发统计 {rule_idx: count}, 触发顺序列表)
+    """
+    sorted_rules = sorted(enumerate(rules), key=lambda x: -x[1]['priority'])
+    stats = defaultdict(int)
+    triggered_warnings = []
+
+    for idx, rule in sorted_rules:
+        # 跳过 "_" 标记的"仅记录"条目
+        if rule.get('_'):
+            continue
+        if rule['from'] == rule['to']:
+            continue
+        # 计数 + 替换
+        count = text.count(rule['from'])
+        if count > 0:
+            text = text.replace(rule['from'], rule['to'])
+            stats[idx] = count
+            if rule.get('warning'):
+                triggered_warnings.append((rule, count))
+
+    return text, stats, triggered_warnings, sorted_rules
+
+
+def make_report(stats, sorted_rules, warnings, total_chars):
+    """生成 Markdown 校对报告"""
+    lines = [
+        "# ASR 校对报告",
+        "",
+        f"- 总字数：{total_chars}",
+        f"- 触发规则数：{len(stats)} / {sum(1 for _, r in sorted_rules if not r.get('_'))} 条可用规则",
+        f"- 总替换次数：{sum(stats.values())}",
+        "",
+        "## 一、触发的规则（按优先级）",
+        "",
+        "| 优先级 | 类别 | ASR | 修订为 | 次数 |",
+        "|---|---|---|---|---|",
+    ]
+    for idx, rule in sorted_rules:
+        if idx in stats:
+            lines.append(
+                f"| P{rule['priority']} | {rule['category']} | `{rule['from']}` | `{rule['to']}` | {stats[idx]} |"
+            )
+
+    if warnings:
+        lines += [
+            "",
+            "## 二、⚠️ 高风险规则触发（需人工复核）",
+            "",
+            "以下规则带有 `warning` 字段（可能误伤、需视上下文），请逐条核对：",
+            "",
+            "| ASR | 修订为 | 触发次数 | 风险说明 |",
+            "|---|---|---|---|",
+        ]
+        for rule, cnt in warnings:
+            lines.append(
+                f"| `{rule['from']}` | `{rule['to']}` | {cnt} | {rule['warning']} |"
+            )
+
+    lines += [
+        "",
+        "## 三、修订后建议人工复核的语境",
+        "",
+        "- 经文引用段落（《金刚经》/《华严经》/《楞严经》/《六祖坛经》/《心王铭》）按原典字字回填",
+        "- 史实细节（朝代、年号、人物关系）核对",
+        "- 同音异字（如本心/本性、自心/自性）按讲者用语统一",
+        "- 标点：ASR 通常不会自动加问号、引号、冒号，需人工补充",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def main():
+    if len(sys.argv) < 2 or '-h' in sys.argv or '--help' in sys.argv:
+        print(__doc__)
+        sys.exit(0)
+
+    input_path = sys.argv[1]
+    report_only = '--report' in sys.argv
+
+    if not os.path.exists(input_path):
+        print(f"✗ 找不到输入文件：{input_path}", file=sys.stderr)
+        sys.exit(1)
+
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    dict_path = os.path.join(script_dir, '宁波口音佛教讲经_ASR词典.json')
+    if not os.path.exists(dict_path):
+        print(f"✗ 找不到词典：{dict_path}", file=sys.stderr)
+        sys.exit(1)
+
+    # 读取
+    with open(input_path, 'r', encoding='utf-8') as f:
+        original = f.read()
+    dictionary = load_dict(dict_path)
+
+    print(f"→ 词典版本：{dictionary['meta']['version']}（{dictionary['meta']['date']}）")
+    print(f"→ 词典条数：{dictionary['meta']['total_entries']}")
+    print(f"→ 输入文件：{input_path}  ({len(original)} 字)")
+    print(f"→ 开始替换...\n")
+
+    # 应用
+    revised, stats, warnings, sorted_rules = apply_rules(original, dictionary['rules'])
+
+    # 报告
+    report = make_report(stats, sorted_rules, warnings, len(original))
+
+    # 输出
+    base, _ = os.path.splitext(input_path)
+    report_path = base + '_校对报告.md'
+    with open(report_path, 'w', encoding='utf-8') as f:
+        f.write(report)
+    print(f"✓ 校对报告：{report_path}")
+
+    if not report_only:
+        if len(sys.argv) >= 3 and not sys.argv[2].startswith('--'):
+            output_path = sys.argv[2]
+        else:
+            output_path = base + '_修订版.txt'
+        with open(output_path, 'w', encoding='utf-8') as f:
+            f.write(revised)
+        print(f"✓ 修订文本：{output_path}")
+        print(f"\n总替换：{sum(stats.values())} 次")
+        print(f"触发规则：{len(stats)} 条")
+        if warnings:
+            print(f"⚠️  高风险触发：{len(warnings)} 条，请查阅报告人工复核")
+    else:
+        print(f"\n（仅生成报告模式）总替换：{sum(stats.values())} 次")
+
+
+if __name__ == '__main__':
+    main()

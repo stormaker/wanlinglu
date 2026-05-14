@@ -1,0 +1,5840 @@
+{
+  "meta": {
+    "version": "4.0",
+    "date": "2026-05-14",
+    "source": "黄檗祖师《宛陵录》第 1、2 讲 ASR 错误归纳",
+    "language": "zh-CN",
+    "accent": "宁波/浙东口音",
+    "domain": "佛教讲经 / 禅宗",
+    "usage": "按 priority 字段从高到低顺序做全局替换；同优先级内顺序无关",
+    "total_entries": 857,
+    "changelog": [
+      {
+        "version": "1.0",
+        "date": "2026-05-12",
+        "note": "首版，224 条"
+      },
+      {
+        "version": "1.1",
+        "date": "2026-05-12",
+        "note": "冒烟修补，新增 57 条"
+      },
+      {
+        "version": "2.0",
+        "date": "2026-05-13",
+        "note": "基于第 1-3 讲全量差异分析，自动归并 90 条新规则（含上下文权重）。总规则数 371。引入 n-gram 回归分析与音变规律分类。"
+      },
+      {
+        "version": "2.1",
+        "date": "2026-05-13",
+        "note": "L3 暴露的长块错位手工补条 — 新增 154 条（含 慧可/梁武帝/月球安心/觅心了不可得 等公案专名）"
+      },
+      {
+        "version": "2.2",
+        "date": "2026-05-13",
+        "note": "修复误伤规则：删除\"这是→即使、一个→的、了吗→么、就是→祖、主→祖\" 这些被自动归并错误地变成通用规则的条目；改为精确的上下文短语规则"
+      },
+      {
+        "version": "3.0",
+        "date": "2026-05-13",
+        "note": "L4 暴露的全部错误模式回流入库 — 新增 245 条（含维摩诘/业识/凡圣净垢/方便勤庄严/万法尽由心变/千品万类/同一心体 等核心句）"
+      },
+      {
+        "version": "4.0",
+        "date": "2026-05-14",
+        "note": "L5《宛陵录》全量回流 — 新增 89 条。覆盖：三十二相/佛性众生性/唯此一乘道/无边身菩萨 四段底本；无边身菩萨 12 变体；示现/随形好/黄叶止啼/绝妙绝待/阿僧祇劫 等术语；认贼为子/见境即转/枷锁/断常/了了 等高价值短语。"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "繁琐有限皆是虚妄",
+      "to": "凡所有相，皆是虚妄",
+      "source": "金刚经"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "法如法语，走法上应舍，何况非法",
+      "to": "法，如筏喻者，法尚应舍，何况非法",
+      "source": "金刚经"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "一切诸法皆如坏话",
+      "to": "一切诸法皆如幻化",
+      "source": "华严经"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "说是一物及不重",
+      "to": "说是一物即不中",
+      "source": "禅宗常语"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "灭在路边",
+      "to": "密在汝边",
+      "source": "六祖坛经"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "决定不求，决定不早",
+      "to": "决定不求，决定不着",
+      "source": "傅大士心王铭"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不见一法即如来，方得名为观自在",
+      "to": "不见一法即如来，方得名为观自在",
+      "source": "永嘉证道歌（已正确，仅记录）"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不用求真，未续实践",
+      "to": "不用求真，唯须息见",
+      "source": "三祖信心铭"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "其在……皆具如来智慧德相",
+      "to": "奇哉！一切众生皆具如来智慧德相",
+      "source": "释迦成道语"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "但以妄想执着而不能正的",
+      "to": "皆因妄想执着而不能证得",
+      "source": "释迦成道语"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "言说这是话",
+      "to": "言说只是化童蒙耳",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "为所因缘造作",
+      "to": "为属因缘造作故",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "袭击望见",
+      "to": "息机忘见"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "学历望远",
+      "to": "息虑忘缘"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "习礼望远",
+      "to": "息虑忘缘"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "西里望远",
+      "to": "息虑忘缘"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "与念理念",
+      "to": "于念离念"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "止泻心悸",
+      "to": "止息心机"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "卸掉机芯",
+      "to": "息掉机心"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "一泻下来",
+      "to": "一息下来"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "起心接触动念即怪",
+      "to": "起心动念即乖"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "皆明是佛",
+      "to": "即名为佛"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "这个当下洁明之佛",
+      "to": "当下即名为佛"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "本质剧种",
+      "to": "本自具足"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "本付就在",
+      "to": "本自具足"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "不识本心，学法无益",
+      "to": "不识本心，学法无益",
+      "_": "已正确，仅记录"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "心如木石",
+      "to": "心如木石"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "头上安头",
+      "to": "头上安头"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "晚零落",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "晚林落",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "万林路",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "我联络",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "万灵路",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "网联络",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "瓦林洛",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "中零落",
+      "to": "钟陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "菌中零落",
+      "to": "钟陵录"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "创新发药",
+      "to": "传心法要"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "喘心发药",
+      "to": "传心法要"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "王柏山断机蚕丝喘心发药",
+      "to": "黄檗山断际禅师传心法要"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "大长今 第48次",
+      "to": "大正藏 第48册"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "大长今",
+      "to": "大正藏"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "新文明",
+      "to": "心王铭"
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "正道歌",
+      "to": "证道歌"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "黄博主时",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主时",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主持",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王波主持",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王伯祖师",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "黄博主",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "黄渤西人祖师",
+      "to": "黄檗希运祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博熙云祖师",
+      "to": "黄檗希运祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博希芸主持",
+      "to": "黄檗希运祖师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "灵祭彦奕璇禅师",
+      "to": "临济义玄禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "零基础是",
+      "to": "临济禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "林继宗",
+      "to": "临济宗"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "林继忠",
+      "to": "临济宗"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "山竹侦探大师",
+      "to": "三祖僧璨大师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "赵州才是",
+      "to": "赵州禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "赵州差事",
+      "to": "赵州禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "赵寿禅师",
+      "to": "赵州禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "赵州财师",
+      "to": "赵州禅师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "追马祖大师马马祖道一大师",
+      "to": "马祖道一大师"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "马祖道一大师",
+      "to": "马祖道一大师",
+      "_": "正确，仅记录"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "刘柱",
+      "to": "六祖"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "惠民上奏",
+      "to": "惠明上座"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "傅大师",
+      "to": "傅大士",
+      "_": "需视上下文"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培修居士",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "裴秀居士",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "裴湘居士",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培修律师",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培训居士",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培训就是",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "裴秀菊时",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "裴秀句时",
+      "to": "裴休居士"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "唐玄宗",
+      "to": "唐宣宗",
+      "warning": "史实校对：会昌灭佛后继位者是宣宗，非玄宗"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "六度外行",
+      "to": "六度万行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "六度外形",
+      "to": "六度万行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "六度弯横",
+      "to": "六度万行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "流毒外形",
+      "to": "六度万行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "六度万行",
+      "to": "六度万行",
+      "_": "正确"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "菠萝蜜",
+      "to": "波罗蜜"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "冷如菠萝蜜",
+      "to": "忍辱波罗蜜"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "智慧部落面",
+      "to": "智慧波罗蜜"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "冷如泪度你",
+      "to": "忍辱来度你"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "智慧有多年",
+      "to": "智慧来度你"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "佛就是不是来度你",
+      "to": "佛就说布施来度你"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "五架行",
+      "to": "五加行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "办十万个大头",
+      "to": "拜十万个大头"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "经营众生",
+      "to": "接引众生"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "揭银众生",
+      "to": "接引众生"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "经营修行",
+      "to": "接应修行"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "王爷之弟",
+      "to": "黄叶止啼"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "治疗过后的法",
+      "to": "这条过河的筏"
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "化门接物度生边事",
+      "to": "化门接物度生边事",
+      "_": "正确，仅记录"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "失地事故圣地",
+      "to": "十地四果圣位"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "事故阿罗汉",
+      "to": "四果阿罗汉"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "借此果味",
+      "to": "阶位果位"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "三大阿僧几节",
+      "to": "三大阿僧祇劫"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "涉世横沙劫",
+      "to": "设使恒沙劫"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "十四横杀",
+      "to": "设使恒沙劫"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "恒沙节",
+      "to": "恒沙劫"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "无二亦无三",
+      "to": "无二亦无三",
+      "_": "正确"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "了无交手",
+      "to": "了无交涉"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "佛中法生",
+      "to": "佛真法身"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "丈六金身的抱生活",
+      "to": "佛真法身不是报身佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "抱生活",
+      "to": "报身佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "化生活",
+      "to": "化身佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "真儒佛",
+      "to": "真如佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "真如佛塔",
+      "to": "真如佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "中佛",
+      "to": "真佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "报化非中佛",
+      "to": "报化非真佛"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "紫摩今生",
+      "to": "紫磨金身"
+    },
+    {
+      "priority": 75,
+      "category": "三身佛",
+      "from": "八十中谁心好",
+      "to": "八十种随形好"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "至心",
+      "to": "自心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "之心",
+      "to": "自心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "见信",
+      "to": "见性"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "见信觉悟",
+      "to": "见性觉悟"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "石油的心",
+      "to": "实有的心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "二元的队列",
+      "to": "二元对立"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "1200元的对立",
+      "to": "二元对立"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "人与蛇的一个对立",
+      "to": "能所对立"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "比我能所",
+      "to": "彼我能所"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "身心动念",
+      "to": "生心动念"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "佛形",
+      "to": "佛心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "服刑",
+      "to": "佛心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "记名是服刑",
+      "to": "即名是佛心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "即名为五星",
+      "to": "即名为无心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "即名为浮云",
+      "to": "即名为佛心"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "界面是众生见",
+      "to": "即名众生见"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "佛像",
+      "to": "佛相",
+      "warning": "需视上下文，部分场合确实指佛像"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "一切向",
+      "to": "一切相"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "司法界",
+      "to": "十法界"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "见闻局势",
+      "to": "见闻觉知"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "见闻就知",
+      "to": "见闻觉知"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "不注意见闻",
+      "to": "不住于见闻"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "不助于一切",
+      "to": "不住于一切"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "金化",
+      "to": "金花"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "知觉乃众生",
+      "to": "知觉乃众生",
+      "_": "正确"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "见闻如怀疑",
+      "to": "见闻如幻翳"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "犹如怀疑",
+      "to": "犹如幻翳"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "有乳坏意",
+      "to": "犹如幻翳"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "琴键",
+      "to": "情见"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "妄想症意识所见",
+      "to": "妄想意识所见"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "妄想意识性所见",
+      "to": "妄想意识心所见"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "杜门",
+      "to": "度门"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "试者",
+      "to": "设使"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "事兽",
+      "to": "设使"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "施舍",
+      "to": "设使",
+      "warning": "需视上下文：'施舍'本身是有效词，仅在'设使菩提真如'语境替换"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "紫月",
+      "to": "指月"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "紫月的紫月亮",
+      "to": "指月亮的"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "紫月的枝头",
+      "to": "指月的手指头"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "维持佛心",
+      "to": "唯识佛心"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "成佛之主",
+      "to": "从佛至祖"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "未论一心",
+      "to": "唯论一心"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "一云一陈",
+      "to": "亦云一乘"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "事实地",
+      "to": "世俗谛"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "住所地",
+      "to": "世俗谛"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "诉说地",
+      "to": "世俗谛"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "诉说世界法",
+      "to": "世俗世间法"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "石像",
+      "to": "实相"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "实像",
+      "to": "实相"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "大主持人",
+      "to": "大总持门"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "大梦想",
+      "to": "大妄想"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "自信",
+      "to": "自性",
+      "warning": "高频！但在'自信不疑'等少数语境保留原意，需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "本性",
+      "to": "本心",
+      "warning": "讲者多用'本心'；'本性'本身也对，需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "万幸",
+      "to": "万行"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "邢万邢",
+      "to": "行万行"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "外形",
+      "to": "万行",
+      "warning": "仅佛教语境"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "罚",
+      "to": "筏",
+      "warning": "仅过河喻语境"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "戒位",
+      "to": "阶位"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "失地",
+      "to": "十地",
+      "warning": "仅佛教语境"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "事故圣地",
+      "to": "四果圣位"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "挣得",
+      "to": "证得"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "一层",
+      "to": "一乘",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "三层",
+      "to": "三乘",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "五层",
+      "to": "五乘",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "袭击",
+      "to": "息机",
+      "warning": "仅佛教语境"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "望见",
+      "to": "忘见",
+      "warning": "需视上下文：'妄见'/'望见'/'忘见' 三义"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "之见",
+      "to": "知见",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "机芯",
+      "to": "机心"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "剑心",
+      "to": "见心"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "财经",
+      "to": "禅宗",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "财政",
+      "to": "禅宗",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "惨重",
+      "to": "禅宗",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "柴门",
+      "to": "禅门",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "彩铃",
+      "to": "禅林",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "宗派",
+      "from": "中蒙",
+      "to": "宗门",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "三毒",
+      "from": "琛恨",
+      "to": "嗔恨"
+    },
+    {
+      "priority": 50,
+      "category": "三毒",
+      "from": "榆次",
+      "to": "愚痴",
+      "warning": "需视上下文，避免误替地名"
+    },
+    {
+      "priority": 50,
+      "category": "三毒",
+      "from": "对峙",
+      "to": "对治",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "王博",
+      "to": "黄檗",
+      "warning": "可能误伤人名"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "王勃",
+      "to": "黄檗",
+      "warning": "可能误伤唐代诗人王勃"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "王柏",
+      "to": "黄檗"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "王伯",
+      "to": "黄檗"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "黄博",
+      "to": "黄檗"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "黄渤",
+      "to": "黄檗",
+      "warning": "可能误伤演员黄渤"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "攀援",
+      "to": "攀缘"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "踩在空调",
+      "to": "踩在空掉"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "成功首级",
+      "to": "成空守寂"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "成空首级",
+      "to": "成空守寂"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "乘空自建",
+      "to": "成空之见"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "魔君",
+      "to": "魔军"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "挂爱",
+      "to": "挂碍"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "心爱",
+      "to": "心安",
+      "warning": "仅佛教语境"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "清明獠牙",
+      "to": "青面獠牙"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "淹死",
+      "to": "噎死",
+      "warning": "仅吃饭噎死语境"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "脚印",
+      "to": "嚼咽",
+      "warning": "仅吃饭嚼咽语境"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "鸡来吃饭",
+      "to": "饥来吃饭"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "鸟在叫声",
+      "to": "鸟在叫"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "墨者无戒",
+      "to": "莫作无见"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "墨者有见",
+      "to": "莫作有见"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "邮件",
+      "to": "有见",
+      "warning": "需视上下文，强语境信号"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "无界",
+      "to": "无见",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "求刊物",
+      "to": "求开悟"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "正法眼",
+      "to": "真法眼",
+      "warning": "讲者用'真法眼'，传统作'正法眼藏'；按讲者用语保留"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "空间",
+      "to": "空见",
+      "warning": "高风险，需视上下文，仅在'落在...上'语境替换"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "本性",
+      "to": "本心",
+      "warning": "本性本身常用，仅按讲者风格替换"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "践行",
+      "to": "见性",
+      "warning": "实际践行也是合法词，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "戒位",
+      "to": "阶位"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "驻扎",
+      "to": "住着"
+    },
+    {
+      "priority": 30,
+      "category": "音变-需复核",
+      "from": "铸造",
+      "to": "住着",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 20,
+      "category": "欢迎语",
+      "from": "扇子是同修",
+      "to": "善知识同修"
+    },
+    {
+      "priority": 20,
+      "category": "欢迎语",
+      "from": "扇子式铜锈",
+      "to": "善知识同修"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "莫从空劫",
+      "to": "莫沉空寂",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "亦无成绩",
+      "to": "亦无沉寂",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "亦无惩戒",
+      "to": "亦无沉寂",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "莫作无见法，本不服，莫作有见",
+      "to": "莫作无见；法本不无，莫作有见",
+      "source": "宛陵录"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "繁盛之别",
+      "to": "凡圣之别"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "繁盛",
+      "to": "凡圣",
+      "warning": "可能误伤'繁盛'本身（兴盛之意），仅在'繁盛之别'语境替换"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "空劫与不空",
+      "to": "空寂与不空"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "法与神的一个标签",
+      "to": "凡与圣的一个标签"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "空间与不空界",
+      "to": "空寂与不空寂"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "死结",
+      "to": "死寂",
+      "warning": "需视上下文，'打死结'本身合法"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "福词云",
+      "to": "师云"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "诗云",
+      "to": "师云",
+      "warning": "需视上下文，避免误替《诗经》引用"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "背到了此",
+      "to": "背道而驰"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "扎它",
+      "to": "抓它"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "我委屈了吗",
+      "to": "我无所得了吗",
+      "warning": "强语境推断"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "法本不由",
+      "to": "法本不有"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "莫走福建",
+      "to": "莫作有见"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "法本不无末者有间",
+      "to": "法本不无，莫作有见"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "无戒法",
+      "to": "无见",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "受过经",
+      "to": "受空寂"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "孺子曰",
+      "to": "如指月",
+      "warning": "在'如指月的手指'语境"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "新医室",
+      "to": "心意识"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "我执 直走",
+      "to": "我执执着"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "执持 着",
+      "to": "执着"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "施政",
+      "to": "实证",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "方法很简单",
+      "to": "仿佛很简单"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "学哲学",
+      "to": "学",
+      "warning": "ASR 把'学'听成'学哲学'"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "二六十中",
+      "to": "二六时中"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "一切始终不起妄念",
+      "to": "一切时中不起妄念"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "不要去指责什么",
+      "to": "不要去执着什么"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "直用执行",
+      "to": "直用直行"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "则皆明是邪见 我剑",
+      "to": "这即名是息机忘见"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "忘记这佛道龙",
+      "to": "忘机则佛道隆"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "分别则魔军是",
+      "to": "分别则魔军炽"
+    },
+    {
+      "priority": 60,
+      "category": "高频术语",
+      "from": "佛道龙",
+      "to": "佛道隆"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "在向上",
+      "to": "在相上"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "学生",
+      "to": "学人",
+      "warning": "需视上下文：学法者 vs 在校学生"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "总是大难",
+      "to": "总是大难大难"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "身体接受",
+      "to": "身体觉受"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "我知 直走",
+      "to": "我执、执着"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "错处",
+      "to": "出处",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 50,
+      "category": "高频术语",
+      "from": "万度六度",
+      "to": "六度",
+      "warning": "ASR 重复"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "本质亲近",
+      "to": "本有的清醒"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "本质的清新",
+      "to": "本质的清净"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "已经在迷恋",
+      "to": "已经在迷惑"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "我相、人相、众生相",
+      "to": "我相、人相、众生相、寿者相",
+      "warning": "ASR 漏第四相"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "认识本性",
+      "to": "认识本心"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "认得了本性",
+      "to": "认得了本心"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "回归本性",
+      "to": "回归本心"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "在不认得本性",
+      "to": "在不认得本心"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "众生性反复性",
+      "to": "众生行、凡夫行"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "习勿自心",
+      "to": "先悟自心"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "后邢万邢",
+      "to": "后行万行"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "去邢万邢",
+      "to": "去行万行"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "真正的佛心",
+      "to": "真正的佛行",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "骑行",
+      "to": "修行",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "邢",
+      "to": "行",
+      "warning": "高风险，仅佛教语境用，会误伤姓氏'邢'"
+    },
+    {
+      "priority": 40,
+      "category": "居士/历史人物",
+      "from": "培修",
+      "to": "裴休",
+      "source_count": 5,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "路它",
+      "to": "录",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "信他",
+      "to": "性它",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "主使",
+      "to": "祖师",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "中心",
+      "to": "真性",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 20,
+      "category": "欢迎语",
+      "from": "扇子是",
+      "to": "善知识",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主是他",
+      "to": "黄檗祖师",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "吾身",
+      "to": "无生",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "就会引出一个",
+      "to": "映现",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "心性见知",
+      "from": "的像",
+      "to": "相",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "繁琐有限",
+      "to": "凡所有相",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "这个话",
+      "to": "此法",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "居士/历史人物",
+      "from": "培训",
+      "to": "裴休",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "他这",
+      "to": "它只",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "袭击望",
+      "to": "息机忘",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "指责",
+      "to": "执着",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "灭性",
+      "to": "密信",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "主事",
+      "to": "祖师",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "的接触",
+      "to": "到极处",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "晚零落它的",
+      "to": "宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王勃半级",
+      "to": "黄檗断际",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "万灵路逐步",
+      "to": "宛陵录这部",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "了王博主是他",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王勃主席他",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "了王博主持的",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博熙云",
+      "to": "黄檗希运",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "现在的我联络于",
+      "to": "宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王柏山",
+      "to": "黄檗",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "次而晚零落",
+      "to": "册宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "分联络",
+      "to": "宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "的王勃新任主持人他",
+      "to": "黄檗希运",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "零基础是他在王博主持",
+      "to": "临济禅师在黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "自觉以建立王波",
+      "to": "以弘扬黄檗",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "他就是在晚零落当",
+      "to": "在宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "所以晚零落它",
+      "to": "因此宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "晚零落它",
+      "to": "宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "的一个逼格王博主持他在网联络当",
+      "to": "变革黄檗祖师在宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主时代万林路",
+      "to": "黄檗祖师宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "涉世横",
+      "to": "设使恒",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "着王伯",
+      "to": "随黄檗",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主是他也",
+      "to": "黄檗祖师是",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培修律师你",
+      "to": "裴休居士",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "呢王博主是说王博主是",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "矾盛那些知",
+      "to": "凡圣",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "典籍",
+      "from": "师他在新文明",
+      "to": "士在心王铭",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "早王伯",
+      "to": "着黄檗",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "十四横杀及",
+      "to": "设使恒沙劫",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "六度万行",
+      "from": "弯横",
+      "to": "万行",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主持他",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主是说德",
+      "to": "黄檗祖师说得",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "多少王博主是",
+      "to": "得法黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培训之时你",
+      "to": "裴休居士",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王波主持的瓦林洛",
+      "to": "黄檗祖师的宛陵录“",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "琴键有乳坏意",
+      "to": "情见犹如幻翳",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "心性见知",
+      "from": "怀疑",
+      "to": "幻翳",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "浮云也即名为浮云周四",
+      "to": "佛心祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "这人袭击望",
+      "to": "只论息机忘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "望见望见那就是望望",
+      "to": "忘见忘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "望见它",
+      "to": "忘见",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "望见山竹侦探",
+      "to": "忘见三祖僧璨",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "则皆明是邪见我剑",
+      "to": "这即名是息机忘见",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "休息留个外",
+      "to": "修学六度万",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "流毒外形它这",
+      "to": "六度万行只",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "信复兴",
+      "to": "心佛心",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "涉世",
+      "to": "“设使",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "霏霏观复兴",
+      "to": "非关佛心”",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "阶位/果位",
+      "from": "借此",
+      "to": "阶位",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "施舍就是",
+      "to": "设使祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "阶位/果位",
+      "from": "事实",
+      "to": "设使",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 80,
+      "category": "阶位/果位",
+      "from": "事兽他通通",
+      "to": "设使它统统",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "阶位/果位",
+      "from": "戒指",
+      "to": "阶位",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "是啊佛心它",
+      "to": "说佛心",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "那个太远",
+      "to": "攀缘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 80,
+      "category": "六度万行",
+      "from": "幸不得",
+      "to": "行不万行的呢",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主说的万菱路诗",
+      "to": "黄檗祖师的宛陵录师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "称王宝柱是",
+      "to": "乘”黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "信这一层中发",
+      "to": "性这一乘真法",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "层这个一层",
+      "to": "乘这个一乘那",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "刃去之心",
+      "to": "认取自性",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 40,
+      "category": "心性见知",
+      "from": "父亲",
+      "to": "佛心",
+      "source_count": 1,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 85,
+      "category": "居士/历史人物",
+      "from": "培训局是",
+      "to": "裴休居士",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主说",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主是",
+      "to": "黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "繁盛进会",
+      "to": "凡圣净秽",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "简直繁盛进会",
+      "to": "拣择凡圣净秽",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "释放地球更无余称",
+      "to": "十方谛求，更无余乘"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "释放地球",
+      "to": "十方谛求"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "更无余称",
+      "to": "更无余乘"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心信不疑即兴",
+      "to": "心性不异，即性即心"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "兴不以姓名字为主",
+      "to": "心不异性，名之为祖"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "深信海参同业中心",
+      "to": "深信含生同一真性"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "认得心性时不可不思议",
+      "to": "认得心性时，可说不思议"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "如来则有我人众生受罪",
+      "to": "如来则有我、人、众生、寿者相"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "王博主说的万菱路",
+      "to": "黄檗祖师的《宛陵录》"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "王宝柱是他",
+      "to": "黄檗祖师，他"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "王宝柱",
+      "to": "黄檗祖师"
+    },
+    {
+      "priority": 95,
+      "category": "典籍",
+      "from": "万菱路",
+      "to": "宛陵录"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "魏克主持",
+      "to": "慧可祖师"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "卫科大师",
+      "to": "慧可大师"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "慧科大师",
+      "to": "慧可大师"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "会客大师",
+      "to": "慧可大师"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "二组会磕",
+      "to": "二祖慧可"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "二组会科",
+      "to": "二祖慧可"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "梁五梁五弟",
+      "to": "梁武帝"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "梁五弟",
+      "to": "梁武帝"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "扇子，直筒袖",
+      "to": "善知识同修"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "直筒袖",
+      "to": "同修",
+      "warning": "高风险，仅讲经语境"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "他急着跟大众说",
+      "to": "他接着跟大众说"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "急着跟",
+      "to": "接着跟"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "迷心不可得",
+      "to": "觅心了不可得"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "月球安心",
+      "to": "欲求安心"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "我替你爱",
+      "to": "我替你安"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "灭性自性",
+      "to": "密信自心"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "灭性自信",
+      "to": "密信自心"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "灭信",
+      "to": "密信"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "演化到了魏国",
+      "to": "引化到了魏国"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "公德心",
+      "to": "功德"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "没有公德",
+      "to": "没有功德"
+    },
+    {
+      "priority": 85,
+      "category": "经文整句",
+      "from": "我尚不可得非我何可得",
+      "to": "我尚不可得，非我何可得？"
+    },
+    {
+      "priority": 85,
+      "category": "经文整句",
+      "from": "我尚不可",
+      "to": "我尚不可得"
+    },
+    {
+      "priority": 85,
+      "category": "经文整句",
+      "from": "在杜梦里的自己",
+      "to": "在度梦里的自己"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "本来剧组",
+      "to": "本来具足"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "三大阿僧祁杰",
+      "to": "三大阿僧祇劫"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "首度的众生",
+      "to": "所度的众生"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "杜仲生",
+      "to": "度众生"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "造不造影子",
+      "to": "照不照影子"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "受罪了",
+      "to": "寿者相"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "不身心不失意",
+      "to": "不生心不思议"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "可视可以",
+      "to": "可思可议"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "诗也是他意也是他",
+      "to": "思也是它议也是它"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "心生这种种的发生",
+      "to": "心生则种种法生"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "佛剑",
+      "to": "佛见",
+      "warning": "需视上下文"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "众生键",
+      "to": "众生见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "众生剑",
+      "to": "众生见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "做反复见",
+      "to": "作凡夫见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "做僧人见",
+      "to": "作圣人见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "做凡间",
+      "to": "作凡见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "做圣剑",
+      "to": "作圣见"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "做净秽",
+      "to": "作净秽"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "屋主他就成了",
+      "to": "污浊就成了"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "佛造作",
+      "to": "佛障，作"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "众生造",
+      "to": "众生障"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "之间的一个牢笼",
+      "to": "知见的一个牢笼"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "新意识",
+      "to": "心意识"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "立位立于足下",
+      "to": "离于诸相"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "立于之下",
+      "to": "离于诸相"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "在望见里面",
+      "to": "在妄见里面"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "望见当中",
+      "to": "妄见当中"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "卖着见解",
+      "to": "谩作见解"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "32相",
+      "to": "三十二相"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "32项",
+      "to": "三十二相"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "80种随性好",
+      "to": "八十种随形好"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "随性好",
+      "to": "随形好"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "10方世界",
+      "to": "十方世界"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "同业中心",
+      "to": "同一真性"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "同一个中心",
+      "to": "同一个真性"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "同一中心",
+      "to": "同一真性"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "我们的中心",
+      "to": "我们的真性"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "脚本加载",
+      "to": "咬文嚼字"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "结合本来",
+      "to": "契合本来"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "测戒这份心性",
+      "to": "彻见这份心性"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "信信不疑",
+      "to": "心性不异"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "心杏子",
+      "to": "心性"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "话筒到这个地方",
+      "to": "话头到这个地方"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "我的眼下",
+      "to": "我的言下"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "佛心印宙",
+      "to": "佛心印者"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "心不可得生也是坏",
+      "to": "心不可得，身也是幻"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "找谁了",
+      "to": "找水了"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "不在有的地方",
+      "to": "不在自己游的地方"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "成败而已",
+      "to": "承担而已"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "去成败",
+      "to": "去承担"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "诸进士",
+      "to": "诸贞实"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "唯有诸进士",
+      "to": "唯有诸贞实"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "万法为实",
+      "to": "万法唯识"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "不够不敬",
+      "to": "不垢不净"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "谈玄神庙",
+      "to": "谈玄说妙"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "更没有那么多的个头",
+      "to": "更没有那么多的葛藤"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "打坐落地",
+      "to": "打坐入定"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "打坐落定",
+      "to": "打坐入定"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "在偏法界",
+      "to": "在遍法界"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "檐下",
+      "to": "言下"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "眼下便会",
+      "to": "言下便会"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "眼下便是",
+      "to": "言下便是"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "姓寿",
+      "to": "信受"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "我们男性的原因",
+      "to": "我们难信的原因"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "所以此意男性",
+      "to": "所以此意难信"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "正悟到这一念看到",
+      "to": "证悟到这一念看到"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "也不知足",
+      "to": "也不执着"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "能能进",
+      "to": "能修"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "市面为",
+      "to": "是名为"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "祢的最深",
+      "to": "迷的最深"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "在祢的",
+      "to": "在迷的"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "不为满足一切",
+      "to": "不会染着一切"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "平等不2",
+      "to": "平等不二"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "能扩的",
+      "to": "能哭的"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "文字也好蚂蚁也好",
+      "to": "蚊子也好，蚂蚁也好"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "这个星星",
+      "to": "这个心性"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "福星",
+      "to": "佛性",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "狗子也有福星",
+      "to": "狗子也有佛性"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "无形无效",
+      "to": "无形无相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "猪象飞象",
+      "to": "诸相非相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "朱湘费相",
+      "to": "诸相非相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "朱相费象",
+      "to": "诸相非相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "不坐在这个像",
+      "to": "不着在这个相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "中相离一切相",
+      "to": "离一切相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "一个像的相",
+      "to": "一个相的想"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "建相",
+      "to": "见相"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "在建山",
+      "to": "在见山"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "再现在转",
+      "to": "再被相所转"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "被现在转",
+      "to": "被相所转"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "妄想和情节",
+      "to": "妄想和情见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "意识性忘记出来",
+      "to": "意识心妄见出来"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "任前经",
+      "to": "楞伽经"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "忘记所执行",
+      "to": "妄计所执"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "病人他自认为",
+      "to": "病眼自认为"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "升起一个佛剑",
+      "to": "生起一个佛见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "升起一个众生键",
+      "to": "生起一个众生见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "升起任何一个概念",
+      "to": "生起任何一个概念"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这个加速",
+      "to": "一个枷锁"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "本心他非是他",
+      "to": "本心非佛"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "非伯爵",
+      "to": "非不觉"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "非觉也非伯爵",
+      "to": "非觉也非不觉"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "本身它是超越",
+      "to": "本心是超越"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "理想的它是离一切见",
+      "to": "离相的，离一切见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "简直繁盛",
+      "to": "拣择凡圣"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "我们之间的一个牢笼",
+      "to": "我们知见的一个牢笼"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "怎么一个剑",
+      "to": "这么一个见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这样一个剑",
+      "to": "这样一个见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这样一个键",
+      "to": "这样一个见"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这个账它不是",
+      "to": "这个障，它不是"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "在照顾自己",
+      "to": "在遮盖自己"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "他和孩子",
+      "to": "它还在问"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "溜溜道",
+      "to": "六道"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "中这一个世界",
+      "to": "从这一个世界"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "能转到",
+      "to": "轮转到"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "一年接着一年",
+      "to": "一念接着一念"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "死在轮回",
+      "to": "在轮回"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "通修",
+      "to": "同修",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "善知识通修",
+      "to": "善知识同修"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "这是去到",
+      "to": "即使去到"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "这是大梦",
+      "to": "即是大梦"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "这是同一",
+      "to": "即是同一"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "犹如猕猴放一逐一无有邪气一等式学",
+      "to": "犹如猕猴放一捉一无有歇期，一等是学",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "猕猴放一逐一",
+      "to": "猕猴放一捉一",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无有邪气",
+      "to": "无有歇期",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "一等式学",
+      "to": "一等是学",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "子虚无血",
+      "to": "直须无学",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "子虚无学",
+      "to": "直须无学",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "直叙无学",
+      "to": "直须无学",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无烦无甚",
+      "to": "无凡无圣",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无烦无胜",
+      "to": "无凡无圣",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无路无为",
+      "to": "无漏无为",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无有凡圣尽够",
+      "to": "无有凡圣净垢",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "方便勤张眼",
+      "to": "方便勤庄严",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "方便禽噪",
+      "to": "方便勤庄严",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "听儒学得3乘12分教",
+      "to": "听汝学得三乘十二分教",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "听儒学得",
+      "to": "听汝学得",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "总需所需",
+      "to": "总须舍却",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "除去所有位置一场倾泻而卧",
+      "to": "除去所有，唯置一床寝疾而卧",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "为之一场倾竭而卧",
+      "to": "唯置一床寝疾而卧",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "一场倾泻而卧",
+      "to": "一床寝疾而卧",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "一场倾竭而卧",
+      "to": "一床寝疾而卧",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "情节而卧",
+      "to": "寝疾而卧",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "围住一场",
+      "to": "唯置一床",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "为之一长",
+      "to": "唯置一床",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不起租见",
+      "to": "不起诸见",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不被罚站",
+      "to": "不被法障",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "透脱三界凡圣境域使得名为出世佛",
+      "to": "透脱三界凡圣境域，始得名为出世佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "使得名为出世佛",
+      "to": "始得名为出世佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "坚守如空无所依出过外道",
+      "to": "稽首如空无所依，出过外道",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "坚守如空无所依",
+      "to": "稽首如空无所依",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心悸不易法亦不易心既无为法业无为",
+      "to": "心既不异，法亦不异；心既无为，法亦无为",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心悸不易",
+      "to": "心既不异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "接法也不易",
+      "to": "法亦不异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心崩不易",
+      "to": "心本不异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "万法它进入我们的新变",
+      "to": "万法尽由心变",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "唯心所限",
+      "to": "唯心所现",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "先接通进十方空界同一心体",
+      "to": "悉皆同。尽十方空界同一心体",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "净十方虚空法界它结为同一个形体",
+      "to": "尽十方虚空法界同为一心体",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "千篇万类",
+      "to": "千品万类",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "谦贫万类",
+      "to": "千品万类",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "千篇万累",
+      "to": "千品万类",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "如诸天共宝器时",
+      "to": "如诸天共宝器食",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "诸天共饱70",
+      "to": "诸天共宝器食",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "随其福德反射反射有意",
+      "to": "随其福德饭色有异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "犯事有意",
+      "to": "饭色有异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "实无意想",
+      "to": "实无异相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "只是一心实无意想",
+      "to": "秖是一心，实无异相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "诸思云无甚故无佛相",
+      "to": "所以云：无胜故无佛相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无甚故无佛相",
+      "to": "无胜故无佛相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无负无无众生相",
+      "to": "无负故无众生相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心生则进就起",
+      "to": "心生则种种法生",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心灭即净就灭",
+      "to": "心灭则种种法灭",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心声这种种的发生",
+      "to": "心生则种种法生",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "为末节99厘米",
+      "to": "维摩诘居士",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "为末节99厘米的一段话",
+      "to": "维摩诘居士的一段话",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "为末节",
+      "to": "维摩诘",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "我们壬癸天人他的夜市在变化",
+      "to": "我们、饿鬼、天人他的业识在变化",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "壬癸天人",
+      "to": "饿鬼、天人",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "夜市在变化",
+      "to": "业识在变化",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "夜市不同",
+      "to": "业识不同",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "夜市",
+      "to": "业识",
+      "source": "L4_v3.0",
+      "warning": "高风险，仅佛教语境"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "农区",
+      "to": "脓血",
+      "source": "L4_v3.0",
+      "warning": "仅杯水喻语境"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "它就是个农区",
+      "to": "它就是脓血",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "出师傅",
+      "to": "出世佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "测试佛",
+      "to": "出世佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "车师傅",
+      "to": "出世佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "偷拓三界",
+      "to": "透脱三界",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "越界世界",
+      "to": "欲界、色界",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "凡凡复界",
+      "to": "凡夫界",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "清净剂",
+      "to": "清净界",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "打滚苗",
+      "to": "打滚了",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "嵩山老林区",
+      "to": "深山老林去",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "当天皆空",
+      "to": "当下皆空",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "障案组",
+      "to": "障碍住",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "繁盛情境",
+      "to": "凡圣境界",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "攀援去榨取",
+      "to": "攀缘去抓取",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "去榨取",
+      "to": "去抓取",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "执胄",
+      "to": "持咒",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "去吃粥",
+      "to": "去持咒",
+      "source": "L4_v3.0",
+      "warning": "高风险，仅讲经语境"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "菩提要正",
+      "to": "菩提要证",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "在一个由上",
+      "to": "在一个有上",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "无求无找",
+      "to": "无求无着",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "他这是不起",
+      "to": "他就是不起",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "不被法照",
+      "to": "不被法障",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "法照",
+      "to": "法障",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "自信所起的法相",
+      "to": "自心所起的法相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "自性所起的法相",
+      "to": "自心所起的法相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "佛界一个众生界法界我见",
+      "to": "佛见、众生见、法见、我见",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "一个佛界",
+      "to": "一个佛见",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "一个众生界",
+      "to": "一个众生见",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "法界我见",
+      "to": "法见、我见",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "法建筑本来就现成",
+      "to": "法皆是本来就现成",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "法建筑",
+      "to": "法皆是",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "秦庄岩",
+      "to": "勤庄严",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "方便叫做青少年",
+      "to": "方便叫做勤庄严",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "青少年",
+      "to": "勤庄严",
+      "source": "L4_v3.0",
+      "warning": "高风险，仅讲经语境"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "禽噪",
+      "to": "勤庄严",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "张扬圣佩",
+      "to": "庄严胜培",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "张扬胜佩",
+      "to": "庄严胜培",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "张扬",
+      "to": "庄严",
+      "source": "L4_v3.0",
+      "warning": "高风险，张扬本身合法"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "张掖",
+      "to": "庄严",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "张眼",
+      "to": "庄严",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "造万物",
+      "to": "照万物",
+      "source": "L4_v3.0",
+      "warning": "仅镜映喻语境"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "在造万物",
+      "to": "在照万物",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "造就是造",
+      "to": "照就是照",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "不染濯",
+      "to": "不染着",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "水性好",
+      "to": "随形好",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "32项八十中水性好",
+      "to": "三十二相八十种随形好",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "八十中水性好",
+      "to": "八十种随形好",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "课程",
+      "to": "葛藤",
+      "source": "L4_v3.0",
+      "warning": "高风险，课程本身合法"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "都是课程",
+      "to": "都是葛藤",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "名下",
+      "to": "名相",
+      "source": "L4_v3.0",
+      "warning": "高风险，名下本身合法"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "扎着",
+      "to": "执着",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "扎着这些佛教",
+      "to": "执着这些佛教",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "惊叫",
+      "to": "经教",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "不要惊叫",
+      "to": "不要经教",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "中门",
+      "to": "宗门",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "中文这一法",
+      "to": "宗门这一法",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "中门能够相应",
+      "to": "宗门能够相应",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "支持",
+      "to": "执着",
+      "source": "L4_v3.0",
+      "warning": "高风险，支持本身合法"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "辞职",
+      "to": "持戒",
+      "source": "L4_v3.0",
+      "warning": "高风险，仅讲经语境"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "该辞职的时候",
+      "to": "该持戒的时候",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "委屈持解",
+      "to": "微细持戒",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "瞬息不染",
+      "to": "顺习不染",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "禹念理念",
+      "to": "于念离念",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "青筋本性",
+      "to": "清净本心",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "青筋本心",
+      "to": "清净本心",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "放空调",
+      "to": "放下",
+      "source": "L4_v3.0",
+      "warning": "仅整词替换"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "牧尘之剑",
+      "to": "牧尘之见",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "若此能来牧尘之剑",
+      "to": "如此皆来牧尘之见",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "有所医",
+      "to": "有所依",
+      "source": "L4_v3.0",
+      "warning": "仅讲经语境"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "他会医",
+      "to": "他会依",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "以梵天以涅盘",
+      "to": "依梵天，依涅槃",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "也不宜修正",
+      "to": "也不依修证",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "也不宜开悟",
+      "to": "也不依开悟",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "我说得他自来",
+      "to": "无所得，他自来",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "超越了一切种种的味道",
+      "to": "超越了一切外道",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "法不治法",
+      "to": "法不孤起",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "当理性之外",
+      "to": "离心之外",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "理性之外",
+      "to": "离心之外",
+      "source": "L4_v3.0",
+      "warning": "高风险，理性本身合法"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "空心法不易心即是法",
+      "to": "心、心法不异，心即是法",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "空心法不易",
+      "to": "心法不异",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "同一如相同一空相",
+      "to": "同一如相，同一空相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "他接是不可得",
+      "to": "皆不可得",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "四位上下",
+      "to": "四维上下",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "同一个水月的大海",
+      "to": "同一个水母的大海",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "水月的大海",
+      "to": "水母的大海",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "星海",
+      "to": "心海",
+      "source": "L4_v3.0",
+      "warning": "高风险，星海本身合法"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "同一个星海",
+      "to": "同一个心海",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "星海上的浪花",
+      "to": "心海上的浪花",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "这个星海",
+      "to": "这个心海",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "同的星体",
+      "to": "同一心体",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "同一个星体",
+      "to": "同一心体",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "星体",
+      "to": "心体",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "绵密自性",
+      "to": "绵密妄识",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "绵密自信",
+      "to": "绵密妄识",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "迷自性",
+      "to": "迷于自性",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "差别下",
+      "to": "差别相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "见到一切法的所谓的差别的像",
+      "to": "见到一切法的所谓的差别相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "塑料84000法门",
+      "to": "说了八万四千法门",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "塑料八万四千法门",
+      "to": "说了八万四千法门",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "84000",
+      "to": "八万四千",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "84000烦恼",
+      "to": "八万四千烦恼",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "84000法门",
+      "to": "八万四千法门",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "逝世了",
+      "to": "施设了",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "他就逝世了",
+      "to": "他就施设了",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "天冷他在使用",
+      "to": "天人他在使用",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "天冷他们看到",
+      "to": "天人他们看到",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "天冷",
+      "to": "天人",
+      "source": "L4_v3.0",
+      "warning": "高风险，天冷本身合法"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "福报大跌",
+      "to": "福报大的",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "破灭",
+      "to": "扑鼻",
+      "source": "L4_v3.0",
+      "warning": "仅讲饭香语境"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "饭的香气破灭",
+      "to": "饭的香气扑鼻",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "弄一个实相",
+      "to": "悟得了实相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "如果我们弄一个实相",
+      "to": "如果我们悟得了实相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "在释放一切诸佛",
+      "to": "在十方一切诸佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "释放一切诸佛",
+      "to": "十方一切诸佛",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "揪来揪去",
+      "to": "悟来悟去",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "造佛性",
+      "to": "找佛性",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "在造佛性",
+      "to": "在找佛性",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "写下在求的这颗心",
+      "to": "息下在求的这颗心",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "写下",
+      "to": "息下",
+      "source": "L4_v3.0",
+      "warning": "高风险，写下本身合法"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "放下花",
+      "to": "放下罢",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "界面是菩提",
+      "to": "即名是菩提",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "界面就是菩提",
+      "to": "即名就是菩提",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "界面",
+      "to": "即名",
+      "source": "L4_v3.0",
+      "warning": "高风险，界面本身合法"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "诸葛阿耨多罗三藐三菩提",
+      "to": "也就是阿耨多罗三藐三菩提",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "诸葛",
+      "to": "也就是",
+      "source": "L4_v3.0",
+      "warning": "高风险，诸葛是人名"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "妄心一夕",
+      "to": "妄心一息",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "中国文",
+      "to": "中文",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 60,
+      "category": "禅宗术语",
+      "from": "翻翻译成",
+      "to": "翻译成",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "男人像",
+      "to": "男相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "女人像",
+      "to": "女相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "干净的像",
+      "to": "干净相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "污秽的像",
+      "to": "污秽相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "放光动地的光彩发光",
+      "to": "放光动地的光彩",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "底牌本性的底牌",
+      "to": "本心的底牌",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "底牌本心的底牌",
+      "to": "本心的底牌",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "瑞向牵绊",
+      "to": "瑞相万千",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "瑞向",
+      "to": "瑞相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "金光闪金光闪闪",
+      "to": "金光闪闪",
+      "source": "L4_v3.0",
+      "warning": "讲者重复，去重"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "付下来他也就立不起来",
+      "to": "佛相也就立不起来",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "付下来",
+      "to": "佛相",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "队列",
+      "to": "对立",
+      "source": "L4_v3.0",
+      "warning": "高风险，队列本身合法"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这个队列的这个词",
+      "to": "这对立的这个词",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "无依无助",
+      "to": "无依无住",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "升起来",
+      "to": "生起来",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "升起",
+      "to": "生起",
+      "source": "L4_v3.0",
+      "warning": "高风险，升起本身合法"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "风的心",
+      "to": "分别的心",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "这个风的心",
+      "to": "这个分别的心",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "再胜不争",
+      "to": "在圣不增",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "再烦也不减",
+      "to": "在凡也不减",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "不进不勾",
+      "to": "不净不垢",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "不凡不胜",
+      "to": "不凡不圣",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "1分1秒",
+      "to": "一分一秒",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "名堂",
+      "to": "名相",
+      "source": "L4_v3.0",
+      "warning": "高风险，名堂本身合法"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "没有这些名堂",
+      "to": "没有这些名相",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "为此只是一心",
+      "to": "唯此只是一心",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "为此只是",
+      "to": "唯此只是",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "都是的病",
+      "to": "都是病",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "在著作",
+      "to": "在造作",
+      "source": "L4_v3.0",
+      "warning": "高风险，著作本身合法"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "心若不同",
+      "to": "心若不动",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "草木瓦石的时空",
+      "to": "草木瓦石的死空",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "心梦一醒梦境",
+      "to": "心境一醒梦境",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "妄想欣赏",
+      "to": "妄想上歇",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "去转业",
+      "to": "去歇业",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "不懒拙不著作",
+      "to": "不染着、不造作",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "去文法",
+      "to": "去闻法",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "五里吴这个里",
+      "to": "无里，无这个里",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "在镜子当中在造万物",
+      "to": "在镜子当中照万物",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "造不添不减",
+      "to": "照不添不减",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "概念之见之解",
+      "to": "概念知见之解",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "脚下的各个中文",
+      "to": "经典的各个宗门",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "佛的之间",
+      "to": "佛的知见",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "若此能来",
+      "to": "如此皆来",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "我们在动而不动行而无形",
+      "to": "我们在动而不动，行而无行",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "行而无形",
+      "to": "行而无行",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "本法",
+      "to": "佛法",
+      "source": "L4_v3.0",
+      "warning": "高风险，仅佛教语境"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "新变",
+      "to": "心变",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "万法它进入我们的新变",
+      "to": "万法尽由我们的心变",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "心一了",
+      "to": "心一歇",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "中德已经生病了",
+      "to": "众德已经生病了",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "中德",
+      "to": "众德",
+      "source": "L4_v3.0",
+      "warning": "高风险"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "仔细我们的妄念",
+      "to": "止息我们的妄念",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "间接也好",
+      "to": "见解也好",
+      "source": "L4_v3.0",
+      "warning": "高风险，间接本身合法"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "站上来",
+      "to": "溅上来",
+      "source": "L4_v3.0",
+      "warning": "仅雨水语境"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "已经站不到",
+      "to": "已经溅不到",
+      "source": "L4_v3.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "三十二相所相，凡所有相，皆是虚妄。八色中好所色，若以色见我，世人行邪道，不能见如来",
+      "to": "三十二相属相，凡所有相，皆是虚妄；八十种好属色，若以色见我，是人行邪道，不能见如来",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "三十二相所相",
+      "to": "三十二相属相",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "八色中好所色",
+      "to": "八十种好属色",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "世人行邪道，不能见如来",
+      "to": "是人行邪道，不能见如来",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "世人行邪道",
+      "to": "是人行邪道",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不能介入了",
+      "to": "不能见如来",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "繁硕有效，皆是虚妄",
+      "to": "凡所有相，皆是虚妄",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "繁硕有效",
+      "to": "凡所有相",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心悸无下，岂得全无",
+      "to": "心既无相，岂得全无",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "心悸无下",
+      "to": "心既无相",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "信无同意，若约3乘教，即说有佛性，有众生性。谁有三成因果，皆有同意。若约佛尘及祖师相传接不说如是是唯有一心，非同非义，非因非果",
+      "to": "性无同异。若约三乘教，即说有佛性，有众生性，遂有三乘因果，即有同异；若约佛乘及祖师相传，即不说如是事，唯有一心，非同非异，非因非果",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "信无同意",
+      "to": "性无同异",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "谁有三成因果，皆有同意",
+      "to": "遂有三乘因果，即有同异",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "谁有三成因果",
+      "to": "遂有三乘因果",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "皆有同意",
+      "to": "即有同异",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "若约佛尘",
+      "to": "若约佛乘",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "接不说如是是唯有一心",
+      "to": "即不说如是事，唯有一心",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "接不说如是是",
+      "to": "即不说如是事",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "非同非义",
+      "to": "非同非异",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "维持一层道，52153除佛，方便说",
+      "to": "唯此一乘道，无二亦无三，除佛方便说",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "维持一层道",
+      "to": "唯此一乘道",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "52153",
+      "to": "无二亦无三",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无二有三除佛",
+      "to": "无二亦无三，除佛",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "所以云为此一成道",
+      "to": "所以云：唯此一乘道",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "为此一成道",
+      "to": "唯此一乘道",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "实物可见，何以顾无臂生菩萨，便是如来，不应更见",
+      "to": "实无可见。何以故？无边身菩萨便是如来，不应更见",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "实物可见",
+      "to": "实无可见",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "何以顾",
+      "to": "何以故",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "皆是不必胜",
+      "to": "即是无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不必胜",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "吴碧生菩萨",
+      "to": "无边身菩萨",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无比生菩萨",
+      "to": "无边身菩萨",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "吾必生菩萨",
+      "to": "无边身菩萨",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无臂生菩萨",
+      "to": "无边身菩萨",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "毋必生菩萨",
+      "to": "无边身菩萨",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "吴碧生",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无比生",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "吾必生",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无臂生",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "毋必生",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无比少",
+      "to": "无边身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "无比法身",
+      "to": "无边法身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "随行好",
+      "to": "随形好",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "八十中谁行好",
+      "to": "八十种随形好",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "视线紫磨",
+      "to": "示现紫磨金身",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "视线32相",
+      "to": "示现三十二相",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "视线",
+      "to": "示现",
+      "source": "L5_v4.0",
+      "warning": "高风险，仅讲经示现语境"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "黄金水贵，落叶层层",
+      "to": "黄金虽贵，落眼成翳",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "落叶层层",
+      "to": "落眼成翳",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "黄金水贵",
+      "to": "黄金虽贵",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "在王爷自提",
+      "to": "在黄叶止啼",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "王爷自提",
+      "to": "黄叶止啼",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "绝妙不代",
+      "to": "绝妙绝待",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "三大阿僧集结",
+      "to": "三大阿僧祇劫",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "阿僧集结",
+      "to": "阿僧祇劫",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "三层教堂",
+      "to": "三乘教",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "忍者为之",
+      "to": "认贼为子",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "有必有必至佛",
+      "to": "有辟支佛",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "有必至佛",
+      "to": "辟支佛",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "渐进结转",
+      "to": "见境即转",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "飘起随风",
+      "to": "飘旗随风",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "一成为石油的话",
+      "to": "一乘为实有的话",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "一成为石油",
+      "to": "一乘为实有",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "如来咒即诸法如意",
+      "to": "如来者即诸法如义",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "如来咒",
+      "to": "如来者",
+      "source": "L5_v4.0",
+      "warning": "高风险，咒/者音近，仅讲经如来者语境"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "诸法如意",
+      "to": "诸法如义",
+      "source": "L5_v4.0",
+      "warning": "高风险，如意是常用词，仅金刚经语境"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "断肠的见解",
+      "to": "断常的见解",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "新的一种加速了",
+      "to": "新的一种枷锁了",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "一种加速了",
+      "to": "一种枷锁了",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "众生性故，佛性本净",
+      "to": "众生性垢，佛性本净",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "众生性故",
+      "to": "众生性垢",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "果商成佛",
+      "to": "果上成佛",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "因中修行果商成佛",
+      "to": "因中修行，果上成佛",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "唯有当妄想之息",
+      "to": "唯有当妄想止息",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "妄想之息",
+      "to": "妄想止息",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "无修无正",
+      "to": "无修无证",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "那就聊聊",
+      "to": "那就了了",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "绝命相应",
+      "to": "即名相应",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "霏患就不会成为犯法",
+      "to": "非幻就不会成为幻法",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "霏患",
+      "to": "非幻",
+      "source": "L5_v4.0",
+      "warning": "高风险，仅讲经非幻语境"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "这个剑一个念头写下来",
+      "to": "这个见这个念头歇下来",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "庄严巷",
+      "to": "庄严相",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "坐在线上",
+      "to": "着在相上",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "颠倒的剑，一种错误的直接",
+      "to": "颠倒的见，一种错误的知见",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "错误的直接",
+      "to": "错误的知见",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "理想见信",
+      "to": "离相见性",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "理想见性",
+      "to": "离相见性",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "典籍",
+      "from": "王博主持的瓦林洛",
+      "to": "黄檗祖师的《宛陵录》",
+      "source": "L5_v4.0"
+    },
+    {
+      "priority": 70,
+      "category": "典籍",
+      "from": "王博主师的瓦林洛",
+      "to": "黄檗祖师的《宛陵录》",
+      "source": "L5_v4.0"
+    }
+  ]
+}

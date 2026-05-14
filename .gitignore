@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# 中间产物（可复跑生成，不需版本控制）
+04\ 分析与处理/_intermediate.json
+
+# 音频原始文件（体积大，不入库）
+00\ 语音/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
