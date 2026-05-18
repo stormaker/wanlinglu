@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 from collections import Counter, defaultdict
 
-ROOT = Path('/Volumes/Docs/IO/proof')
+ROOT = Path('/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对')
 OUT_DIR = ROOT / '04 分析与处理'
 DICT_DIR = ROOT / '处理脚本和语料'
 

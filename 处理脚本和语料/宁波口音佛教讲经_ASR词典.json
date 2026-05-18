@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "4.0",
-    "date": "2026-05-14",
+    "version": "5.1",
+    "date": "2026-05-18",
     "source": "黄檗祖师《宛陵录》第 1、2 讲 ASR 错误归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 字段从高到低顺序做全局替换；同优先级内顺序无关",
-    "total_entries": 857,
+    "total_entries": 985,
     "changelog": [
       {
         "version": "1.0",
@@ -43,6 +43,16 @@
         "version": "4.0",
         "date": "2026-05-14",
         "note": "L5《宛陵录》全量回流 — 新增 89 条。覆盖：三十二相/佛性众生性/唯此一乘道/无边身菩萨 四段底本；无边身菩萨 12 变体；示现/随形好/黄叶止啼/绝妙绝待/阿僧祇劫 等术语；认贼为子/见境即转/枷锁/断常/了了 等高价值短语。"
+      },
+      {
+        "version": "5.0",
+        "date": "2026-05-18",
+        "note": "L6《宛陵录》全量回流 — 新增 82 条。覆盖：如来顶即是圆见/识海茫茫/不用求真唯须息见/内见外见俱错/文殊暂起二见/境不自境 六段底本；圆见多变体（原件/元件/缘劫）；三祖僧璨/证道歌/信心铭/见解之囚/八识田/无见顶相/圆成实性 新术语；职责→执着/封闭→分别/等闲无视→等闲无事 音变规律。"
+      },
+      {
+        "version": "5.1",
+        "date": "2026-05-18",
+        "note": "基于 L1-6 全量差异分析（1091 唯一错误对），自动归并 46 条新规则。扩展 _analyze.py 至 L6 语料。"
       }
     ]
   },
@@ -5835,6 +5845,985 @@
       "from": "王博主师的瓦林洛",
       "to": "黄檗祖师的《宛陵录》",
       "source": "L5_v4.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "如来定皆是缘劫亦无缘见故不落远边",
+      "to": "如来顶即是圆见，亦无圆见，故不落圆边",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "如来定皆是缘见亦无远见故不落圆边",
+      "to": "如来顶即是圆见，亦无圆见，故不落圆边",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "定皆是缘劫亦无缘见故不落远边",
+      "to": "顶即是圆见，亦无圆见，故不落圆边",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "亦无缘见故不落远边",
+      "to": "亦无圆见，故不落圆边",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "故不落远边",
+      "to": "故不落圆边",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "圆同太虚无牵无曰等闲无视",
+      "to": "圆同太虚，无欠无余，等闲无事",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "圆同太虚无欠无余等闲无视",
+      "to": "圆同太虚，无欠无余，等闲无事",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "无牵无曰",
+      "to": "无欠无余",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不用求真为序世界",
+      "to": "不用求真，唯须息见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "不用求真唯序实践",
+      "to": "不用求真，唯须息见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "唯序实践",
+      "to": "唯须息见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "为序世界",
+      "to": "唯须息见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "利剑外界遽挫佛道魔道俱恶",
+      "to": "内见外见俱错，佛道魔道俱恶",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "利剑外界遽挫",
+      "to": "内见外见俱错",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "界遽挫",
+      "to": "见俱错",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "文殊再气二剑陛下二体为三",
+      "to": "文殊暂起二见，贬向二铁围山",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "文殊再气二剑",
+      "to": "文殊暂起二见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "剑陛下二体为三",
+      "to": "见，贬向二铁围山",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "体为三",
+      "to": "铁围山",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "四海茫茫飘蓬无阻缘沉沉四海流转落飘蓬",
+      "to": "识海茫茫飘蓬无住，圆成沉识海流转若飘蓬",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "四海茫茫飘蓬无阻缘",
+      "to": "识海茫茫飘蓬无住，圆成",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "沉沉四海流转落飘蓬",
+      "to": "沉识海流转若飘蓬",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "前念濯尽及烦恼后念离境即菩提",
+      "to": "前念着境即烦恼，后念离境即菩提",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "濯尽及",
+      "to": "着境即",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "禁不自禁因心故今",
+      "to": "境不自境，因心故境",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "本质原则不加修正",
+      "to": "本自圆成，不假修正",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "何时事聊起",
+      "to": "何时是了期",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "周边之剑吴篇之剑",
+      "to": "周遍之见，无偏之见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "剑吴篇",
+      "to": "见无偏",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 100,
+      "category": "经文整句",
+      "from": "知道我知也学得也切勿也解脱也有道理也",
+      "to": "只道我知也、学得也、契悟也、解脱也、有道理也",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "吴建定下",
+      "to": "无见顶相",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "山竹生产大师",
+      "to": "三祖僧璨大师",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "祖师名",
+      "from": "山竹生产",
+      "to": "三祖僧璨",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "典籍",
+      "from": "郑大哥",
+      "to": "证道歌",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "典籍",
+      "from": "新型0厘米的",
+      "to": "信心铭",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "典籍",
+      "from": "新型0厘米",
+      "to": "信心铭",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "间接之丑间接之求",
+      "to": "见解之囚",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "间接之丑",
+      "to": "见解之囚",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "它是80题",
+      "to": "八识田",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 95,
+      "category": "禅宗术语",
+      "from": "80题",
+      "to": "八识田",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "原件原件",
+      "to": "圆见圆见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "件原件就",
+      "to": "见圆见即",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "建元时不见远见",
+      "to": "见圆时不见圆见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "愿愿与不愿",
+      "to": "圆圆与不圆",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "元成失信他就",
+      "to": "圆成实性就",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "元成失信他",
+      "to": "圆成实性",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主师",
+      "to": "黄檗祖师",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "原件",
+      "to": "圆见",
+      "source": "L6_v5.0",
+      "warning": "同音误换：原件=原始文件，仅在圆见语境有效，需逐条确认"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "元件",
+      "to": "圆见",
+      "source": "L6_v5.0",
+      "warning": "同音误换：元件=零件/组件，仅在圆见语境有效，需逐条确认"
+    },
+    {
+      "priority": 85,
+      "category": "禅宗术语",
+      "from": "缘劫",
+      "to": "圆见",
+      "source": "L6_v5.0",
+      "warning": "宁波话 yuán jiàn 音变，仅在圆见语境有效"
+    },
+    {
+      "priority": 85,
+      "category": "心性见知",
+      "from": "失信他",
+      "to": "实性",
+      "source": "L6_v5.0",
+      "warning": "高风险：失信（背信）与实性同音区，需确认上下文为圆成实性语境"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "质原则",
+      "to": "自圆成",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "全球的说",
+      "to": "权巧的说",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 80,
+      "category": "禅宗术语",
+      "from": "名为吴建定下",
+      "to": "名为\"无见顶相\"",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "等闲无视",
+      "to": "等闲无事",
+      "source": "L6_v5.0",
+      "warning": "等闲无视（故意忽视）与等闲无事（佛法境界）语义不同，须确认语境"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "吃地里",
+      "to": "次第里",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 75,
+      "category": "禅宗术语",
+      "from": "吃地",
+      "to": "次第",
+      "source": "L6_v5.0",
+      "warning": "宁波话 cì dì → cī di，仅在\"不在任何的吃地里\"语境有效"
+    },
+    {
+      "priority": 75,
+      "category": "心性见知",
+      "from": "着境即烦恼后念",
+      "to": "着境即烦恼，后念",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 70,
+      "category": "三身佛",
+      "from": "佛的发生",
+      "to": "佛的法身",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "坐在葡萄上",
+      "to": "坐在蒲团上",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "葡萄",
+      "to": "蒲团",
+      "source": "L6_v5.0",
+      "warning": "高风险：葡萄=水果，仅在\"坐禅/坐在\"语境有效"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "当中而矗立于",
+      "to": "当中而出离于",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "矗立",
+      "to": "出离",
+      "source": "L6_v5.0",
+      "warning": "矗立（高耸挺立）与出离（解脱）语义迥异，须上下文确认"
+    },
+    {
+      "priority": 70,
+      "category": "禅宗术语",
+      "from": "蛙云也好养云也好",
+      "to": "蛙泳也好仰泳也好",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "一种直接因为都是堕落",
+      "to": "一种知解，因为都是堕落",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "立一个支架",
+      "to": "立一个知见",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "支架",
+      "to": "知见",
+      "source": "L6_v5.0",
+      "warning": "支架（建筑构件）与知见（知识见解）音近，须确认语境为修行场景"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "在封闭一个境界",
+      "to": "在分别一个境界",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "封闭",
+      "to": "分别",
+      "source": "L6_v5.0",
+      "warning": "封闭（密封/关闭）与分别（佛法：分别计度）音近，须确认语境"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "分辨率",
+      "to": "分别",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "去讯息去靠近",
+      "to": "去熏习，去靠近",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "讯息",
+      "to": "熏习",
+      "source": "L6_v5.0",
+      "warning": "讯息（消息/信息）与熏习（薰陶习练）音近，须确认语境为修行场景"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "不在知见上做火机",
+      "to": "不在知见上做活计",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "做火机",
+      "to": "做活计",
+      "source": "L6_v5.0",
+      "warning": "火机（打火机）与活计（营生/手艺）音近，须确认\"做…活计\"语境"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "不会照做不会攀缘",
+      "to": "不会造作不会攀缘",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "心性见知",
+      "from": "妄想艺术心里",
+      "to": "妄想意识心里",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "学得也切勿也解脱也",
+      "to": "学得也、契悟也、解脱也",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "间就",
+      "to": "见即",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "养云",
+      "to": "仰泳",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 55,
+      "category": "禅宗术语",
+      "from": "间接之求",
+      "to": "见解之囚",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 55,
+      "category": "心性见知",
+      "from": "谁用谁控",
+      "to": "随用随空",
+      "source": "L6_v5.0"
+    },
+    {
+      "priority": 40,
+      "category": "音变-高风险",
+      "from": "职责",
+      "to": "执着",
+      "source": "L6_v5.0",
+      "warning": "极高风险：职责（duty）是高频常用词，仅在\"没有职责/减除职责\"佛法语境替换，需人工逐条确认"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "就是",
+      "to": "祖师",
+      "source_count": 10,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "皆明",
+      "to": "即名",
+      "source_count": 4,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "主是",
+      "to": "祖师",
+      "source_count": 4,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "三身佛",
+      "from": "发生",
+      "to": "法身",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "就是",
+      "to": "”祖师",
+      "source_count": 3,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "这是",
+      "to": "即使",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "主",
+      "to": "祖”",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "比生",
+      "to": "边身",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "璧生",
+      "to": "边身",
+      "source_count": 3,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "一个",
+      "to": "的",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "石油",
+      "to": "实有",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "是啊",
+      "to": "说",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "了吗",
+      "to": "么",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "直接",
+      "to": "知见",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "就是他",
+      "to": "祖师",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "的发",
+      "to": "法",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "食物",
+      "to": "“实无",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "之间",
+      "to": "知见",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "性它",
+      "to": "心",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 40,
+      "category": "宗派",
+      "from": "中文",
+      "to": "宗门",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "间接",
+      "to": "见解",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "测试",
+      "to": "出世",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "悸不易",
+      "to": "既不异",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "误会",
+      "to": "污秽",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "果合成",
+      "to": "何曾",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "星他",
+      "to": "心",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "名著",
+      "to": "明珠",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "福建",
+      "to": "“佛见”",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "全球",
+      "to": "权巧",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "建造过",
+      "to": "见障故”",
+      "source_count": 2,
+      "auto_generated": true
+    },
+    {
+      "priority": 30,
+      "category": "其他",
+      "from": "鉴赏",
+      "to": "见上",
+      "source_count": 2,
+      "auto_generated": true,
+      "warning": "短词替换可能误伤，需视上下文"
+    },
+    {
+      "priority": 20,
+      "category": "欢迎语",
+      "from": "扇子式筒秀",
+      "to": "善知识同修",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主持的我零落",
+      "to": "黄檗祖师的宛陵录",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "空调繁盛购进",
+      "to": "下凡圣净垢",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "繁盛情",
+      "to": "凡圣",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "王博主",
+      "to": "黄檗祖",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "金甲繁硕有效",
+      "to": "经讲凡所有相",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "再说佛性",
+      "to": "在说“佛心",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "维持一层",
+      "to": "“唯此一乘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "这个一层",
+      "to": "”这个“一乘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "这个一层它",
+      "to": "一乘",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 65,
+      "category": "禅宗术语",
+      "from": "一层到他",
+      "to": "“一乘道”",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 85,
+      "category": "祖师名",
+      "from": "但无诸见皆是不必胜王博主是",
+      "to": "”黄檗祖师",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "太远这个是它是80题",
+      "to": "攀缘这个识是八识田",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 70,
+      "category": "心性见知",
+      "from": "简繁盛的碱",
+      "to": "见凡圣的见",
+      "source_count": 1,
+      "auto_generated": true
+    },
+    {
+      "priority": 90,
+      "category": "禅宗术语",
+      "from": "识姬望",
+      "to": "息机忘",
+      "source_count": 1,
+      "auto_generated": true
     }
   ]
 }

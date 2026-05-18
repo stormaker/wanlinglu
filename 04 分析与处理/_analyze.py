@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """
 ASR ↔ 精校稿 差异分析 + n-gram 回归分析
-基于黄檗《宛陵录》第 1-3 讲全量语料
+基于黄檗《宛陵录》全量语料（L1-6）
 
 输出：
 - 底本章节定位.md
-- ASR错误对照_第N讲.md (3 个)
+- ASR错误对照_第N讲.md
 - ASR错误对照_合并版.md
 - ngram回归分析.md
-- 错误对(asr→正确).tsv  机读 (供 v2.0 词典生成)
+- 错误对(asr→正确).tsv  机读 (供词典生成)
 """
 import re
 import os
@@ -17,24 +17,36 @@ import difflib
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path('/Volumes/Docs/IO/proof')
+ROOT = Path('/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对')
 ASR_DIR = ROOT / '02 语音稿'
 GOLD_DIR = ROOT / '03 精校稿'
 OUT_DIR = ROOT / '04 分析与处理'
 DICT_DIR = ROOT / '处理脚本和语料'
 BENCH_FILE = ROOT / '01 底本' / '黄檗断际禅师宛陵录_底本_古籍版.txt'
 
+# 可用讲次：自动检测 02 语音稿/ 下的文件
+AVAILABLE_LECTURES = sorted(
+    int(p.stem.split('_')[2])
+    for p in ASR_DIR.glob('黄檗祖师_宛陵录_*_语音稿.txt')
+    if p.stem.split('_')[2].isdigit()
+)
+
 # ============================================================
 # Step 1: 读 + 清洗
 # ============================================================
 def normalize(text: str) -> str:
-    """归一化：移除发言人时间戳/换行/空格/标题元数据"""
+    """归一化：移除发言人时间戳/换行/空格/标题元数据/Markdown 标记"""
     # 去掉文件首部元数据（前 2-3 行）
     text = re.sub(r'^黄檗祖师.*\n.*\n', '', text)
     # 去掉 "发言人 HH:MM" 时间戳行
     text = re.sub(r'发言人\s*\d+\s*\d+:\d+', '', text)
     text = re.sub(r'\d+:\d+:\d+', '', text)
     text = re.sub(r'\d+:\d+', '', text)
+    # 去掉 Markdown 标记（**bold** / *italic* / # 标题 / [link](...) 等）
+    text = re.sub(r'\*{1,3}', '', text)
+    text = re.sub(r'#{1,6}\s', '', text)
+    text = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', text)
+    text = re.sub(r'[_`~>|\\]', '', text)
     # 去掉换行 + 空格
     text = re.sub(r'\s+', '', text)
     # 去标点（仅用于 diff，不影响最终输出）
@@ -42,8 +54,12 @@ def normalize(text: str) -> str:
 
 
 def load_pair(n: int):
+    """加载第 n 讲 ASR 与精校稿；精校稿支持 .txt 和 .md 两种扩展名"""
     asr_path = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt'
+    # 精校稿：优先 .txt，再 .md
     gold_path = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
+    if not gold_path.exists():
+        gold_path = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
     asr = asr_path.read_text(encoding='utf-8')
     gold = gold_path.read_text(encoding='utf-8')
     return asr, gold
@@ -214,7 +230,15 @@ def main():
     by_lecture = {}
     lecture_bench_hits = {}
 
-    for n in [1, 2, 3]:
+    print(f"  检测到讲次：{AVAILABLE_LECTURES}")
+
+    for n in AVAILABLE_LECTURES:
+        # 跳过没有精校稿的讲次
+        gold_txt = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
+        gold_md  = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
+        if not gold_txt.exists() and not gold_md.exists():
+            print(f"\n--- 第 {n} 讲：精校稿未找到，跳过 ---")
+            continue
         print(f"\n--- 第 {n} 讲 ---")
         asr_raw, gold_raw = load_pair(n)
         pairs, asr_clean, gold_clean = extract_error_pairs(asr_raw, gold_raw)
