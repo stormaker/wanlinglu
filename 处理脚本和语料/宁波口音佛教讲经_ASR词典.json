@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "5.1",
-    "date": "2026-05-18",
+    "version": "6.2.1",
+    "date": "2026-05-25",
     "source": "黄檗祖师《宛陵录》第 1、2 讲 ASR 错误归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 字段从高到低顺序做全局替换；同优先级内顺序无关",
-    "total_entries": 985,
+    "total_entries": 1703,
     "changelog": [
       {
         "version": "1.0",
@@ -53,6 +53,26 @@
         "version": "5.1",
         "date": "2026-05-18",
         "note": "基于 L1-6 全量差异分析（1091 唯一错误对），自动归并 46 条新规则。扩展 _analyze.py 至 L6 语料。"
+      },
+      {
+        "version": "6.0",
+        "date": "2026-05-24",
+        "note": "L7《宛陵录》全量回流 — 新增 186 条。覆盖：夫求法者/不著佛求法求众求/问和尚说法何得言无僧亦无法/实无一法可得名坐道场/悟法本空唤作空如来藏/本来无一物何处有尘埃 六段底本；僧/自性/本心/诸见/法相/无为僧 等核心术语；音变：主持→祖师/阴森→音声/义务→一物/合成→何曾/财阀→禅法/加杀→袈裟/租界→诸见。"
+      },
+      {
+        "version": "6.1",
+        "date": "2026-05-25",
+        "note": "L7《宛陵录》全量回归学习 v2 — 删除 14 条 P30 误伤规则 (一个→的/这是→即使/直接→知见/主→祖\"等)，新增 363 条 L7 暴露的精准规则。覆盖：付此心法时/法法何曾法/心经无智亦无得/拈花示众大迦叶破颜微笑/认影为身/执相为实/实无一法可得名坐道场/不起诸见/唤作空如来藏/六祖坛经本来无一物/逍遥何所论/野鹤/姑且/尘埃/见若无住。"
+      },
+      {
+        "version": "6.2",
+        "date": "2026-05-25",
+        "note": "L7 二轮精修 — 删除 v6.0 误伤规则后，L7 ASR 真实文本暴露新残差。补充 204 条精准规则：主持/祖师/这是啊/中文（被宗门覆盖）/即是迷/即是妄/维持信心了了/法他不知法/法即是心/能所对立/无所得/见月须忘指/牢笼/野鹤/逍遥论。"
+      },
+      {
+        "version": "6.2.1",
+        "date": "2026-05-25",
+        "note": "修复 L4 误伤：删除'因为他的心→因为它的性'泛化规则（仅限'它的性会自然起用'语境）。L4 残差从 39 → 38。"
       }
     ]
   },
@@ -1846,15 +1866,6 @@
     {
       "priority": 30,
       "category": "其他",
-      "from": "主使",
-      "to": "祖师",
-      "source_count": 3,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
       "from": "中心",
       "to": "真性",
       "source_count": 3,
@@ -1929,15 +1940,6 @@
       "warning": "短词替换可能误伤，需视上下文"
     },
     {
-      "priority": 30,
-      "category": "其他",
-      "from": "他这",
-      "to": "它只",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
       "priority": 90,
       "category": "禅宗术语",
       "from": "袭击望",
@@ -1948,26 +1950,8 @@
     {
       "priority": 30,
       "category": "其他",
-      "from": "指责",
-      "to": "执着",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
       "from": "灭性",
       "to": "密信",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "主事",
-      "to": "祖师",
       "source_count": 2,
       "auto_generated": true,
       "warning": "短词替换可能误伤，需视上下文"
@@ -6434,63 +6418,10 @@
       "warning": "极高风险：职责（duty）是高频常用词，仅在\"没有职责/减除职责\"佛法语境替换，需人工逐条确认"
     },
     {
-      "priority": 30,
-      "category": "其他",
-      "from": "就是",
-      "to": "祖师",
-      "source_count": 10,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "皆明",
-      "to": "即名",
-      "source_count": 4,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "主是",
-      "to": "祖师",
-      "source_count": 4,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
       "priority": 40,
       "category": "三身佛",
       "from": "发生",
       "to": "法身",
-      "source_count": 3,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "就是",
-      "to": "”祖师",
-      "source_count": 3,
-      "auto_generated": true
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "这是",
-      "to": "即使",
-      "source_count": 3,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "主",
-      "to": "祖”",
       "source_count": 3,
       "auto_generated": true,
       "warning": "短词替换可能误伤，需视上下文"
@@ -6516,55 +6447,11 @@
     {
       "priority": 30,
       "category": "其他",
-      "from": "一个",
-      "to": "的",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
       "from": "石油",
       "to": "实有",
       "source_count": 2,
       "auto_generated": true,
       "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "是啊",
-      "to": "说",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "了吗",
-      "to": "么",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "直接",
-      "to": "知见",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "就是他",
-      "to": "祖师",
-      "source_count": 2,
-      "auto_generated": true
     },
     {
       "priority": 30,
@@ -6584,37 +6471,10 @@
       "auto_generated": true
     },
     {
-      "priority": 30,
-      "category": "其他",
-      "from": "之间",
-      "to": "知见",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "性它",
-      "to": "心",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
       "priority": 40,
       "category": "宗派",
       "from": "中文",
       "to": "宗门",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "间接",
-      "to": "见解",
       "source_count": 2,
       "auto_generated": true,
       "warning": "短词替换可能误伤，需视上下文"
@@ -6665,15 +6525,6 @@
     {
       "priority": 30,
       "category": "其他",
-      "from": "名著",
-      "to": "明珠",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
-    },
-    {
-      "priority": 30,
-      "category": "其他",
       "from": "福建",
       "to": "“佛见”",
       "source_count": 2,
@@ -6695,15 +6546,6 @@
       "to": "见障故”",
       "source_count": 2,
       "auto_generated": true
-    },
-    {
-      "priority": 30,
-      "category": "其他",
-      "from": "鉴赏",
-      "to": "见上",
-      "source_count": 2,
-      "auto_generated": true,
-      "warning": "短词替换可能误伤，需视上下文"
     },
     {
       "priority": 20,
@@ -6824,6 +6666,4539 @@
       "to": "息机忘",
       "source_count": 1,
       "auto_generated": true
+    },
+    {
+      "from": "作佛求不作法秋不作中秋",
+      "to": "著佛求不著法求不著众求",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不作中秋过无声",
+      "to": "不著众求故无僧",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不作法求",
+      "to": "不著法求",
+      "priority": 100,
+      "category": "经文整句",
+      "warning": "仅在经文语境，日常口语中'不做法'不可替换"
+    },
+    {
+      "from": "不做中求",
+      "to": "不著众求",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不作佛求",
+      "to": "不著佛求",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "合成法",
+      "to": "何曾法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不寤一法",
+      "to": "不悟一法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不正一法",
+      "to": "不证一法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "王博主持的王陵路",
+      "to": "黄檗祖师的宛陵录",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "王陵路",
+      "to": "宛陵录",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "祖\"持",
+      "to": "祖师",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "舍利佛",
+      "to": "舍利弗",
+      "priority": 95,
+      "category": "居士/历史人物"
+    },
+    {
+      "from": "楼主",
+      "to": "六祖",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "做一个佛球",
+      "to": "着了一个佛求",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "做一个佛像",
+      "to": "着一个佛相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "安利",
+      "to": "安立",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在佛教语境，日常'安利'（推荐）不可替换"
+    },
+    {
+      "from": "望子",
+      "to": "忘指",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'见月须忘指'语境"
+    },
+    {
+      "from": "倾尽",
+      "to": "亲近",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "之事",
+      "to": "知识",
+      "priority": 85,
+      "category": "其他",
+      "warning": "仅在'善知识'语境"
+    },
+    {
+      "from": "个家无佛",
+      "to": "这个讲\"无佛\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "做事说",
+      "to": "祖师说",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "释放诸佛",
+      "to": "十方诸佛",
+      "priority": 85,
+      "category": "三身佛"
+    },
+    {
+      "from": "释放",
+      "to": "十方",
+      "priority": 85,
+      "category": "三身佛",
+      "warning": "仅在佛教'十方诸佛'语境"
+    },
+    {
+      "from": "加杀",
+      "to": "袈裟",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "纵向",
+      "to": "众相",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "无尾声",
+      "to": "无为僧",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "坐在了剑",
+      "to": "着在了见",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "租界",
+      "to": "诸见",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "租见",
+      "to": "诸见",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "财阀",
+      "to": "禅法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "此地",
+      "to": "次第",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'纠结次第'语境，日常'此地'不可替换"
+    },
+    {
+      "from": "发现",
+      "to": "法相",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'着于法相'语境，日常'发现'不可替换"
+    },
+    {
+      "from": "合成",
+      "to": "何曾",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'何曾分别'语境，日常'合成'不可替换"
+    },
+    {
+      "from": "秋求",
+      "to": "求求",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "还是个秋",
+      "to": "还是个求",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "家法鲁法语",
+      "to": "讲\"法如筏喻\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "无法他",
+      "to": "\"无法\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不作",
+      "to": "\"不著",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在经文语境'不作佛求/法求/众求'，日常'不作'不可替换"
+    },
+    {
+      "from": "做石油",
+      "to": "作实有",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "义务",
+      "to": "一物",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'没有一物可以执着'语境，日常'义务'不可替换"
+    },
+    {
+      "from": "阴森",
+      "to": "音声",
+      "priority": 70,
+      "category": "音变-高风险"
+    },
+    {
+      "from": "法成",
+      "to": "法尘",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "重罚",
+      "to": "真法",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'重罚针法→真法真法'语境"
+    },
+    {
+      "from": "针法",
+      "to": "真法",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他不是他",
+      "to": "不识它",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "静无望",
+      "to": "净无妄",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "望之",
+      "to": "妄自",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "通通",
+      "to": "统统",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "看物",
+      "to": "开悟",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "尽情",
+      "to": "精进",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "制约的一个受制",
+      "to": "指月的一根手指",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "法注释的精神他可以夺掉",
+      "to": "祖师的经论读了",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "多多精多愣了这是啊",
+      "to": "读经读论了只是",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "拆一个扇子麝",
+      "to": "参一个善知识",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "人的自信蛇的本性",
+      "to": "认得自性识得本心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "主是他在前面",
+      "to": "祖师在前面把",
+      "priority": 70,
+      "category": "祖师名"
+    },
+    {
+      "from": "淡淡的这是鸡",
+      "to": "荡荡的只是饥",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "说等等",
+      "to": "所得的",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "是是我们本性",
+      "to": "识自我们本心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不着佛求他",
+      "to": "祖师说\"不著佛求\"",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "增进",
+      "to": "尊敬",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "心行出面",
+      "to": "心行处灭",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "也不是在说",
+      "to": "这也不是在",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "在有求的向外有求什么",
+      "to": "有求的求善知识",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "不知中求他",
+      "to": "\"不著众求\"",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "因无所求",
+      "to": "应无所求",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "这是我们本有的自信",
+      "to": "只是我们本有的自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "启发我们人的自信",
+      "to": "启发我们认得自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不着一个声像",
+      "to": "不着一个僧相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "清静无望",
+      "to": "清净无妄",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "自信生在中",
+      "to": "性僧在宗",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "做了的佛球",
+      "to": "着了一个佛求",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "佛这的字",
+      "to": "佛这一个字",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "一个流就是",
+      "to": "的一个瘤祖师",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "探求的佛相",
+      "to": "攀求一个佛相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "佛是我们的本性",
+      "to": "佛是我们的本心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "身也是本性",
+      "to": "僧也是本心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "新外在建立",
+      "to": "心外建立",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "因无所求无所求",
+      "to": "应无所求无所求",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "安利一个佛",
+      "to": "安立一个佛",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "法成而不是",
+      "to": "法尘而不是",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "各种佛法注释",
+      "to": "各种佛祖师的经论",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "住在法的一个",
+      "to": "着在法的",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "越是很尽情",
+      "to": "越是很精进",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "见月须望子",
+      "to": "见月须忘指",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不着法求他也不是",
+      "to": "祖师说\"不著法求\"也不是",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "把今天的文字",
+      "to": "把经论的文字",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "替我们看物",
+      "to": "替我们开悟",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "去拆一个扇子",
+      "to": "去参一个善知识",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "通通都是在",
+      "to": "统统都是在",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "去倾尽善之事",
+      "to": "去亲近善知识",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "求的无所求",
+      "to": "求个\"无所求\"",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "就是说不作佛",
+      "to": "祖师说\"不著佛",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "也不是在说否定",
+      "to": "这也不是在否定",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "个家无佛他",
+      "to": "这个讲\"无佛\"他",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不做一个佛像",
+      "to": "不着一个佛相",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "阿弥陀佛释放诸佛",
+      "to": "阿弥陀佛十方诸佛",
+      "priority": 70,
+      "category": "三身佛"
+    },
+    {
+      "from": "这是自信的发生",
+      "to": "只是自性的法身",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "本心它即是佛",
+      "to": "本心即是佛",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "金刚经家法鲁法语",
+      "to": "金刚经讲\"法如筏喻\"",
+      "priority": 70,
+      "category": "典籍"
+    },
+    {
+      "from": "这样是物不是",
+      "to": "这样子无不是",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "种种的财阀",
+      "to": "种种的禅法",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "纠结此地那",
+      "to": "纠结次第那",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "终于发现了",
+      "to": "着于法相了",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "此无法他只",
+      "to": "此\"无法\"他只",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不向外望之去",
+      "to": "不向外妄自去",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "这个生死梵语",
+      "to": "这个僧是梵语",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "神这个身在",
+      "to": "僧这个僧在",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "愁上加杀",
+      "to": "穿上袈裟",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "就叫生了这个生",
+      "to": "就叫僧了这个僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "也叫无尾声",
+      "to": "也叫\"无为僧\"",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "那屋不是神草木",
+      "to": "无不是僧草木",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "没有分别的一个纵向",
+      "to": "没有分别的一个众相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "呈现一体亲近",
+      "to": "呈现一体清净",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "自心清静无望",
+      "to": "自心清净无妄",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "当下便是自信生",
+      "to": "当下便是自性僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "何得言无生也无法",
+      "to": "何得言无僧亦无法",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "学生他坐在了剑相",
+      "to": "学人他着在了见相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "做了一个佛球那便是",
+      "to": "着了一个佛求那便是",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "受不住这个佛像它",
+      "to": "殊不知这个佛相",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "探求一个佛像探求佛像",
+      "to": "攀求一个佛相攀求佛相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "生那是在新",
+      "to": "僧那是在心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "是是我们本性而已",
+      "to": "识自我们本心而已",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不着佛求他也不是说",
+      "to": "祖师说\"不著佛求\"也不是说",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "不做法求这个法",
+      "to": "\"不著法求\"这个法",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "说等等凡是",
+      "to": "所得的凡是",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "法成而不是重罚",
+      "to": "法尘而不是真法",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "住在法的一个概念",
+      "to": "着在法的概念",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不做中求就是",
+      "to": "\"不著众求\"就是",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "在有求的向外有求",
+      "to": "有求的求",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "通通都是在心外",
+      "to": "统统都是在心外",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "不知中求他也不是",
+      "to": "\"不著众求\"也不是",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "这是我们本有的自信外面",
+      "to": "只是我们本有的自性外面",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "启发我们人的自信蛇的本",
+      "to": "启发我们认得自性识得本",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "主是他在前面把佛法身",
+      "to": "祖师他在前面把佛法僧",
+      "priority": 70,
+      "category": "祖师名"
+    },
+    {
+      "from": "求的无所求那还是个秋求",
+      "to": "求个\"无所求\"那还是个求求",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "淡淡的这是鸡来吃饭",
+      "to": "荡荡的只是饥来吃饭",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "就是说不作佛求故无佛",
+      "to": "祖师说\"不著佛求故无佛\"",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "个家无佛他也不是在谤佛",
+      "to": "这个讲\"无佛\"他也不是在谤佛",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不做一个佛像那个无相",
+      "to": "不着一个佛相那个无相",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "阿弥陀佛释放诸佛他只是",
+      "to": "阿弥陀佛十方诸佛他只是",
+      "priority": 70,
+      "category": "三身佛"
+    },
+    {
+      "from": "这是自信的发生与自信",
+      "to": "只是自性的法身自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "本心它即是佛向外求佛",
+      "to": "本心即是佛向外求佛",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "金刚经家法鲁法语也就是",
+      "to": "金刚经讲\"法如筏喻\"也就是说",
+      "priority": 70,
+      "category": "典籍"
+    },
+    {
+      "from": "这样是物不是佛法于",
+      "to": "这样子无不是佛法于",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "种种的财阀其实都是",
+      "to": "种种的禅法其实都是",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "纠结此地那便是终于",
+      "to": "纠结次第那便是着于",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "不向外望之去执着法",
+      "to": "不向外妄自去执着法",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不作中秋过无声就是",
+      "to": "不著众求故无僧就是",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "这个生死梵语如果翻译",
+      "to": "这个僧是梵语如果翻译",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "愁上加杀就叫生了这个生",
+      "to": "穿上袈裟就叫僧了这个僧",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "也叫无尾声当心中不着",
+      "to": "也叫\"无为僧\"当心中不着",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不着一个声像那么一切",
+      "to": "不着一个僧相那么一切",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "那屋不是神草木瓦石",
+      "to": "无不是僧草木瓦石",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "没有分别的一个纵向但是",
+      "to": "没有分别的一个众相但是",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "呈现一体亲近海中之声",
+      "to": "呈现一体清净海众之僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "自心清静无望那么当下",
+      "to": "自心清净无妄那么当下",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "当下便是自信生在中门",
+      "to": "当下便是自性僧在宗门",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "何得言无生也无法在这个",
+      "to": "何得言无僧亦无法在这个",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "学生他坐在了剑相上",
+      "to": "学人他着在了见相上",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "做了一个佛球那便是一大",
+      "to": "着了一个佛求那便是一大",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "受不住这个佛相它正是",
+      "to": "殊不知这个佛相正是",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "探求一个佛相探求佛相的",
+      "to": "攀求一个佛相攀求佛相的",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "生那是在新外在建立",
+      "to": "僧那是在心外建立",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "是是我们本性而已总是",
+      "to": "识自我们本心而已总是",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不着佛求他也不是说不去",
+      "to": "祖师说\"不著佛求\"也不是说不去",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "不做法求这个法不是靠求",
+      "to": "\"不著法求\"这个法不是靠求",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "住在法的一个概念里那就是",
+      "to": "着在法的概念里那就是",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不做中求就是不靠求生来求",
+      "to": "\"不著众求\"就是不靠求僧来求",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "不知中求他也不是说我们就",
+      "to": "\"不著众求\"也不是说我们就",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "32",
+      "to": "三十二",
+      "priority": 60,
+      "category": "三身佛",
+      "warning": "仅在佛教'三十二相'语境"
+    },
+    {
+      "from": "受不住",
+      "to": "殊不知",
+      "priority": 40,
+      "category": "音变-高风险",
+      "warning": "需视上下文，'受不住'本身是有效词"
+    },
+    {
+      "from": "不著中秋",
+      "to": "不著众求",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不着众求故无生",
+      "to": "不著众求故无僧",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不能接入了",
+      "to": "不能见如来",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不能接入",
+      "to": "不能见如来",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "心境当中也说无知亦无道",
+      "to": "心经当中也说无智亦无得",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "在心境当中",
+      "to": "在心经当中",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "无知亦无道",
+      "to": "无智亦无得",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "十五一法可得",
+      "to": "实无一法可得",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "食物一法可得",
+      "to": "实无一法可得",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "食物少法可得",
+      "to": "实无少法可得",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "实无少法可得名阿耨多罗三藐三菩提",
+      "to": "实无少法可得，名阿耨多罗三藐三菩提",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "复次心法是法法何曾法",
+      "to": "付此心法时，法法何曾法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "复次心法是法",
+      "to": "付此心法时",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "释迦牟尼佛说法法、合成法",
+      "to": "释迦牟尼佛说\"法法何曾法\"",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "释迦牟尼佛说法法合成法",
+      "to": "释迦牟尼佛说\"法法何曾法\"",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不传一法它名为叫传法",
+      "to": "不传一法，它名为传法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不得一法它名为叫德法",
+      "to": "不得一法，它名为得法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不寤一法它名为叫物法",
+      "to": "不悟一法，它名为悟法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不正一法它名为叫正法",
+      "to": "不证一法，它名为证法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "无法无本心思解心心法",
+      "to": "无法无本心，始解心心法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "思解心心法",
+      "to": "始解心心法",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "本来无一物何处有尘埃若得此中意销遥和所能",
+      "to": "本来无一物，何处有尘埃。若得此中意，逍遥何所论",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "销遥和所能",
+      "to": "逍遥何所论",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "唤作空如来照",
+      "to": "唤作空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "空如来照",
+      "to": "空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不空如来照",
+      "to": "不空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "不空如来掌",
+      "to": "不空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "空如来掌",
+      "to": "空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "实无一法可得名坐道场",
+      "to": "实无一法可得，名坐道场",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "实无一法可得名为坐道场",
+      "to": "实无一法可得，名为坐道场",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "悟法本空换者空如来藏",
+      "to": "悟法本空，唤作空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "悟法本空换这空如来照",
+      "to": "悟法本空，唤作空如来藏",
+      "priority": 100,
+      "category": "经文整句"
+    },
+    {
+      "from": "佛陀当年烟花主事大家时颇言微笑",
+      "to": "佛陀当年拈花示众，大迦叶破颜微笑",
+      "priority": 95,
+      "category": "公案"
+    },
+    {
+      "from": "烟花主事大家时颇言微笑",
+      "to": "拈花示众，大迦叶破颜微笑",
+      "priority": 95,
+      "category": "公案"
+    },
+    {
+      "from": "烟花主事大家时",
+      "to": "拈花示众大迦叶",
+      "priority": 95,
+      "category": "公案"
+    },
+    {
+      "from": "烟花主事",
+      "to": "拈花示众",
+      "priority": 95,
+      "category": "公案"
+    },
+    {
+      "from": "颇言微笑",
+      "to": "破颜微笑",
+      "priority": 95,
+      "category": "公案"
+    },
+    {
+      "from": "祖大迦叶",
+      "to": "大迦叶",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "各大家族的一个传法偈",
+      "to": "跟大迦叶的一个传法偈",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "各大家族的的传法偈",
+      "to": "跟大迦叶的一个传法偈",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "各大家族",
+      "to": "跟大迦叶",
+      "priority": 95,
+      "category": "祖师名",
+      "warning": "仅在'当时各大家族传法'语境，日常'各大家族'不可替换"
+    },
+    {
+      "from": "大波涅盘经",
+      "to": "大般涅槃经",
+      "priority": 95,
+      "category": "典籍"
+    },
+    {
+      "from": "我说法49年",
+      "to": "我说法四十九年",
+      "priority": 95,
+      "category": "经文整句"
+    },
+    {
+      "from": "六祖大师在坛经里面的一句记",
+      "to": "六祖大师在《坛经》里面的一句偈",
+      "priority": 95,
+      "category": "典籍"
+    },
+    {
+      "from": "坛经里面的一句记",
+      "to": "《坛经》里面的一句偈",
+      "priority": 95,
+      "category": "典籍"
+    },
+    {
+      "from": "楼主大师在坛经里面",
+      "to": "六祖大师在《坛经》里面",
+      "priority": 95,
+      "category": "典籍"
+    },
+    {
+      "from": "留住在告诉我们",
+      "to": "六祖在告诉我们",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "任赢只剩",
+      "to": "认影为身",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "指向为实任赢只剩",
+      "to": "执相为实，认影为身",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "指向为实",
+      "to": "执相为实",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我们一般人着象的一个通病",
+      "to": "我们一般人着相的一个通病",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一般人着象",
+      "to": "一般人着相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "回头任性",
+      "to": "回头认心",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "他尊重的法则是回头任性",
+      "to": "真正的法则是回头认心",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我的说法那就是心所限的的相",
+      "to": "\"我在说法\"那只是心所显现的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心所限的",
+      "to": "心所显现的",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心相大众去制作",
+      "to": "心相当真执着",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "大众去制作",
+      "to": "当真执着",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'把心相大众去制作'语境"
+    },
+    {
+      "from": "心不齐诸忘见",
+      "to": "心不起诸妄见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心不齐诸望见",
+      "to": "心不起诸妄见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心不齐",
+      "to": "心不起",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'心不起诸见'语境"
+    },
+    {
+      "from": "凡事有一件不齐",
+      "to": "凡是一见不起",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "凡事一件不齐",
+      "to": "凡是一见不起",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一件不齐",
+      "to": "一见不起",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "当下即时到场",
+      "to": "当下即是道场",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "即时到场",
+      "to": "即是道场",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'当下即时到场'语境"
+    },
+    {
+      "from": "铺头上",
+      "to": "蒲团上",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'道场不在铺头上'语境"
+    },
+    {
+      "from": "不在铺头上",
+      "to": "不在蒲团上",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不在铺头",
+      "to": "不在蒲团",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "鲜血葫芦阎鹤",
+      "to": "闲闲乎如野鹤",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "葫芦阎鹤",
+      "to": "闲闲乎如野鹤",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "如赤子鲜血",
+      "to": "如赤子闲闲乎",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "鲜血葫芦",
+      "to": "闲闲乎如",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "阎鹤",
+      "to": "野鹤",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "古签一个名字而已",
+      "to": "姑且一个名字而已",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "古签一个名字",
+      "to": "姑且一个名字",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "古签",
+      "to": "姑且",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'古签一个名字'语境"
+    },
+    {
+      "from": "换者空如来",
+      "to": "唤作空如来",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "换这空如来",
+      "to": "唤作空如来",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "换做空",
+      "to": "唤作空",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如来照他是",
+      "to": "如来藏，是我们",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如来照",
+      "to": "如来藏",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'空如来藏/不空如来藏'语境"
+    },
+    {
+      "from": "如来造",
+      "to": "如来藏",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如来掌",
+      "to": "如来藏",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "陈艾",
+      "to": "尘埃",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "这个陈艾",
+      "to": "这个尘埃",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "起薪",
+      "to": "起心",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'当我们没有起薪→起心'语境"
+    },
+    {
+      "from": "我们自己的剑上",
+      "to": "我们自己的见上",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "尘埃他不在外面他只是在我们自己的剑上",
+      "to": "尘埃不在外面，只是在我们自己的见上",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "剑若无助尘埃自控",
+      "to": "见若无住，尘埃自空",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "剑若无助",
+      "to": "见若无住",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "尘埃自控",
+      "to": "尘埃自空",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "空见无物不知不觉的生意",
+      "to": "空寂无物，不执不取的深义",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "空见无物",
+      "to": "空寂无物",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "不知不觉的生意",
+      "to": "不执不取的深义",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "不知不觉的",
+      "to": "不执不取的",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'本心空寂无物不知不觉'语境"
+    },
+    {
+      "from": "祖”张",
+      "to": "自在",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "一种祖”张",
+      "to": "一种自在",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "油也不成油",
+      "to": "有也不曾有",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "这个油也不成油",
+      "to": "这个有也不曾有",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "空它不成空这个油也不成油",
+      "to": "空它不曾空，这个有也不曾有",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "空它不成空",
+      "to": "空它不曾空",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它不成空",
+      "to": "它不曾空",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "祖”持回答",
+      "to": "祖师回答",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "祖”事大家",
+      "to": "祖师大迦叶",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "祖”",
+      "to": "祖师",
+      "priority": 85,
+      "category": "祖师名",
+      "warning": "仅在'祖\"持/祖\"事'残留语境"
+    },
+    {
+      "from": "做事当作在说法",
+      "to": "祖师当作在说法",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "把做事当作",
+      "to": "把祖师当作",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "再榨取此法语",
+      "to": "在抓取这个话语",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "再榨取",
+      "to": "在抓取",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'向外再榨取话语'语境"
+    },
+    {
+      "from": "此法语",
+      "to": "这个话语",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'再抓取此法语'语境"
+    },
+    {
+      "from": "立刻了自性",
+      "to": "离开了自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "立刻了",
+      "to": "离开了",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'离开了本心立刻了自信→离开'语境"
+    },
+    {
+      "from": "那就是在取经那就是在出手",
+      "to": "那就是在取境，那就是在处所",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "那就是在出手",
+      "to": "那就是在处所",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "在取经那就是在出手",
+      "to": "在取境，那就是在处所",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "什么是牵手呢什么是触手呢",
+      "to": "什么是处所呢？",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "什么是牵手呢",
+      "to": "什么是处所呢",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "什么是触手呢",
+      "to": "",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "L7 ASR 把'什么是处所'重复并误识别为牵手/触手，需删除冗余"
+    },
+    {
+      "from": "法亦无法法界自性",
+      "to": "法亦无法，法即是心",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法界自性就是说",
+      "to": "法即是心，祖师说",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "佛爷说这个经典是法",
+      "to": "佛陀也说这个经典是法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "佛爷说",
+      "to": "佛陀也说",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'佛陀也说经典是法'语境"
+    },
+    {
+      "from": "劣点是法",
+      "to": "律典是法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "劣点",
+      "to": "律典",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'经典是法律典是法'语境"
+    },
+    {
+      "from": "他不知法因信故有法",
+      "to": "法不自法，因心故有法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "法他不知法",
+      "to": "法不自法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "因信故有法",
+      "to": "因心故有法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心若不生这个法它成何神奇",
+      "to": "心若不生，这个法从何生起",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它成何神奇",
+      "to": "从何生起",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "成何神奇",
+      "to": "从何生起",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'法成何神奇→法从何生起'语境"
+    },
+    {
+      "from": "法外有心可恶法",
+      "to": "法外有心可悟法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "可恶法",
+      "to": "可悟法",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'法外有心可悟法'语境"
+    },
+    {
+      "from": "他就是心心就是法理心无法礼法无心",
+      "to": "法就是心，心就是法，离心无法，离法无心",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "理心无法礼法无心",
+      "to": "离心无法，离法无心",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "理心无法",
+      "to": "离心无法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "礼法无心",
+      "to": "离法无心",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "发这个无法他",
+      "to": "法。这个\"无法\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "发这个无法",
+      "to": "法。这个\"无法\"",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'印的法/这个无法'语境"
+    },
+    {
+      "from": "伐他本质空",
+      "to": "法本自空",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "伐他本质",
+      "to": "法本自",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'是法本自空'语境"
+    },
+    {
+      "from": "本心的一个流入",
+      "to": "本心的一个流露",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "流入一个显露",
+      "to": "流露一个显露",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这里总是无本心",
+      "to": "这里祖师讲\"无本心\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这里总是无本心他",
+      "to": "这里祖师讲\"无本心\"他",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "他维持信心聊聊法法鲁鲁",
+      "to": "它唯是心心了了，法法如如",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "维持信心聊聊法法鲁鲁",
+      "to": "唯是心心了了，法法如如",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "维持信心",
+      "to": "唯是心心",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'唯是心心了了'语境"
+    },
+    {
+      "from": "聊聊法法鲁鲁",
+      "to": "了了，法法如如",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "心自见性法治解法",
+      "to": "心自见心，法自解法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "心自见性",
+      "to": "心自见心",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'心自见心法自解法'语境"
+    },
+    {
+      "from": "性法治解法",
+      "to": "心法自解法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法治解法",
+      "to": "法自解法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "不起任何的祖”见",
+      "to": "不起任何的诸见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "任何的祖”见",
+      "to": "任何的诸见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "祖”见",
+      "to": "诸见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "中道茶",
+      "to": "真道场",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "道茶的核心",
+      "to": "道场的核心",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "道茶",
+      "to": "道场",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'中道场/真道场'语境"
+    },
+    {
+      "from": "什么叫做做道场",
+      "to": "什么叫做\"坐道场\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "叫做做道场",
+      "to": "叫做\"坐道场\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "物无所得",
+      "to": "悟无所得",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "就是物无所得",
+      "to": "就是悟无所得",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "既不求刊物",
+      "to": "既不求开悟",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "刊物",
+      "to": "开悟",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'既不求刊物→开悟'语境"
+    },
+    {
+      "from": "不去躲避伏魔",
+      "to": "不去躲避魔",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "躲避伏魔",
+      "to": "躲避魔",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不起租界",
+      "to": "不起诸见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "组件它就像一乘层油垢",
+      "to": "诸见就像一层层油垢",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这些组件",
+      "to": "这些诸见",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'这些诸见就像油垢'语境"
+    },
+    {
+      "from": "一乘层油垢",
+      "to": "一层层油垢",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "粘护住",
+      "to": "粘糊住",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "佛见法见僧见众生见生死界涅盘见",
+      "to": "佛见、法见、僧见、众生见、生死见、涅槃见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "生死界涅盘见",
+      "to": "生死见、涅槃见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "涅盘见",
+      "to": "涅槃见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "凡说有见",
+      "to": "凡所有见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "凡说有见这是租界",
+      "to": "凡所有见，即是诸见",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "悟道来的无所多",
+      "to": "悟到个\"无所得\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "无所多",
+      "to": "无所得",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'悟到个无所得'语境"
+    },
+    {
+      "from": "悟的一个无法克割",
+      "to": "悟一个无法可得",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "无法克割",
+      "to": "无法可得",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "克割",
+      "to": "可得",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'无法克割→无法可得'语境"
+    },
+    {
+      "from": "那就是你有得之处那就是我",
+      "to": "那即是迷；有得之处，那即是妄",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "有得之处那就是我",
+      "to": "有得之处，那即是妄",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "之处那就是我",
+      "to": "之处，那即是妄",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'有得之处即是妄'语境"
+    },
+    {
+      "from": "有求之处那就是你有得之处",
+      "to": "有求之处，那即是迷；有得之处",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "之处那就是你",
+      "to": "之处，那即是迷",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'有求之处即是迷'语境"
+    },
+    {
+      "from": "有实效实行",
+      "to": "有实相实性",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "实效实行",
+      "to": "实相实性",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'没有任何一个法有实相实性'语境"
+    },
+    {
+      "from": "再讲一个庙又再讲一个庙又",
+      "to": "讲一个妙用、妙有",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "再讲一个庙",
+      "to": "讲一个妙用",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'讲一个妙用妙有'语境"
+    },
+    {
+      "from": "这个庙有",
+      "to": "这个妙有",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "庙有也不是真有",
+      "to": "妙有也不是真有",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "犬心",
+      "to": "传心",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'真正的传心'语境"
+    },
+    {
+      "from": "正因为什么也没喘",
+      "to": "正因为什么也没传",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "什么也没喘",
+      "to": "什么也没传",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "他在大波涅盘经上说过",
+      "to": "他在《大般涅槃经》上说过",
+      "priority": 85,
+      "category": "典籍"
+    },
+    {
+      "from": "他没有处处",
+      "to": "它没有处所",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "没有处处哪个",
+      "to": "没有处所，那个",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "因为自性他没有处处",
+      "to": "因为自性它没有处所",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "它只是一个神秘的像",
+      "to": "都只是一个生灭的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "神秘的像",
+      "to": "生灭的相",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'音声都是生灭的相'语境"
+    },
+    {
+      "from": "外援幻音",
+      "to": "外缘幻影",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "都是外援幻音",
+      "to": "都是外缘幻影",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "言语阴森里",
+      "to": "言语音声里",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "这一个阴森的影子",
+      "to": "这一个音声的影子",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "在当中月亮",
+      "to": "把手指头当真月亮",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "也不在外面身也不在外面",
+      "to": "也不在外面，僧也不在外面",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "佛是我们的本心法也是本心身也是本心",
+      "to": "佛是我们的本心，法也是本心，僧也是本心",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "向外求佛求法求生那是在心外建立",
+      "to": "向外求佛求法求僧，那是在心外建立",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "也不求法也不求生也不求",
+      "to": "法也不求，僧也不求",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "别求佛求法求生",
+      "to": "别求佛求法求僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "即使",
+      "to": "只是",
+      "priority": 70,
+      "category": "其他",
+      "warning": "高频！ASR'即使'误识，绝大多数应替换为'只是'。但'即使'本身是有效连词，需视上下文"
+    },
+    {
+      "from": "祖师在这个地方知见回答",
+      "to": "祖师在这个地方直接回答",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "这个地方知见回答",
+      "to": "这个地方直接回答",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "看也不是手",
+      "to": "也不是说",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'无所求看也不是说不修行'语境"
+    },
+    {
+      "from": "无所求看也不是手",
+      "to": "无所求，也不是说",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "蛇的本心",
+      "to": "识得本心",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'认得自性蛇的本心→识得本心'语境"
+    },
+    {
+      "from": "认得自性蛇的本心",
+      "to": "认得自性，识得本心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不认得他不是他",
+      "to": "不认得它，不识它",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他可以夺掉",
+      "to": "读了",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'经论读了一大堆'语境"
+    },
+    {
+      "from": "经论的精神他可以夺掉一大堆",
+      "to": "经论读了一大堆",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "多多精多愣了",
+      "to": "读经读论了",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "这是租界",
+      "to": "即是诸见",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'凡所有见即是诸见'语境"
+    },
+    {
+      "from": "心相大众",
+      "to": "心相当真",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "祖师在这里就呵斥道你们",
+      "to": "祖师在这里就呵斥道：你们",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我们一般人着象",
+      "to": "我们一般人着相",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "着象",
+      "to": "着相",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'一般人着相通病'语境"
+    },
+    {
+      "from": "佛陀当年烟花",
+      "to": "佛陀当年拈花",
+      "priority": 70,
+      "category": "公案"
+    },
+    {
+      "from": "烟花示众",
+      "to": "拈花示众",
+      "priority": 70,
+      "category": "公案"
+    },
+    {
+      "from": "但是影像它游来游去造影的心但是我们造影的这颗心他不曾游来游去",
+      "to": "但是影像有来有去，我们造影的这颗心不曾有来有去",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "它游来游去",
+      "to": "有来有去",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'影像有来有去'语境"
+    },
+    {
+      "from": "他不曾游来游去",
+      "to": "不曾有来有去",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "造影的心",
+      "to": "造影的这颗心",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'造影的心不曾有来有去'语境"
+    },
+    {
+      "from": "我们欣赏的一个影像",
+      "to": "我们心上的一个影像",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "我们欣赏的",
+      "to": "我们心上的",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'我们心上的一个影像'语境"
+    },
+    {
+      "from": "它是雾",
+      "to": "是物吧",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'山河大地是物吧'语境"
+    },
+    {
+      "from": "因为他的心会自然起用",
+      "to": "因为它的性会自然起用",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他的心会自然",
+      "to": "它的性会自然",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'它的性会自然起用'语境"
+    },
+    {
+      "from": "当我们没有起薪",
+      "to": "当我们没有起心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "没有义务可以去执着",
+      "to": "没有一物可以去执着",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "没有义务可以去安利",
+      "to": "没有一物可以去安立",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "佛他也不会说服你",
+      "to": "那么佛也不会束缚你",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "也不会说服你",
+      "to": "也不会束缚你",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'佛也不会束缚你'语境"
+    },
+    {
+      "from": "说服你",
+      "to": "束缚你",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'佛不会束缚你'语境"
+    },
+    {
+      "from": "只是即使啊在家里吃饭",
+      "to": "只是饥来吃饭",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "即使啊在家里吃饭",
+      "to": "饥来吃饭",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'饥来吃饭困来睡觉'语境"
+    },
+    {
+      "from": "困了就睡觉",
+      "to": "困来睡觉",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "热的时候去凉",
+      "to": "热的时候取凉",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "去凉寒的时候香火",
+      "to": "取凉，寒的时候向火",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "寒的时候香火",
+      "to": "寒的时候向火",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "再说一个自在那也是在戏弄了",
+      "to": "再说一个自在，那也是在戏论了",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "也是在戏弄了",
+      "to": "也是在戏论了",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'再说自在那也是在戏论'语境"
+    },
+    {
+      "from": "在戏弄了",
+      "to": "在戏论了",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "何须还再弄一个什么修行再弄一个什么境界呢",
+      "to": "何须还再论一个什么修行，再论一个什么境界呢",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "再弄一个什么修行",
+      "to": "再论一个什么修行",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "再弄一个什么境界",
+      "to": "再论一个什么境界",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "什么可问的",
+      "to": "什么可论的",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'还有什么可论的'语境"
+    },
+    {
+      "from": "还有什么可问的呢即使言语道断",
+      "to": "还有什么可论的呢？只是言语道断",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "销遥",
+      "to": "逍遥",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "去世界的享乐",
+      "to": "去世间享乐",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "世界的享乐",
+      "to": "世间享乐",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'游山玩水去世间享乐'语境"
+    },
+    {
+      "from": "不是自相矛盾么",
+      "to": "不是自相矛盾了吗",
+      "priority": 70,
+      "category": "其他",
+      "warning": "ASR 漏'了吗'，需补"
+    },
+    {
+      "from": "自相矛盾了么",
+      "to": "自相矛盾了吗",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "我说法四十九年不成说过",
+      "to": "我说法四十九年，不曾说过",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "四十九年不成说过",
+      "to": "四十九年，不曾说过",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "不成说过一个字",
+      "to": "不曾说过一个字",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "他也只是写言语",
+      "to": "他也只是闲言语",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "若把这些写言语",
+      "to": "若把这些闲言语",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "写言语",
+      "to": "闲言语",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'祖师只是闲言语'语境"
+    },
+    {
+      "from": "声音和响动去当做了永恒的自信",
+      "to": "声音和响动当作了永恒的自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "闻声接过",
+      "to": "闻声即过",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "闲闲的淡淡的",
+      "to": "闲闲的荡荡的",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "淡淡的只是饥来吃饭",
+      "to": "荡荡的只是饥来吃饭",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "淡淡的",
+      "to": "荡荡的",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'闲闲的荡荡的'语境，日常'淡淡的'不可替换"
+    },
+    {
+      "from": "真心无体无所不在",
+      "to": "祖师说，\"真心无体，无所不在\"",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这就好比在水里面的波浪",
+      "to": "这就好比在水上面的波浪",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "波浪不就是谁吗",
+      "to": "波浪不就是水吗",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "波浪与这个谁",
+      "to": "波浪与这个水",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "不就是谁吗",
+      "to": "不就是水吗",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'波浪不就是水吗'语境"
+    },
+    {
+      "from": "与这个谁",
+      "to": "与这个水",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'波浪与这个水什么关系'语境"
+    },
+    {
+      "from": "不攀佛不执着法不依身",
+      "to": "不攀佛、不执着法、不依僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "本来心外无佛心外无法心外吾身",
+      "to": "本来心外无佛，心外无法，心外无僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "心外吾身",
+      "to": "心外无僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不拜佛不执着法不依身",
+      "to": "不攀佛，不执着法，不依僧",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "那就早已经离开了本心立刻了自信",
+      "to": "那早已经离开了本心，离开了自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "求一个放下那还是没有放下",
+      "to": "求一个\"放下\"，那还是没有放下",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "你放下也别榨取",
+      "to": "连放下也别抓取",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "也别榨取",
+      "to": "也别抓取",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'连放下也别抓取'语境"
+    },
+    {
+      "from": "心里头不着一个法界",
+      "to": "心里头不着一个法见",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "不着一个法界",
+      "to": "不着一个法见",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'不着一个法见'语境"
+    },
+    {
+      "from": "祖师说不着法求他也不是事",
+      "to": "祖师说\"不著法求\"，也不是",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "他也不是事",
+      "to": "他也不是",
+      "priority": 70,
+      "category": "经文整句",
+      "warning": "仅在'也不是说不读经'语境"
+    },
+    {
+      "from": "也不是事就叫",
+      "to": "也不是叫",
+      "priority": 70,
+      "category": "经文整句"
+    },
+    {
+      "from": "当成一个高高在上的一个神灵",
+      "to": "当成一个高高在上的神明",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "高高在上的一个神灵",
+      "to": "高高在上的神明",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "在执着于外向",
+      "to": "是执着于外相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "都是妄想在执着于外向",
+      "to": "都是妄想，是执着于外相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "向外求佛凡是迷佛不向外求",
+      "to": "向外求佛便是迷佛；不向外求",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "凡是迷佛",
+      "to": "便是迷佛",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'向外求佛便是迷佛'语境"
+    },
+    {
+      "from": "无外在妄想自佛",
+      "to": "无外在妄想之佛",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "无外在妄想",
+      "to": "无外在妄想之",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "翻译成宗门的话",
+      "to": "翻译成中文的话",
+      "priority": 70,
+      "category": "其他",
+      "warning": "L7 ASR'宗门'误识为'中文'，需替回"
+    },
+    {
+      "from": "在中门指示中文里面",
+      "to": "在宗门里面",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "中门指示中文里面",
+      "to": "宗门里面",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "在中门",
+      "to": "在宗门",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'在宗门里面'语境"
+    },
+    {
+      "from": "佛法身它都是我们",
+      "to": "佛法僧都是我们",
+      "priority": 70,
+      "category": "三身佛"
+    },
+    {
+      "from": "里面佛法身",
+      "to": "里面，佛法僧",
+      "priority": 70,
+      "category": "三身佛"
+    },
+    {
+      "from": "那便是真正的求法若有所求",
+      "to": "那便是真正的求法。若有所求",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "那全体皆是福",
+      "to": "那全体皆是佛",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "全体皆是福",
+      "to": "全体皆是佛",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'若无所求那全体皆是佛'语境"
+    },
+    {
+      "from": "因为有求见苦无求简乐",
+      "to": "因为有求皆苦，无求皆乐",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "有求见苦",
+      "to": "有求皆苦",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "无求简乐",
+      "to": "无求皆乐",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "求见苦",
+      "to": "求皆苦",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'有求皆苦'语境"
+    },
+    {
+      "from": "简乐",
+      "to": "皆乐",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'无求皆乐'语境"
+    },
+    {
+      "from": "这一念升起来",
+      "to": "这一念生起来",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心中若有求这一念升起来",
+      "to": "心中若有\"求\"这一念生起来",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一执着就离自信就远了",
+      "to": "一执着，离自性就远了",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "离自信就远了",
+      "to": "离自性就远了",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "离自信",
+      "to": "离自性",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'离自性就远了'语境"
+    },
+    {
+      "from": "有一个众生可是而了",
+      "to": "便有一个众生可舍",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "可是而了",
+      "to": "可舍",
+      "priority": 70,
+      "category": "禅宗术语",
+      "warning": "仅在'有一个众生可舍'语境"
+    },
+    {
+      "from": "去爱去向外去探求",
+      "to": "总是爱向外去攀求",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他总是去爱去向外",
+      "to": "他总是爱向外",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "攀求佛相的这么一个圆",
+      "to": "攀求佛相的这么一个缘",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "这么一个圆",
+      "to": "这么一个缘",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'攀求佛相的这么一个缘'语境"
+    },
+    {
+      "from": "不要在心当中去安立",
+      "to": "不要在心中去安立",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "心当中去安立",
+      "to": "心中去安立",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "诸如自信他就会被",
+      "to": "真如自性，就会被",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "诸如自信",
+      "to": "真如自性",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'诸如自性→真如自性'语境"
+    },
+    {
+      "from": "概念名下",
+      "to": "概念、名相",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'文字概念名相'语境"
+    },
+    {
+      "from": "名下当这两个宝贝",
+      "to": "名相当成宝贝",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "当这两个宝贝",
+      "to": "当成宝贝",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "把它当作究竟的宝贝",
+      "to": "把它们当作究竟的宝贝",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "了反而是向外",
+      "to": "凡是向外",
+      "priority": 70,
+      "category": "其他",
+      "warning": "仅在'凡是向外有求'语境"
+    },
+    {
+      "from": "去学的法门了反而",
+      "to": "去学一个法门。凡",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "在心外求香",
+      "to": "在心外求相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "在心外在找安心",
+      "to": "在心外找安心",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "真正的身宝",
+      "to": "真正的僧宝",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "真正的身宝他不在佛堂里",
+      "to": "真正的僧宝，他不在佛堂里",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他就在自信的清静无染之处",
+      "to": "他就在自性的清净无染之处",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "自信的清静无染",
+      "to": "自性的清净无染",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "清静无染",
+      "to": "清净无染",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "祖师则是叫我们",
+      "to": "祖师只是叫我们",
+      "priority": 70,
+      "category": "祖师名",
+      "warning": "仅在'祖师只是叫我们'语境"
+    },
+    {
+      "from": "心中又多长出来一个流",
+      "to": "心中又多长出来的一个瘤",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "又多长出来一个流",
+      "to": "又多长出来一个瘤",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一个流就是说佛",
+      "to": "一个瘤。祖师说，\"佛",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这一份逍遥他也",
+      "to": "这一份逍遥，也",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "因为本质圆满自在",
+      "to": "因为本自圆满自在",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "本质圆满",
+      "to": "本自圆满",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'本自圆满自在'语境"
+    },
+    {
+      "from": "是法无拘束",
+      "to": "法无拘束",
+      "priority": 70,
+      "category": "其他"
+    },
+    {
+      "from": "都是我们自心显现的一个像",
+      "to": "都是我们自心显现的一个相",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他们仿佛修得越是很尽情",
+      "to": "他们仿佛修得越是很精进",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "也许他们的职责",
+      "to": "也许他们的执着",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "他们的职责",
+      "to": "他们的执着",
+      "priority": 70,
+      "category": "心性见知",
+      "warning": "仅在'修得越精进执着越深'语境"
+    },
+    {
+      "from": "这个法界恰恰正是",
+      "to": "这个法见恰恰正是",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "你们住在法的一个概念里那就是一味毒药",
+      "to": "你们着在法的概念里，那就是一味毒药",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "概念里那就是一味毒药",
+      "to": "概念里，那就是一味毒药",
+      "priority": 70,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "与善知识同行吉祥如意",
+      "to": "善知识同修，吉祥如意",
+      "priority": 70,
+      "category": "欢迎"
+    },
+    {
+      "from": "与善知识同行",
+      "to": "善知识同修",
+      "priority": 70,
+      "category": "欢迎"
+    },
+    {
+      "from": "好我们今天先学习到这里与善知识",
+      "to": "好，我们今天先学习到这里。善知识",
+      "priority": 70,
+      "category": "欢迎"
+    },
+    {
+      "from": "心中本来无相的诸如自信",
+      "to": "心中本来无相的真如自性",
+      "priority": 70,
+      "category": "心性见知"
+    },
+    {
+      "from": "所以主持他就给我们",
+      "to": "所以祖师他就给我们",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "所在这个时候主持回答说",
+      "to": "在这个时候，祖师回答说",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "时候主持回答说",
+      "to": "时候，祖师回答说",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "时候主持回答",
+      "to": "时候，祖师回答",
+      "priority": 95,
+      "category": "祖师名"
+    },
+    {
+      "from": "不著法秋不著中秋",
+      "to": "不著法求，不著众求",
+      "priority": 95,
+      "category": "经文整句"
+    },
+    {
+      "from": "不著中秋应无所求",
+      "to": "不著众求，应无所求",
+      "priority": 95,
+      "category": "经文整句"
+    },
+    {
+      "from": "不着众求故无生这段话",
+      "to": "不著众求故无僧。这段话",
+      "priority": 95,
+      "category": "经文整句"
+    },
+    {
+      "from": "故无生这段话",
+      "to": "故无僧。这段话",
+      "priority": 95,
+      "category": "经文整句"
+    },
+    {
+      "from": "做了一个佛球",
+      "to": "着了一个佛求",
+      "priority": 90,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一个流就是说佛这一个字",
+      "to": "一个瘤。祖师说，\"佛\"这一个字",
+      "priority": 90,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "出来一个流",
+      "to": "出来的一个瘤",
+      "priority": 90,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "主持他就给我们",
+      "to": "祖师他就给我们",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "主持他在前面",
+      "to": "祖师他在前面",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "主持回答说如果",
+      "to": "祖师回答说，如果",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "主持回答说",
+      "to": "祖师回答说",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "所以主持",
+      "to": "所以祖师",
+      "priority": 85,
+      "category": "祖师名",
+      "warning": "高风险！'主持'是常用词，仅在'所以祖师'语境替换"
+    },
+    {
+      "from": "这是啊叫我们",
+      "to": "只是叫我们",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "这是啊在家里吃饭",
+      "to": "只是饥来吃饭",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "这是啊在家里",
+      "to": "只是饥来",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "这是啊",
+      "to": "只是",
+      "priority": 85,
+      "category": "其他",
+      "warning": "L7 ASR 高频，'这是啊'多为口语错位，需视上下文（'就是啊'语气词不动）"
+    },
+    {
+      "from": "它名为叫物法",
+      "to": "它名为悟法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它名为叫正法",
+      "to": "它名为证法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "叫物法",
+      "to": "悟法",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'名为悟法'语境"
+    },
+    {
+      "from": "叫正法",
+      "to": "证法",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'名为证法'语境"
+    },
+    {
+      "from": "那就是你若无所求那全体皆是佛",
+      "to": "那即是迷；若无所求，那全体皆是佛",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "若有所求那就是你",
+      "to": "若有所求，那即是迷",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "有求之处那就是你",
+      "to": "有求之处，那即是迷",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "法无拘束的一种主张",
+      "to": "法无拘束的一种自在",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "无拘束的一种主张",
+      "to": "无拘束的一种自在",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一种主张当不再去求佛",
+      "to": "一种自在。当不再去求佛",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "所以说无佛他这是无外在妄想",
+      "to": "所以说无佛，只是无外在妄想",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "他这是无外在妄想",
+      "to": "只是无外在妄想",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "他这是我们自性",
+      "to": "只是我们自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "他这是我们",
+      "to": "只是我们",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'他这是我们自性/本心'语境"
+    },
+    {
+      "from": "它这是我们",
+      "to": "只是我们",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'它这是我们心上的影像'语境"
+    },
+    {
+      "from": "它这是我们心上",
+      "to": "只是我们心上",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "它不是在指剃了头",
+      "to": "不是指剃了头",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "它不是在指",
+      "to": "不是指",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'这个僧不是指剃了头'语境"
+    },
+    {
+      "from": "真正的一个神这个身",
+      "to": "真正的一个僧。这个\"僧\"",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "一个神这个身在这个地方",
+      "to": "一个僧。这个\"僧\"在这个地方",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "就叫生了这个生它",
+      "to": "就叫僧了，这个\"僧\"",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "生了这个生它",
+      "to": "僧了这个\"僧\"",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "一切山河大地那屋不是神",
+      "to": "一切山河大地无不是僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "山河大地那屋不是神",
+      "to": "山河大地无不是僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "草木瓦石也是神",
+      "to": "草木瓦石也是僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "也是神所以说无声",
+      "to": "也是僧。所以说，无僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "所以说无声这是没有",
+      "to": "所以说，无僧，只是没有",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "无声这是没有分别",
+      "to": "无僧，只是没有分别",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "海中之声就是与自心",
+      "to": "海众之僧，就是于自心",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "海中之声",
+      "to": "海众之僧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "自性蛇的本心",
+      "to": "自性、识得本心",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "翻译成宗门",
+      "to": "翻译成中文",
+      "priority": 85,
+      "category": "其他",
+      "warning": "L7 ASR'中文'被误识为'宗门'"
+    },
+    {
+      "from": "所以祖师说尊重求法的人",
+      "to": "所以祖师说，真正求法的人",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "祖师说尊重求法",
+      "to": "祖师说，真正求法",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "尊重求法的人",
+      "to": "真正求法的人",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "本心而已总是说不着佛求他也不是说",
+      "to": "本心而已。祖师说\"不著佛求\"，也不是说",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "总是说不着佛求他",
+      "to": "祖师说\"不著佛求\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "总是说不着佛求",
+      "to": "祖师说\"不著佛求\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如是他说不着法求他也不是事就叫我们",
+      "to": "祖师说\"不著法求\"，也不是叫我们",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如是他说不着法求他也不是事",
+      "to": "祖师说\"不著法求\"，也不是",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "如是他说不着法求",
+      "to": "祖师说\"不著法求\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "不知中求他也不是说",
+      "to": "\"不著众求\"，也不是说",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "这个讲无佛他也不是在谤佛",
+      "to": "这个讲\"无佛\"，也不是在谤佛",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "讲无佛他也不是",
+      "to": "讲\"无佛\"，也不是",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "此无法他只是",
+      "to": "此\"无法\"，只是",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "所以说法他不知法因心故有法",
+      "to": "所以说，法不自法，因心故有法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "他不知法因心故有法",
+      "to": "法不自法，因心故有法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "心若不生这个法它成何",
+      "to": "心若不生，这个法从何",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "这个法它成何",
+      "to": "这个法从何",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它就是心心就是法他不是心外面",
+      "to": "就是心心就是法。不是心外面",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它就是心心就是法他",
+      "to": "就是心心就是法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法他尊重的法则是回头认心",
+      "to": "真正的法是回头认心",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法他尊重的法则",
+      "to": "真正的法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "他尊重的法则",
+      "to": "真正的法",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'真正的法是回头认心'语境"
+    },
+    {
+      "from": "我的说法那就是心所限的一个相",
+      "to": "\"我在说法\"那只是心所显现的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我的说法那就是心所限的",
+      "to": "\"我在说法\"那只是心所显现的",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我的说法那就",
+      "to": "\"我在说法\"那只",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "他维持信心聊聊法法鲁鲁这是心自见性法治解法",
+      "to": "它唯是心心了了，法法如如，只是心自见心，法自解法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "可以去安立这意思我们看到",
+      "to": "可以去安立。所以说，我们看到",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "这意思我们看到",
+      "to": "所以说，我们看到",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'可以去安立这意思我们看到'语境"
+    },
+    {
+      "from": "山河大地它是雾",
+      "to": "山河大地，是物吧",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "它是雾当然是物",
+      "to": "是物吧，当然是物",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "但是影像它游来游去造影的心",
+      "to": "但是影像有来有去，造影的这颗心",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "影像它游来游去",
+      "to": "影像有来有去",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一物它是私有的",
+      "to": "一物是实有的",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "它是私有的",
+      "to": "是实有的",
+      "priority": 85,
+      "category": "禅宗术语",
+      "warning": "仅在'一物是实有的'语境"
+    },
+    {
+      "from": "因为他的心会自然",
+      "to": "因为它的性会自然",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "去世间享乐他这是我们自性",
+      "to": "去世间享乐，只是我们自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "享乐他这是我们",
+      "to": "享乐，只是我们",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "不是说要把筏去空掉",
+      "to": "不是说要把法给空掉",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "要把筏去空掉",
+      "to": "要把法给空掉",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "把筏去空掉",
+      "to": "把法给空掉",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "筏去空掉了",
+      "to": "法给空掉了",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "从梵文翻译过来那就是本来无一物",
+      "to": "从梵文翻译过来，即是本来无一物",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "翻译过来那就是本来",
+      "to": "翻译过来，即是本来",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "也不利于法不成一物",
+      "to": "也不立一法，不成一物",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "不利于法",
+      "to": "不立一法",
+      "priority": 85,
+      "category": "经文整句",
+      "warning": "仅在'不立一法，不成一物'语境"
+    },
+    {
+      "from": "讲一个妙用又这是从不空",
+      "to": "讲一个妙用、妙有，是从不空",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "妙用又这是",
+      "to": "妙用、妙有，是",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "本来无一物它是留住在告诉",
+      "to": "\"本来无一物\"，是六祖在告诉",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "它是留住在告诉",
+      "to": "是六祖在告诉",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "他只是在真正的见到见佛",
+      "to": "只是在真正地见佛",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "真正的见到见佛",
+      "to": "真正地见佛",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "的见到见佛",
+      "to": "地见佛",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'真正地见佛'语境"
+    },
+    {
+      "from": "都是我们自己耳朵听来的头脑记住的",
+      "to": "都是我们自己耳朵听来的、头脑记住的",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "只是是求个无所求",
+      "to": "即使是求个\"无所求\"",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "只是是求个",
+      "to": "即使是求个",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "v6.1 把'即使'换成'只是'后此句受影响，需还原"
+    },
+    {
+      "from": "无求皆乐只是是求",
+      "to": "无求皆乐。即使是求",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "是人行邪道不能接入了",
+      "to": "是人行邪道，不能见如来",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "向外在抓取此法语",
+      "to": "向外在抓取这个话语",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "抓取此法语",
+      "to": "抓取这个话语",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "此法语听这个道理",
+      "to": "这个话语，听这个道理",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "当见我是个人是个说法者",
+      "to": "当见\"我\"是一个人、一个说法者",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "当见我是个人",
+      "to": "当见\"我\"是一个人",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "一切万法都成了一个旺就是说真心无体",
+      "to": "一切万法都成了一个妄。祖师说，\"真心无体\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "一切万法都成了一个旺",
+      "to": "一切万法都成了一个妄",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "都成了一个旺",
+      "to": "都成了一个妄",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "一个旺就是说",
+      "to": "一个妄。祖师说，\"",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法亦无法法即是心就是说我们在",
+      "to": "法亦无法，法即是心。祖师说，我们",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法即是心就是说我们",
+      "to": "法即是心。祖师说，我们",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法即是心就是说",
+      "to": "法即是心。祖师说，",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "这句话他虽然说是",
+      "to": "这句偈，虽然说是",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "这句话他虽然",
+      "to": "这句偈，虽然",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "句话他虽然",
+      "to": "句偈，虽然",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "心心相印的发",
+      "to": "心心相印的法。",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心心相印的发这个无法",
+      "to": "心心相印的法。这个\"无法\"",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "心心相印的法这个无法他不是说",
+      "to": "心心相印的法。这个\"无法\"，不是说",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "在心上不立一个法界在那个无法之处",
+      "to": "在心上不立一个法见，在无法之处",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "不立一个法界在那个",
+      "to": "不立一个法见，在",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "一个法界在那个无法",
+      "to": "一个法见，在无法",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "法界在那个无法之处",
+      "to": "法见，在无法之处",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "本心的一个流入一个显露",
+      "to": "本心的一个流露",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一个流入一个显露",
+      "to": "一个流露",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这里祖师讲无本心他",
+      "to": "这里祖师讲\"无本心\"，他",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "祖师讲无本心他",
+      "to": "祖师讲\"无本心\"，他",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "变成两种可以抓取",
+      "to": "变成了一种可以抓取",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "也不去执着能知能觉的一个本心的一个下",
+      "to": "也不执着\"能知能觉的一个本心\"的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "能知能觉的一个本心的一个下",
+      "to": "\"能知能觉的一个本心\"的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "一个本心的一个下",
+      "to": "一个本心\"的相",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "金刚经讲法如筏喻也就是过河",
+      "to": "《金刚经》讲\"法如筏喻\"，也就是说过了河",
+      "priority": 85,
+      "category": "典籍"
+    },
+    {
+      "from": "讲法如筏喻也就是",
+      "to": "讲\"法如筏喻\"，也就是说",
+      "priority": 85,
+      "category": "典籍"
+    },
+    {
+      "from": "法如筏喻也就是过河",
+      "to": "\"法如筏喻\"，也就是说过了河",
+      "priority": 85,
+      "category": "典籍"
+    },
+    {
+      "from": "心中若有求这一念",
+      "to": "心中若有\"求\"这一念",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "去学一个法门了反而是向外有求",
+      "to": "去学一个法门。凡是向外有求",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "法门了反而是向外",
+      "to": "法门。凡是向外",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "不要去把这个心相大众去制作",
+      "to": "不要去把这个心相当真执着",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这个心相大众去制作",
+      "to": "这个心相当真执着",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "这个时候他不是断灭",
+      "to": "这个时候，不是断灭",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "真法它不是求来的它是我们本来就有即使",
+      "to": "真法不是求来的，它是我们本来就有，只是",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "真法它不是求来的",
+      "to": "真法不是求来的",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "它是我们本来就有即使",
+      "to": "它是我们本来就有，只是",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "本来就有即使我们",
+      "to": "本来就有，只是我们",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "我们自己不认得他不是他",
+      "to": "我们自己不认得它，不识它",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "他不是他但是",
+      "to": "它不识它。但是",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'不识它'语境"
+    },
+    {
+      "from": "把这些法的一个文字名下当这两个宝贝",
+      "to": "把这些法的文字、名相当成宝贝",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "文字名下当这两个宝贝",
+      "to": "文字、名相当成宝贝",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "只是平常只是如是",
+      "to": "只是平常，只是如是",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "没有一物可以执着没有一物可以安立",
+      "to": "没有一物可以去执着，没有一物可以去安立",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "就变成了一堆声波在中动了",
+      "to": "就变成了一堆声波在振动了",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "声波在中动了",
+      "to": "声波在振动了",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "在中动了你",
+      "to": "在振动了。你",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "你把做事当作在说法的人",
+      "to": "你把祖师当作在说法的人",
+      "priority": 85,
+      "category": "祖师名"
+    },
+    {
+      "from": "这个能说队列那正是轮回的一个",
+      "to": "这个能所对立，那正是轮回的一个根",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "这个能说队列",
+      "to": "这个能所对立",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "能说队列",
+      "to": "能所对立",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "那正是轮回的一个佛陀",
+      "to": "那正是轮回的一个根。佛陀",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "轮回的一个佛陀",
+      "to": "轮回的一个根。佛陀",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "用手指头在当中月亮",
+      "to": "把手指头当真月亮",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "手指头在当中月亮",
+      "to": "手指头当真月亮",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "闻声接过都是",
+      "to": "闻声即过，都是",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "把这个无常的声音和响动去当做了永恒的自信",
+      "to": "把这个无常的声音和响动当作了永恒的自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "去当做了永恒的自信",
+      "to": "当作了永恒的自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "去当做了永恒",
+      "to": "当作了永恒",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'当作了永恒的自性'语境"
+    },
+    {
+      "from": "但是自信他本无声无响",
+      "to": "但是自性本无声无响",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "自信他本无声无响",
+      "to": "自性本无声无响",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "早已经离开了本心立刻了自信",
+      "to": "早已经离开了本心，离开了自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "离开了本心立刻了自信",
+      "to": "离开了本心，离开了自性",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "立刻了自信",
+      "to": "离开了自性",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'离开了本心，离开了自性'语境"
+    },
+    {
+      "from": "那就是在着想那就是在取经",
+      "to": "那就是在着相，那就是在取境",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "就是在着想",
+      "to": "就是在着相",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "在取经那就",
+      "to": "在取境，那就",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "当我的字一立起来",
+      "to": "当\"我\"这个字一立起来",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "我的字一立起来",
+      "to": "\"我\"这个字一立起来",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "却硬要把给自己安一个我",
+      "to": "却硬要给自己安一个我",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "硬要把给自己安",
+      "to": "硬要给自己安",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "有一个我可求那都是魔窟",
+      "to": "有一个我可求，那都是魔窟",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "魔窟有处可住那就是牢笼",
+      "to": "魔窟；有处可住，那即是牢笼",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "那就是牢笼",
+      "to": "那即是牢笼",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'有处可住那即是牢笼'语境"
+    },
+    {
+      "from": "没有处处哪个才是真正的你",
+      "to": "没有处所，那个才是真正的你",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "哪个才是真正的你",
+      "to": "那个才是真正的你",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "他只是写言语",
+      "to": "他也只是闲言语",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "祖师他的说法他也只是写言语",
+      "to": "祖师他在说法，他也只是闲言语",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "祖师他的说法他也",
+      "to": "祖师他在说法，他也",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "那么这两个字逍遥两个字",
+      "to": "那\"逍遥\"两个字",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "再说一这个逍遥那这两个字",
+      "to": "再说一个\"逍遥\"，那\"逍遥\"两个字",
+      "priority": 85,
+      "category": "其他"
+    },
+    {
+      "from": "这个本来无一物他不是在说什么都没有",
+      "to": "这个\"本来无一物\"，不是在说什么都没有",
+      "priority": 85,
+      "category": "经文整句"
+    },
+    {
+      "from": "都是从我们新的分别当中",
+      "to": "都是从我们心的分别当中",
+      "priority": 85,
+      "category": "心性见知"
+    },
+    {
+      "from": "我们新的分别",
+      "to": "我们心的分别",
+      "priority": 85,
+      "category": "心性见知",
+      "warning": "仅在'心的分别中所产生'语境"
+    },
+    {
+      "from": "这一份逍遥他也不是去外面",
+      "to": "这一份逍遥，也不是去外面",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "是法无拘束的一种主张当",
+      "to": "法无拘束的一种自在。当",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "言语道断心行出面所以何须",
+      "to": "言语道断，心行处灭。所以何须",
+      "priority": 85,
+      "category": "禅宗术语"
+    },
+    {
+      "from": "好我们今天先学习到这里与善知识同行吉祥如意",
+      "to": "好，我们今天先学习到这里。善知识同修，吉祥如意",
+      "priority": 85,
+      "category": "欢迎"
+    },
+    {
+      "from": "在这个时候有一位学人他在问祖师",
+      "to": "在这个时候，有一位学人，他在问祖师",
+      "priority": 85,
+      "category": "其他"
     }
   ]
 }

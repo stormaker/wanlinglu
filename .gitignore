@@ -19,9 +19,31 @@ venv/
 
 # 音频原始文件（体积大，不入库）
 00\ 语音/
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# 其他大文件类型
+*.pdf
+*.zip
+*.tar.gz
+*.7z
 
 # 编辑器
 .idea/
 .vscode/
 *.swp
 *.swo
+
+# 凭证 / 密钥（防御性）
+.env
+.env.*
+*.key
+*.pem
+*credential*
+*secret*
