@@ -98,7 +98,7 @@ def main():
     print('-'*60)
     target = int(sys.argv[1]) if len(sys.argv) > 1 else None
     detail_pairs = None
-    for n in range(1, 9):
+    for n in range(1, 10):
         gp_txt = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
         gp_md = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
         if not gp_txt.exists() and not gp_md.exists():
