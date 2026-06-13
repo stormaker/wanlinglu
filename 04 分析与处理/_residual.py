@@ -98,11 +98,13 @@ def main():
     print('-'*60)
     target = int(sys.argv[1]) if len(sys.argv) > 1 else None
     detail_pairs = None
-    for n in range(1, 10):
-        gp_txt = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
-        gp_md = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
-        if not gp_txt.exists() and not gp_md.exists():
-            continue
+    # 动态探测已有精校稿（L1..N），无需每讲改 range
+    available = []
+    for n in range(1, 100):
+        if (GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt').exists() or \
+           (GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md').exists():
+            available.append(n)
+    for n in available:
         asr, gold = load_pair(n)
         ratio, rb, nsub, pairs, la, lg = residual_pairs(asr, gold, rules)
         flag = ' ←' if target == n else ''
