@@ -52,7 +52,10 @@ def apply_rules(text, rules):
     return text, n
 
 def load_pair(n):
-    asr = (ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt').read_text(encoding='utf-8')
+    ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt'
+    if not ap.exists():
+        ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.md'
+    asr = ap.read_text(encoding='utf-8')
     gp = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
     if not gp.exists():
         gp = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
