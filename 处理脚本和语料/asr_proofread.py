@@ -52,11 +52,13 @@ def apply_rules(text, rules):
     return text, stats, triggered_warnings, sorted_rules
 
 
-def make_report(stats, sorted_rules, warnings, total_chars):
+def make_report(stats, sorted_rules, warnings, total_chars, dict_meta=None):
     """生成 Markdown 校对报告"""
+    dict_meta = dict_meta or {}
     lines = [
         "# ASR 校对报告",
         "",
+        f"- 词典版本：v{dict_meta.get('version', 'unknown')}（{dict_meta.get('date', 'unknown')}）",
         f"- 总字数：{total_chars}",
         f"- 触发规则数：{len(stats)} / {sum(1 for _, r in sorted_rules if not r.get('_'))} 条可用规则",
         f"- 总替换次数：{sum(stats.values())}",
@@ -132,7 +134,7 @@ def main():
     revised, stats, warnings, sorted_rules = apply_rules(original, dictionary['rules'])
 
     # 报告
-    report = make_report(stats, sorted_rules, warnings, len(original))
+    report = make_report(stats, sorted_rules, warnings, len(original), dictionary.get('meta'))
 
     # 输出
     base, _ = os.path.splitext(input_path)
