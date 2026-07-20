@@ -23,7 +23,49 @@ from collections import defaultdict
 
 def load_dict(dict_path):
     with open(dict_path, 'r', encoding='utf-8') as f:
-        return json.load(f)
+        dictionary = json.load(f)
+    validate_dict(dictionary)
+    return dictionary
+
+
+def validate_dict(dictionary):
+    """在替换前验证词典结构，避免损坏或不完整词典静默产出错误稿件。"""
+    if not isinstance(dictionary, dict) or not isinstance(dictionary.get('meta'), dict):
+        raise ValueError('词典缺少 meta 对象')
+    rules = dictionary.get('rules')
+    if not isinstance(rules, list):
+        raise ValueError('词典缺少 rules 数组')
+    expected = dictionary['meta'].get('total_entries')
+    if expected != len(rules):
+        raise ValueError(
+            f"词典条数不一致：meta.total_entries={expected}，rules={len(rules)}"
+        )
+    required = {'from', 'to', 'priority', 'category'}
+    for index, rule in enumerate(rules):
+        if not isinstance(rule, dict):
+            raise ValueError(f"词典第 {index + 1} 条不是对象")
+        missing = required - set(rule)
+        if missing:
+            raise ValueError(f"词典第 {index + 1} 条缺少字段：{sorted(missing)}")
+        if not isinstance(rule['from'], str) or not rule['from']:
+            raise ValueError(f"词典第 {index + 1} 条 from 为空或不是字符串")
+        if not isinstance(rule['to'], str):
+            raise ValueError(f"词典第 {index + 1} 条 to 不是字符串")
+        if not isinstance(rule['priority'], int):
+            raise ValueError(f"词典第 {index + 1} 条 priority 不是整数")
+
+
+def resolve_input_path(input_path):
+    """输入路径不存在时，在同名 .txt/.md 之间自动回退。"""
+    if os.path.exists(input_path):
+        return input_path, False
+    base, ext = os.path.splitext(input_path)
+    alternate_ext = {'.txt': '.md', '.md': '.txt'}.get(ext.lower())
+    if alternate_ext:
+        alternate = base + alternate_ext
+        if os.path.exists(alternate):
+            return alternate, True
+    return input_path, False
 
 
 def apply_rules(text, rules):
@@ -107,12 +149,15 @@ def main():
         print(__doc__)
         sys.exit(0)
 
-    input_path = sys.argv[1]
+    requested_input_path = sys.argv[1]
+    input_path, used_fallback = resolve_input_path(requested_input_path)
     report_only = '--report' in sys.argv
 
     if not os.path.exists(input_path):
-        print(f"✗ 找不到输入文件：{input_path}", file=sys.stderr)
+        print(f"✗ 找不到输入文件：{requested_input_path}", file=sys.stderr)
         sys.exit(1)
+    if used_fallback:
+        print(f"↪ 输入文件不存在，已自动改用：{input_path}")
 
     script_dir = os.path.dirname(os.path.abspath(__file__))
     dict_path = os.path.join(script_dir, '宁波口音佛教讲经_ASR词典.json')
@@ -123,7 +168,11 @@ def main():
     # 读取
     with open(input_path, 'r', encoding='utf-8') as f:
         original = f.read()
-    dictionary = load_dict(dict_path)
+    try:
+        dictionary = load_dict(dict_path)
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        print(f"✗ 词典校验失败：{exc}", file=sys.stderr)
+        sys.exit(1)
 
     print(f"→ 词典版本：{dictionary['meta']['version']}（{dictionary['meta']['date']}）")
     print(f"→ 词典条数：{dictionary['meta']['total_entries']}")
