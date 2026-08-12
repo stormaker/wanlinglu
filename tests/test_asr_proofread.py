@@ -68,6 +68,24 @@ class DictionaryValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "context_anchored 必须是布尔值"):
             asr_proofread.validate_dict(dictionary)
 
+    def test_source_lecture_must_be_positive_integer(self):
+        dictionary = self.valid_dictionary()
+        dictionary["rules"][0]["source_lecture"] = "19"
+        with self.assertRaisesRegex(ValueError, "source_lecture 必须是正整数"):
+            asr_proofread.validate_dict(dictionary)
+
+    def test_learned_version_must_be_nonempty_string(self):
+        dictionary = self.valid_dictionary()
+        dictionary["rules"][0]["learned_version"] = ""
+        with self.assertRaisesRegex(ValueError, "learned_version 必须是非空字符串"):
+            asr_proofread.validate_dict(dictionary)
+
+    def test_rule_provenance_is_accepted(self):
+        dictionary = self.valid_dictionary()
+        dictionary["rules"][0]["source_lecture"] = 19
+        dictionary["rules"][0]["learned_version"] = "6.15"
+        asr_proofread.validate_dict(dictionary)
+
 
 class RuleOrderingTests(unittest.TestCase):
     def test_context_anchored_rule_wins_at_same_priority(self):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.1
+宁波口音佛教讲经 ASR 自动校对工具 v1.2
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -61,6 +61,18 @@ def validate_dict(dictionary):
         if 'context_anchored' in rule and not isinstance(rule['context_anchored'], bool):
             raise ValueError(
                 f"词典第 {index + 1} 条 context_anchored 必须是布尔值"
+            )
+        if 'source_lecture' in rule and (
+            not isinstance(rule['source_lecture'], int) or rule['source_lecture'] < 1
+        ):
+            raise ValueError(
+                f"词典第 {index + 1} 条 source_lecture 必须是正整数"
+            )
+        if 'learned_version' in rule and (
+            not isinstance(rule['learned_version'], str) or not rule['learned_version']
+        ):
+            raise ValueError(
+                f"词典第 {index + 1} 条 learned_version 必须是非空字符串"
             )
         previous = seen_sources.get(rule['from'])
         if previous is not None:

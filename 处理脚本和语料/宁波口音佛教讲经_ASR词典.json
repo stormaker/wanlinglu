@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.14",
+    "version": "6.15",
     "date": "2026-08-12",
     "source": "黄檗祖师《宛陵录》第 1、2 讲 ASR 错误归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 字段从高到低顺序做全局替换；同优先级内顺序无关",
-    "total_entries": 4146,
+    "total_entries": 4145,
     "changelog": [
       {
         "version": "1.0",
@@ -133,6 +133,11 @@
         "version": "6.14",
         "date": "2026-08-12",
         "note": "L19《宛陵录》人工精校回流：新增 222 条双侧上下文锚定规则，过滤纯增删 35 块，回归排除 0 条。"
+      },
+      {
+        "version": "6.15",
+        "date": "2026-08-12",
+        "note": "L19 人工稿二次精校重训：撤回旧 L19 规则 222 条，按新真值重建 221 条，过滤纯增删 35 块，回归排除 0 条。"
       }
     ]
   },
@@ -24569,1557 +24574,1992 @@
     },
     {
       "from": "扇子式筒秀。我们今天",
-      "to": "善知识同修我们今天",
+      "to": "善知识同修：我们今天",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的《宛陵录》。四行脚时到",
       "to": "的《宛陵录》。师行脚时到",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "一日，斋时喷波，向南泉位上坐",
       "to": "一日斋时，捧钵向南泉位上坐",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "主是他当年。在每个地方去行脚参学。讲是去参选，其实也有可能在他悟道以后。去有名的菜市那里去交",
       "to": "祖师当年到各个地方行脚参学。说是去参学，其实也有可能是在他悟道以后，到有名的禅师那里去交",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "古人的行脚。他当然不是",
       "to": "去的。古人的行脚，当然不是",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "水，更不是在该摘去找饭吃",
       "to": "水，更不是乞斋去找饭吃",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "我们学习中文这一发，也需要有",
       "to": "我们学习宗门这一法，也需要有",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "名，不为利。这是为了失去我们自家",
       "to": "名，不为利，只是为了识取我们自家",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "了当时。在财政界特别有名的美泉祖师哪里？南泉普月祖师。他是禅宗马祖道谒大师的高",
       "to": "了当时在禅宗界特别有名的南泉祖师那里。南泉普愿祖师是禅宗马祖道一大师的高",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "道一大师，他有84位。大彻大",
       "to": "道一大师有八十四位大彻大",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "泉普愿禅寺、百丈怀海禅师，西塘制造才是",
       "to": "泉普愿禅师、百丈怀海禅师、西",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
-      "from": "在有一天。在",
-      "to": "堂智藏禅师。有一天，在",
-      "priority": 80,
-      "category": "其他",
-      "context_anchored": true
-    },
-    {
-      "from": "禅堂开饭的时候。王博主是他捧着自己的饭剥，他没有坐在自己的座",
-      "to": "禅堂开饭时，黄檗祖师捧着自己的饭钵，没有坐回自己的座",
+      "from": "在有一天。在南泉主持那里的禅堂开饭的时候。王博主是他捧着自己的饭剥，他没有坐在自己的座",
+      "to": "堂智藏禅师。有一天，在南泉祖师那里的禅堂开饭时，黄檗祖师捧着自己的饭钵，没有坐回自己的座",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "上，一屁股就坐下去了",
       "to": "上，一屁股坐了下去",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "学法的人，他是不敢做出这样的没有礼貌的人这种行为。的。因为作为一个参学外类求法的这么一个学人，那都该有礼数",
       "to": "学法的人还是不敢做出这样没有礼貌的行为的。作为一个外来参学求法的学人，都应该有礼数",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "犯当家师傅？坐在师父的。法座位置上？所以这样子在一般的寺院，这个规矩的事实上看来是有",
       "to": "犯当家师父，坐到师父的法座位置上呢？所以这样子，从一般寺院的规矩世俗相看来，是有",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "但是。到了才是这个地方",
       "to": "但是，到了禅师这个地方",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "也好，这些异鬼也好，这些",
       "to": "也好，这些仪轨也好，这些",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "戒律也好，那都就不重要了",
       "to": "戒律也好，就都不重要了",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "没有落在了兵和主这个像上，也不具在繁与盛这个项上",
       "to": "没有落在宾和主这个相上，也不拘在凡与圣这个相上",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "因为自信本来就是无畏中人，所以在",
       "to": "因为自性本来就是无位真人，所以在",
       "priority": 90,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "里不可以做啊。无论是在",
       "to": "里不可以坐呢？无论是在",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "丈室里面，我就在牛栏，在马记。那又又有什么",
       "to": "丈室里面，或者是在牛栏、在马厩，又有什么",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "别呢？所以王婆祖是他这样一做，其实做的是平等法性，做的事本来就是无畏无界这个平等发现",
       "to": "别呢？所以黄檗祖师这样一坐，其实坐的是平等法性，坐的是本来就无位无阶的平等法性",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "什么年中心道。这两个",
       "to": "什么年中行道？这两个",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "面。就开始记分相见了，非常的精彩。如果说。一个学生，一个产业中的雪人，如果没有几把沙子。估计见到了南泉祖师",
       "to": "面，就开始机锋相见，非常精彩。如果说一个学人，一个禅宗的学人，没有几把刷子，估计见到南泉祖师",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这个时候，男权主使他走了过来，见到王博主持，他坐在他自己的法座位之上。也没有",
       "to": "这个时候，南泉祖师走了过来，见到黄檗祖师坐在自己的法座位置上，也没有",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "个法座上？没有这样问，其实问长老。你",
       "to": "个法座上呢？他没有这样问，却是问：长老，你",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "话有两层的意思，第一就是说你年纪有",
       "to": "话有两层意思：第一是问你年纪有",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "我这个大财寺的主持的法座位置上？男权总是他这样一问。其实他问的很多了，因为他问",
       "to": "我这个大禅师、主持的法座位置上？南泉祖师这样一问，其实问得很毒辣，因为他问",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "问的是修正，问的是次第",
       "to": "问的是修证，问的是次第",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "雷川祖师他就是笑，就是想要",
       "to": "南泉祖师就是想要",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "勘察一下王博主是当时的澶对柴门的功夫，究竟还是落在有违法里，还是",
       "to": "勘察一下黄檗祖师当时禅门的功夫，究竟是落在有为法里，还是",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "经无为无助了。诗云，巍巍因往一切。王博主说他回答得也",
       "to": "经无为无住了。师云：威音王以前。黄檗祖师回答得也",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他说我在微音王佛以",
       "to": "他说：我在威音王佛以",
       "priority": 80,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "这个地方，王博主说他能够这样",
       "to": "这个地方，黄檗祖师能够这样",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他对佛法的经典确实",
       "to": "他对佛法对经典确实",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "以他能够讲经典里的",
       "to": "以他能够把经典里的",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "而出，而且他用的地方也是",
       "to": "而出，而且用得地方也是",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "这个微信网。就是指音王佛，在经典里面指的是一种非常古老的一尊古佛。归音王佛以前这个言外之意",
       "to": "这个威音王就是指威音王佛，在经典里指的是一尊非常古老的古佛。“威音王佛以前”，言外之意",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "最古老的人，一位修行人。所谓微音王佛，他也就是过去在张元节的毕业政府。也就是说在诸佛还",
       "to": "最古老的一位修行人。所谓威音王佛，也就是过去庄严劫的第一尊佛，也就是在诸佛还",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "本来面目它不是从修出来的",
       "to": "本来面目不是修出来的",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是现成的。王博主是这一句回答魏英王以前已",
       "to": "是现成的。黄檗祖师这一句回答“威音王以前”，已",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "切的时间下，也截断了一切的修正之下",
       "to": "切的时间相，也截断了一切的修证之",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "南泉云。又是王老师身在。谁知道南泉普渊祖师？他讲的更厉害。他算了。你这个魏英王，以前还",
       "to": "相。南泉云：犹是王老师孙在。谁知道南泉普愿祖师讲得更厉害。他说：你这个威音王以前，还",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "简单介绍一下。南泉普渊祖师。他为什么叫姓？为什么叫",
       "to": "南泉普愿祖师，他为什么叫",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "师？因为他作家是姓王的，虽然在古时候。禅师，他一般都称",
       "to": "师？因为他俗家姓王。虽然在古时候，禅师一般都称",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "禅师。但是男权祖师他不执着禅",
       "to": "禅师，但是南泉祖师不执着禅",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "世俗的本性王来自称",
       "to": "世俗的本姓“王”来自称",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "以在很多登陆里面有很多的开设，他都是开",
       "to": "以在很多灯录里，有很多的开示，他都是开",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这里，黄博主是说，在魏英王以前，听起来这好像已经",
       "to": "地。在这里，黄檗祖师说“在威音王以前”，听起来好像已经",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "竟了。但是男权主是他，却一中见血。就是你口里面说还有一个微鹰王以前那",
       "to": "竟了。但是南泉祖师却一针见血：你口里说还有一个威音王以前，那",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是在分别在意识里面在打转吗",
       "to": "是在分别意识里打转吗",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "师门下，就离魏英王以前，也",
       "to": "师门下，就连“威音王以前”也",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "不是说在微鹰王佛以前",
       "to": "不是说“在威音王佛以前",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "王老师的而生。所以他们",
       "to": "王老师的儿孙。所以他们",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "个人在这儿一起，在大财季这个采集确实很精",
       "to": "个人在这里一起打禅机，这个禅机确实很精",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "不禁拍手娇气，总是太妙了。社会祖师说",
       "to": "不禁拍手叫奇：真是太妙了！所谓祖师说",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "住，无佛处接着过。在我的经书里也写了两个字，我特别。关注男权主持的意思就是你王博现在他在说以前",
       "to": "住，无佛处急走过”。在我的精舍里，也写了这几个字，我特别关注。南泉祖师的意思就是：你黄檗现在还在说以前",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "王老师的。而伤悲说明你还",
       "to": "王老师的儿孙辈，说明你还",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "了脱窠臼。思辨下去",
       "to": "了脱窠臼。师便下去",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这个时候，王博主是他一听到这",
       "to": "这个时候，黄檗祖师一听到这",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "便宜，所以就二话没有说他这种这个。南泉普愿禅师的这个法作手起来。就下来了。王博祖师，他在这个地方，他没有在拖泥带水",
       "to": "便宜，所以二话没有说，就从南泉普愿禅师的法座上下来了。黄檗祖师在这个地方没有拖泥带水",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "以他就下作便走了这一个动作。这也就呈现了王博主式的一种知己，也跟随一种称道，因为他没",
       "to": "以他就下座便走了。这一个动作，也就呈现了黄檗祖师的一种知机，也更是一种承当，因为他没",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "一丁点的个头。那也只是真",
       "to": "一丁点的葛藤。这也只是真",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是真正的这家菜市",
       "to": "是真正的作家",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "遇见了真正的这家菜市场。王博主是他清楚地知道男权阐释，男权主事。他已经点到",
       "to": "禅师遇见了真正的作家禅师。黄檗祖师清楚地知道，南泉祖师已经点到",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "驳，不解释，不解释，当下就放下，只是接貔貅",
       "to": "驳、不解释，当下就放下",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "水一日出处就是又有一天，王博主说他要出门去。南泉云如许大身材，带个仙子大力诗云，三千大",
       "to": "知机即便休。 师一日出次，南泉云：如许大身材，戴个些子大笠。师云：三千大",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "有一次王博主说他要外出，他带着个短利，短利就是遮太阳的短利，这本来就是很正常",
       "to": "里许。有一次，黄檗祖师要外出，戴着一个斗笠，就是遮太阳的斗笠，这本来是很正常",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他碰到了男权祖师南泉祖师，他在这个地",
       "to": "他碰到了南泉祖师，南泉祖师在这个地",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "生非，仿佛就在嘲讽，实",
       "to": "生非，仿佛是在嘲讽，实",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是在考验广播主持人。一般古人。他去善知识身",
       "to": "是在考验黄檗祖师。一般古人到善知识身",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "法，去参学。擅自是主持，他总会根据",
       "to": "法、去参学，善知识祖师总会根据",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "动。时不时的会打破你",
       "to": "动，时不时地会打破你",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "事，找你的财贿，无端的讲你两句",
       "to": "事，找你的碴，无端地讲你两句",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "到的境界。他的目的是为了破你的国众的执着",
       "to": "到的境界，目的是为了破你各种的执着",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "王博主持他这一天看到男权主持他这一天看到了王勃祖师。王勃祖师他身",
       "to": "南泉祖师这一天看到了黄檗祖师，黄檗祖师他身",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "魁梧，但是他却带来一个小布林丁的。遮太阳的一个小短小斗笠，所",
       "to": "魁梧，但是却戴了一个小不零丁的、遮太阳的小斗笠，所",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "高大魁梧，想带个这么小的痘粒一点都不",
       "to": "高大魁梧，却戴个这么小的斗笠，一点都不",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "面上看是一个打趣，实际上这是对王博主师的一种概念。这个大生产生产魁梧，生产魁梧，它的",
       "to": "面上看是打趣，实际上是对黄檗祖师的一种勘验。这个大身材、身材魁梧，它的",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "意就是自信，广大无边",
       "to": "意就是自性广大无边",
       "priority": 80,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "比喻就是这拘泥于一个小巷，走在一个形式上",
       "to": "比喻，就是只拘泥于一个小相，着在一个形迹上",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "男权祖师他的意思就是在问你，王勃身体虽然",
       "to": "南泉祖师的意思就是在问：你黄檗身体虽然",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在一个小巷里面？王博主斯坦回答说。这个3000大千世界。进在这个小",
       "to": "在一个小相里面？黄檗祖师回答说：这个三千大千世界，尽在这个小",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "大千世界他通通都在这个",
       "to": "大千世界统统都在这个",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "面。这就是在经典当中说。戒指那须米也就是一毛多蟹堡王差",
       "to": "面。这就是经典中所说的“芥子纳须弥“，也就是一毛端现宝王",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "我们的自信，它本来就是无形无象，也不属于",
       "to": "刹。我们的自性本来就是无形无相，也不属于",
       "priority": 90,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "个小斗笠它虽然小。但是他能还骨。释放的世界。而等我们这个心，它虽然只有这个拳头这么大，但是他却能够容",
       "to": "个小斗笠虽然小，但是它能含括十方的世界。尔等我们这颗心，它虽然只有拳头这么大，但是它却能够容",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是我们自信本来就没",
       "to": "是我们自性本来就没",
       "priority": 80,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "内外。所以王勃祖师他只知，别看这个",
       "to": "内外。所以黄檗祖师直指：别看这个",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "云。王老师？斯戴利变形在这个时候。南拳主席他还是紧追不放的追问王博主师，他说那王老师我我在不在",
       "to": "云：王老师呢？师戴笠便行。在这个时候，南泉祖师还是紧追不放地追问黄檗祖师，他说：那王老师我呢？我在不在",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "笠里面呢？王博主男权主事，他这样一问",
       "to": "笠里面呢？南泉祖师这样一问",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是人我之下他问的是兵和卒。这个境地就是说",
       "to": "是人我之相，问的是宾和主这个见地。就是说",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "面，那么我完全在不在这",
       "to": "面，那么我南泉在不在这",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "还是有我，还是无我，还是兵，还是主要是内，还是外",
       "to": "还是有我呢，还是无我呀？还是宾呢，还是主呀？是内呢，还是外",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这个时候，王博祖师听到男权祖师这样一问。王博主持，他带上小斗笠，把腿便走掉",
       "to": "呀？这个时候，黄檗祖师听到南泉祖师这样一问，戴上小斗笠，拔腿便走掉",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "就是两个才是作家之间的一种认证，没有一个",
-      "to": "就是两个禅师、作家之间的一种论转，没有一个",
+      "to": "就是两个禅师、作家之间的一种论战，没有一个",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "王博主说，他这一扭头便走。他已经走出",
       "to": "黄檗祖师这一扭头便走，已经走出",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "了，没有说，已经说了。也就是男权主义问的我这个黄老师在哪",
       "to": "了，没有说而已经说了。也就是南泉祖师问的“我这个王老师在哪",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在川吃饭。就是王老师。在带短独立行脚，吉世光老师，包括阿斯放尿。吃喝",
       "to": "了。在穿衣吃饭，即是王老师；在戴斗笠行脚，即是王老师；包括屙屎放尿，吃喝",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "这个时候，王博主师他也不跟男权祖师搅食加治疗，因为他也不跟他缠绕割疼了，当下变形扭头就消",
-      "to": "这个时候，黄檗祖师也不跟南泉祖师搅舌加字了，不跟他缠绕葛藤了，当下便行，扭头就消",
+      "to": "这个时候，黄檗祖师也不跟南泉祖师咬言嚼字了，不跟他缠绕葛藤了，当下便行，扭头就消",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "一路。如果才能学人。他在这个地方他能够获得，他也就便知",
       "to": "一路。如果参禅学人在这个地方能够会得，那么也就便知",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "丛林。南泉王博明记一切之一",
       "to": "丛林，南泉、黄檗、临济，一切之一",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "原来无非就是这是怎么一段的",
       "to": "原来无非只是这么一段的",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是真正的才能作家之间",
       "to": "是真正的禅门作家之间",
       "priority": 85,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "方。当时的男权主事。他是一位老师，当时的王博主是他，这是在南泉",
       "to": "方，当时的南泉祖师是一位老师，当时的黄檗祖师只是在南泉",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "学人。但是却在宗门之下，却不分兵庚主，他只能是。间谍，沉重的贱婢",
       "to": "学人，但是在宗门之下，却不分宾跟主，只论是见地，禅宗的",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "我们看这两段惨重的公案。不要",
       "to": "见地。我们看这两段禅宗公案，不要",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "只是寥寥的几句话，其实在这里面已",
       "to": "只是寥寥几句话。其实这里面已",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的佛理。和中文的修行。如果不会得人。可能他完全不知道他们俩人这是在干什么。如果明白的人，他们一看就知道，这才是中门禅宗高手的一种构造",
       "to": "的佛理和宗门的修行。不会的人，可能完全不知道他们两人在干什么；明白的人一看就知道，这才是宗门禅宗高手的一种",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这里。王博主是他如果没有这种功夫的话，他也不懂得转身的话，那他一下子就被男权主束考倒了。我们也可以这样子，通俗的讲，这是男权祖师他在挖坑的王宝书。如果王博主是他没有真正的禅宗的转身的功",
       "to": "过招。在这里，黄檗祖师如果没有这种功夫，不懂得转身，那么他一下子就被南泉祖师考倒了。我们也可以通俗地讲，这是南泉祖师在给黄檗祖师挖坑。如果黄檗祖师没有真正禅宗转身的功",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他早就被男权祖师给骗了，被调到了男权祖师他挖的坑里面去淹死了",
       "to": "他早就被南泉祖师骗了，掉到南泉祖师挖的坑里去淹死了",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "因为当时王博主是他怎么样的回答，他都是吊在南泉祖师",
       "to": "因为当时黄檗祖师无论怎么样回答，都会掉到南泉祖师",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "面。我们看王博主是他是怎么应对的，是带力变形，也就是他",
       "to": "面。我们看黄檗祖师是怎么应对的：师戴笠便行。也就是他",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "了，他根本就没有去搭理男权祖师的这个问的问题，这就",
       "to": "了。他根本没有去搭理南泉祖师问的这个问题，这就",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他无法去接受过。为什么",
       "to": "他无法去急走过。为什么",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "没有办法接受过？因为他的头脑为现在自己的意识和字节里面去。是他的一心一世拔不动了",
       "to": "没有办法急走过呢？因为他的头脑会陷在自己的意识和知解里面去，是他的心意识拔不动了",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他会陷在自己里面呢？因为他有个我现在一个要争一个胜负对错的这个意识在，有",
       "to": "他会陷在知解里面呢？因为他有一个我相在，有一个要争胜负对错的意识在，有",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "定要回答错这个问题的答案，这念心在，所",
       "to": "定要回答出这个问题答案的这一念心在，所",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "其实。财中他最本质、最",
       "to": "其实，禅宗最本质、最",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "最高超的这个地方，也就是也正是在这个地方开始最平常的",
       "to": "最高超的地方，也正是在这个地方。看起来是最平常的",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "问题。但是他却就能够考到学才的才中学人，他会不会真",
       "to": "问题，但是却能够考到学禅的禅宗学人会不会真",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "修行他开，还是没有开悟",
       "to": "修行，他开悟了还是没有开悟",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "日在茶堂内坐男权下来，南权下来，问，定",
       "to": "师一日在茶堂内坐，南泉下来，问：定",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "见佛性，此例如何",
       "to": "见佛性，此理如何",
       "priority": 85,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "有一天，王博主是他在喝茶，王博主是在喝茶，这个茶汤也没坐着。南权主事，他又走过来了，他问他说定慧等学",
       "to": "有一天，黄檗祖师在喝茶的茶堂里坐着。南泉祖师又走过来，问：定慧等学",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是怎么样？也就是说。在经典里面常常讲。菩萨智慧多生，文才定多。待佛是定慧",
       "to": "是怎么样的？也就是说，在经典里常常讲，菩萨智慧多、声闻禅定多，但佛是定慧",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "有通过定会等词才能够达",
       "to": "有通过定慧等持，才能够达",
       "priority": 85,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "明心见性，聊聊接于复性",
       "to": "明心见性、了了见于佛性",
       "priority": 85,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "地怎么样？其实。男权主是他这样问，其实又是男权祖师，他又在考王博主师。因为在中文里，学成的学生，他们最容易犯",
       "to": "地怎么样？南泉祖师这样问，其实又是在考黄檗祖师。因为在宗门里，学禅的学人最容易犯",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "要么学人，他偏向于修禅定，苦作死急，就是将念",
       "to": "要么学人偏向于修禅定，枯坐死寂，就是将念",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "住，不让它升起来，以为这样子苦，坐着不动，那就是财。要么就是。P值域偏值域求会满口都是在讲佛法，毅力空谈复兴，但是他在心里的妄念恰似纷飞不断",
       "to": "住，不让它生起来，以为这样子枯坐着不动就是禅；要么就是偏执于求慧，满口都是在讲佛法义理，空谈佛性，但是心里的妄念却还是纷飞不断",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "么都不想要，就是这样子。单单的坐在那里",
       "to": "么都不想，就这样呆呆地坐在那里",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "其实。这叫成空手机。因为他只是死死的抱着一个清净空无这样一个境界落在了死结上，把黎明绝招。被禁锢住了，虽然他有捷径，但是却他没有智",
       "to": "其实这叫沉空守寂。因为他只是死死地抱住一个清净空无的境界，落在死寂上，把灵明觉照禁锢住了。虽然他有寂境，但是他没有智",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他虽然在夺金，也挺开始在他的脑",
       "to": "他虽然在读经，也听开示，在他的脑",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "向外追逐毅力的关爱。这样子开始仿佛就他的悟性",
       "to": "向外追逐义理的公案。这样看似仿佛他的悟性",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "念一直都是浮在表面层上都是收不回来，自己和见解满天飞。但是功夫路数不尽自家的心地，当遇到了烦恼现前时候，就一点也",
       "to": "念一直都浮在表面层上，收不回来。见解、知解满天飞，但是功夫落实不进自家的心地。当遇到烦恼现前时，就一点也",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "主。这些人他就是偏执于修会的一种通病",
       "to": "主。这些人就是偏执于修慧的一种通病",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "真正的顶。他是心不散乱，且林林逋妹他不是把自",
       "to": "真正的定，是心不散乱且灵灵不昧，不是把自",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "死。真正的会，它是从禁地里面生出了一种照见，这不是从头脑思虑",
       "to": "死。真正的慧，是从静定里面生出一种照见，这不是头脑思虑",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "种分别。所以所谓的定慧等学就是定不成功，手机会不是富裕。质检上定位一体不二不变，这才是见",
       "to": "种分别。所谓的“定慧等学”，是定不沉空守寂，慧不浮于知解。定慧一体，不二不别，这才是见",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "提的根本的一个基础",
       "to": "提、的根本基础",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "所以男权祖师他在这个地方。他不是在问这个经典的经",
       "to": "所以南泉祖师在这个地方，不是在问经典的经",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "第如何。他当时在问此离如何？这就是在凯涅王博主说，就是说你的真正的才能的见地能不",
       "to": "第如何。他单是在问“此理如何”，这就是在勘验黄檗祖师，就是说：你真正的禅门见地能不",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "你说一下民间佛性到底是什么境界，是种什么功夫啊？大概就是",
       "to": "你说一下，明见佛性到底是一种什么境界，是一种什么功夫？大概就是",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "诗云，12时中拨1。王博主司他就直接回答南权主持，他说12时中不依",
       "to": "师云：十二时中，不依倚一物。黄檗祖师直接回答南泉祖师：十二时中，不依",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "种见性的一个宗旨。12时中不依倚一物。这七个字，其实是这部这整部公",
       "to": "种见性的宗旨。这几个字其实是这整部公",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的一个眼窝，也是祖师他毕生的一个财阀的一个精髓",
       "to": "的一个眼目，也是祖师毕生禅法的一个精髓",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "什么是12时钟呢？也就是我们一天24小时，行住",
       "to": "什么是十二时中呢？也就是我们一天二十四小时，行住",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "念，没有一例没有一个是例外的。也不分静坐还是在用功，还是在日常的琐事上，做事的上面。他不是说打",
       "to": "念，没有一刻是例外。也不分是在静坐、在用功，还是在日常琐事上。不是说打",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的时候，在举止当中，在平",
       "to": "的时候在觉知当中，在平",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "时钟就是。时时",
       "to": "十二时中，就是时时",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "功夫当中。何为是不义？不义以一物呢？就",
       "to": "功夫当中。什么是不依倚一物呢？就",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "凡是世界的所有的一切。他坚持称之为一",
       "to": "凡是世界上所有的一切，皆是称之为一",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "名利、人情、净月、禁欲，也包括了",
       "to": "名利、人情、境遇，也包括了",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的念头知见、佛法修行",
       "to": "的念头、知解、佛法、修行",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "这全部都是算遗物，就是不义",
       "to": "这全部都算一物。就是不",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "不义就是说心里头不",
       "to": "依不倚，就是心里头不",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "任何东西的来安生不靠。枯燥的种禅定，也",
       "to": "任何东西来安生，不靠枯燥的一种禅定，也",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "不靠自己的亲近的一种感",
       "to": "不靠自己清净的一种感",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "定。的所有的我像。也就是说",
       "to": "定”的所有我相。也就是说",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "卧的全部的时刻，他都不111我。但是他也",
       "to": "卧的全部时刻，都不依倚一物。但是他也",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "不做，不是苦做完空，他只是心里头不攀武，不攀缘，不依托任何的一处依靠",
       "to": "不做，不是枯坐顽空，只是心里头不攀附、不攀缘，不依托任何一处依靠",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "依靠，有个插曲，有个执念",
       "to": "依靠、有个抓取、有个执念",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "佛性它本质圆满，本自现成，他不是修出",
       "to": "佛性。佛性本自圆满、本自现成，它不是修出",
       "priority": 90,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "学出来的。他这是由我们",
       "to": "学出来的。只是由我们",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "下所有的衣服，不攀缘、不",
       "to": "下所有的依附，不攀缘、不",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "赖，我们自信自然显露。这就是定这就是定慧中等民间佛性的真实的意义",
       "to": "赖，我们自性自然显露。这就是定慧等持、明见佛性的真实义",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "全云莫便是长老，见出没时运不改。这句话可",
       "to": "理。泉云：莫便是长老见处么？师云：不敢。这句话可",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "他一听到王博主是讲了以上这句真话，他就立刻就顺势的追问下去。他就问这莫非就是你王勃的真实的见地吗？是你自己的悟道的境界吗",
       "to": "他一听到黄檗祖师讲了以上这句真话，就立刻顺势追问下去。他问：这莫非就是你黄檗的真实见地吗？是你自己悟到的境界吗",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是你自己创建的本性境界吗？这",
       "to": "是你自己彻见的本心境界吗？这",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "其实又是男权祖师",
       "to": "其实又是南泉祖师",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在给王博主师设下的",
       "to": "给黄檗祖师设下的",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "个陷阱挖了个大坑。王博主说，他这样讲，他不是来认可程序。南泉祖师他不是来认可称许王博主是这句回答",
       "to": "个陷阱，挖的一个大坑。南泉祖师这样讲，不是来认可、称许黄檗祖师这句回答",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是要看看你王博会不会掉落到科技里面去",
       "to": "是要看看黄檗会不会掉落到窠臼里面去",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "当时如果王博主是。一顺着他的话就一拍胸脯，一拍胸脯就杀，这是正是我的建错，那就坏了。一旦把不宜以一物。却当成属于",
       "to": "当时如果黄檗祖师一顺着他的话，一拍胸脯就说：是，这正是我的见处。那就坏了。一旦把“不依倚一物”当成属于",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "见解，我的物镜。那说明他又诈取了一窝了，把这个空离变成了自家的收益物流。如果是这样子的话，就是在嘴上再说不宜于一物，但是在心里头却依仗着",
       "to": "见解、我的悟境，那说明他又抓取一物了，把这个空理变成了自家的所有物了。如果是这样，就是嘴上在说“不依倚一物”，但是心里却依仗着",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "地就落在了一个枝节上了。这样子我知他就又悄悄地升起来了",
       "to": "地，就落在一个知解上。这样子，这个我执就又悄悄地生起来了",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "所以啊，南拳才是他这样一问，他恰藏着两个陷阱。有多少的学生他到了这个",
       "to": "所以南泉禅师这样一问，却藏着一个陷阱。有多少的学人到了这个",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "会心生，我们就会认为我懂",
       "to": "会心生我慢，认为我懂",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "有所悟的这个执念里面去了。这样子瞬间就破漏了真实的才能的修行功夫",
       "to": "有所悟的执念里，这样子瞬间就暴露了真实的禅门的修行功夫",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "但是。王博主说他一句不改，这个不改极有深意",
       "to": "但是黄檗祖师一句“不敢”，这个“不敢”极有深意",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是在客套的谦虚，是王伯祖，是他在这个禅门当中的一个真正的一个火候。因为",
       "to": "是在客套地谦虚，是黄檗祖师在禅门当中一个真正的火候。因为",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "己的见地，他这是不执着，有见地，他不立一个",
       "to": "己的见地，只是不执着“有见地”，不立一个",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "凡事如果说这就是我的剑错，那么这便就又立了一",
       "to": "凡是如果说“这就是我的见处”，那便又立了一",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "了一个法律，这便是意义了。这个悟道这个相了，这样是训诫，就违背了不义义务的这个本性了。真正的见性之人，他是无所得、无所正，无自我无境界。不敢鞠躬，不敢利剑，不敢指导。这是互助自信的一个关键的一个",
-      "to": "了一个法，这便是依倚了这个悟道的相，这样子瞬间就违背了不依倚一物的本心。真正的见性之人，是无所得、无所证，无自我、无境界；不敢居功，不敢立见，不敢自道。这是护住自性的一个关键",
+      "to": "了一个法，这便是依倚了这个悟道的相，这样子瞬间就违背了不依倚一物的本心。真正的见性之人，是无所得、无所证，无自我、无境界；不敢居功，不敢立见，不敢执道。这是护住自性的一个关键",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "功夫。全云。将水钱签字草鞋钱，叫什么人还思变修。这两句话，这是整个的公案的最精妙最",
       "to": "功夫。泉云：浆水钱且置，草鞋钱教什么人还？师便休。这两句话是整个公案最精妙、最",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "琐事，实际。男权主义这句话却是刀刀见过",
       "to": "琐事。实际上，南泉祖师这句话却是刀刀见",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在开拓所有一些假修行的南泉祖师",
       "to": "骨，在勘破所有一切假修行人。南泉祖师",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "白话就是说你吃喝日用战前夕放下不谈",
       "to": "白话就是：你吃喝日用暂且先放下不谈",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "来偿还承担呢？就是说",
       "to": "来偿还、承当呢？就是说",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "修行的债，英国的债、功夫",
       "to": "修行的债，因果的债、功夫",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "我在学公爱、我在求见",
       "to": "我在学公案、我在求见",
       "priority": 80,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是有为的衣服。如果是觉得自己",
       "to": "是有为的依附。如果觉得自己",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是有一种复仇，是有一种得手。认为有一",
       "to": "是有一种付出，是有一种得舍，认为有一",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "是所谓的炒鞋钱。如果依依着修行的",
       "to": "是所谓的草鞋钱。如果依倚着修行的",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "身就是在意义业务，这依旧落在了有违法里，那根",
       "to": "身就是在依倚一物，依旧落在了有为法里。那根",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "无为的自行境界",
       "to": "无为的自性境界",
       "priority": 85,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "在这个时候。王博主是他一听便修。就是说王博主是他听了以后",
       "to": "在这个时候，黄檗祖师一听便休。就是说，黄檗祖师听了以后",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "充，他只是不男不女。就是他一个变修，那才是一个顶级财主的一种担当。也是",
       "to": "充，他只是默然不语。祖师这一个“便休”，那才是一个顶级禅者的担当，也是",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "的一种对产品的一种印证。因为王博主是他在此时，他在这个时候，他已经训诫就明白了男权主义的这个生意。只要是",
       "to": "的一种对禅门的印证。因为黄檗祖师在此时已经瞬间明白了南泉祖师的深意。只要是",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "去立一个意，那么这就是在还是在执着法，还在执着一",
       "to": "去立一个义，那就还是在执着法，还是在执着一",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "执着一个剑，依旧是在",
       "to": "执着一个见，依旧是在依倚一物",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "相悟道的剑，彻底的空心彻底的空心。彻底的无疑，那才是圆满印证了12时中不一一一物的这一种真实的境界。如果在这个地",
       "to": "相、悟道的见，彻底地空心，彻底地无依，那才是圆满印证了“十二时中，不依倚一物”的这一种真实境界。在这个地",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "说了一句都值得一念，那通通都是葛藤",
       "to": "说了一句、多执着了一念，那统统都是葛藤",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "缘，问仰山，摩斯王不够他完全不得吗？仰山云，不来。须知王博有限乎之际，魏山云之见处的与牧场这一段公案。厚实的雪人。他最容易会错觉这个地方，总以为王伯卓是他，当时就被男权主事给问住了，答不出来了，所以他只能是闭口人说了",
       "to": "缘问仰山：莫是黄檗构他南泉不得么？仰山云：不然。须知黄檗有陷虎之机。沩山云：子见处得与么长。这一段公案，后世的学人最容易错解这个地方，总以为黄檗祖师当时被南泉祖师问住了，答不出来，所以只能闭口认输了",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "师，他看到了很多才猛的学人都有这般的世俗的一种。见地，所以他就发问四肽，他的弟子养生的养生，他一女就道破了天机。他说不是王博，他不是打不出打不上，他只是不笑。回答就是",
       "to": "师，他看到很多的禅门学人都有这般世俗的见地，所以他就发问试探自己的弟子仰山。仰山一语就道破了天机：不是黄檗答不出，他只是不屑回答，就是",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "如猛虎藏鸡肾，是泄露。我们看这也是养山竹是他最高明的一个对采集的一个认识。这就是才能当中称之为建湖之际",
       "to": "如猛虎藏机，胜于泄露。我们看，这也是仰山祖师对禅机最高明的一种认识。这就是禅门当中称之为“陷虎之",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "为什么是县虎之计呢？南拳祖师，他是当时的当时是当时的才能的大将。机锋啊特别凌厉",
       "to": "机”。什么是陷虎之机呢？南泉祖师当时是当世的禅门大将，机锋特别凌厉",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "想故意引王博去利剑利修利。我立法如果是换了普通的阐释，可能要么",
       "to": "想故意引黄檗去立见、立修、立我、立法。如果换了普通的禅师，可能要么",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "得意自满的落到了我卖，要么就是与王勃与男权主事辩驳讲道理落在了一个法制上，要么在慌乱无措之中落在那个迷茫当中",
       "to": "得意自满地落到了我慢；要么就是与南泉祖师辩驳、讲道理，落在一个法执上；要么就是在慌乱无措中落在迷茫当中",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
-      "from": "但是王博主是啊，他对此却从头到尾不宁也不具，不知也不立。其实他在说这将十项宗旨。在此他谦虚授予他的本性，最后他蓦然仔细他的语言。这样子就让男权主持的所有的积分、所有的慨念、所有的陷",
-      "to": "但是黄檗祖师对此却从头到尾不迎也不拒，不执也不立。许是他在说实相宗旨，暂时谦虚收于他的本心，最后默然止歇他的语言。这样就让南泉祖师所有的机锋、所有的勘验、所有的陷",
+      "from": "但是王博主是啊，他对此却从头到尾不宁也不具，不知也不立。其实他在说这将十项宗旨。在此他谦虚授予他的本性，最后他蓦然仔细他的语言。这样子就让男权主持的所有的积分、所有的慨念、所有的陷阱全部都落空了",
+      "to": "但是黄檗祖师对此却从头到尾不迎也不拒，不执也不立。先是说实相宗旨，再是谦虚守于本心，最后默然息言。让南泉祖师所有的机锋、所有的勘验、所有的陷阱全部落空",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "也就是说，南泉祖师他想要考我的剑地，我无剑可立。他想要。逼我的话，我无言",
       "to": "也就是，南泉祖师想要考我的见地，我无见可立；他想要逼我答话，我无言",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "执着。凡是男权主，是所有的有为的盘问。到了王波主持那里，都是无谓的空心。所",
       "to": "执着。凡是南泉祖师所有的有为盘问，到了黄檗祖师那里，都是无为的空心，所",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "说，这不是王博主，是他苏格兰男权主事了。这是呈现了王伯祖，是他这个大自在",
       "to": "说，这不是黄檗祖师输给了南泉祖师，只是呈现了黄檗祖师的大自在",
       "priority": 100,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "对才能的大大透彻。因为无知则无破，无义则无败。这便是柴门最顶级的一个县湖之际。就是不用口实厢证，这是都是用本心照",
       "to": "对禅门的大透彻。因为无执则无破，无依则无败。这便是禅门最顶级的陷虎之机，就是不用口舌相争，只用本心照",
       "priority": 100,
       "category": "心性见知",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "所以沩山祖师他闻到了仰山祖师的仰山的见",
       "to": "戏论。所以沩山祖师听到了仰山的见",
       "priority": 90,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "即就赞叹养生的见地深",
       "to": "即就赞叹仰山的见地深",
       "priority": 85,
       "category": "公案专名",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "因为祖师他已经完全看懂了财的心，胜负他不在于言",
       "to": "因为祖师已经完全看懂了，禅的胜负，不在于言",
       "priority": 90,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "少，也不在毅力的深浅。他这是在是否能够彻底的不一彻底的无知，没有执着，彻底的已经归自",
       "to": "少，也不在于义理的深浅，只是在于是否能够彻底地不依、彻底地无执，彻底地已经归自",
       "priority": 100,
       "category": "经文整句",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     },
     {
       "from": "到这里，善即是铜锈，吉祥如意",
       "to": "到这里。善知识同修，吉祥如意",
       "priority": 85,
       "category": "其他",
-      "context_anchored": true
+      "context_anchored": true,
+      "source_lecture": 19,
+      "learned_version": "6.15"
     }
   ]
 }

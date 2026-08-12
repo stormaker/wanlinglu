@@ -21,6 +21,8 @@ ASR_DIR = ROOT / '02 语音稿'
 GOLD_DIR = ROOT / '03 精校稿'
 OUT_DIR = ROOT / '04 分析与处理'
 DICT_PATH = ROOT / '处理脚本和语料' / '宁波口音佛教讲经_ASR词典.json'
+sys.path.insert(0, str(ROOT / '处理脚本和语料'))
+from asr_proofread import apply_rules as apply_proofread_rules
 
 PUNCT = r'[。，、；：？！“”‘’「」『』（）()【】《》〈〉—…·"\']'
 
@@ -38,35 +40,8 @@ def normalize(text: str) -> str:
     return text
 
 def apply_rules(text, rules):
-    sorted_rules = sorted(
-        rules,
-        key=lambda r: (
-            -r['priority'],
-            -int(r.get('context_anchored', False)),
-            -len(r['from']) if r.get('context_anchored', False) else 0,
-        ),
-    )
-    n = 0
-    protected_outputs = []
-    for rule in sorted_rules:
-        if rule.get('_'):
-            continue
-        if rule['from'] == rule['to']:
-            continue
-        c = text.count(rule['from'])
-        if c > 0:
-            if rule.get('context_anchored'):
-                marker = chr(0xF0000 + len(protected_outputs))
-                if marker in text:
-                    raise ValueError('上下文规则保护占位符与输入文本冲突')
-                text = text.replace(rule['from'], marker)
-                protected_outputs.append((marker, rule['to']))
-            else:
-                text = text.replace(rule['from'], rule['to'])
-            n += c
-    for marker, target in protected_outputs:
-        text = text.replace(marker, target)
-    return text, n
+    revised, stats, _, _ = apply_proofread_rules(text, rules)
+    return revised, sum(stats.values())
 
 def load_pair(n):
     ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt'
