@@ -38,8 +38,16 @@ def normalize(text: str) -> str:
     return text
 
 def apply_rules(text, rules):
-    sorted_rules = sorted(rules, key=lambda r: -r['priority'])
+    sorted_rules = sorted(
+        rules,
+        key=lambda r: (
+            -r['priority'],
+            -int(r.get('context_anchored', False)),
+            -len(r['from']) if r.get('context_anchored', False) else 0,
+        ),
+    )
     n = 0
+    protected_outputs = []
     for rule in sorted_rules:
         if rule.get('_'):
             continue
@@ -47,8 +55,17 @@ def apply_rules(text, rules):
             continue
         c = text.count(rule['from'])
         if c > 0:
-            text = text.replace(rule['from'], rule['to'])
+            if rule.get('context_anchored'):
+                marker = chr(0xF0000 + len(protected_outputs))
+                if marker in text:
+                    raise ValueError('上下文规则保护占位符与输入文本冲突')
+                text = text.replace(rule['from'], marker)
+                protected_outputs.append((marker, rule['to']))
+            else:
+                text = text.replace(rule['from'], rule['to'])
             n += c
+    for marker, target in protected_outputs:
+        text = text.replace(marker, target)
     return text, n
 
 def load_pair(n):

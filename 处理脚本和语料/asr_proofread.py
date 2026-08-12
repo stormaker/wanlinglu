@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.0
+宁波口音佛教讲经 ASR 自动校对工具 v1.1
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -41,6 +41,7 @@ def validate_dict(dictionary):
             f"词典条数不一致：meta.total_entries={expected}，rules={len(rules)}"
         )
     required = {'from', 'to', 'priority', 'category'}
+    seen_sources = {}
     for index, rule in enumerate(rules):
         if not isinstance(rule, dict):
             raise ValueError(f"词典第 {index + 1} 条不是对象")
@@ -51,8 +52,23 @@ def validate_dict(dictionary):
             raise ValueError(f"词典第 {index + 1} 条 from 为空或不是字符串")
         if not isinstance(rule['to'], str):
             raise ValueError(f"词典第 {index + 1} 条 to 不是字符串")
+        if not rule['to'] and not rule.get('_') and not rule.get('warning'):
+            raise ValueError(
+                f"词典第 {index + 1} 条 to 为空，自动删文规则必须带 warning"
+            )
         if not isinstance(rule['priority'], int):
             raise ValueError(f"词典第 {index + 1} 条 priority 不是整数")
+        if 'context_anchored' in rule and not isinstance(rule['context_anchored'], bool):
+            raise ValueError(
+                f"词典第 {index + 1} 条 context_anchored 必须是布尔值"
+            )
+        previous = seen_sources.get(rule['from'])
+        if previous is not None:
+            raise ValueError(
+                f"词典第 {index + 1} 条重复 from：{rule['from']!r}"
+                f"（首次出现于第 {previous} 条）"
+            )
+        seen_sources[rule['from']] = index + 1
 
 
 def resolve_input_path(input_path):
@@ -68,14 +84,44 @@ def resolve_input_path(input_path):
     return input_path, False
 
 
+def find_occurrence_contexts(text, needle, context_chars=18, limit=5):
+    """返回规则命中的行列与简短上下文，用于高风险人工复核。"""
+    contexts = []
+    start = 0
+    while len(contexts) < limit:
+        index = text.find(needle, start)
+        if index < 0:
+            break
+        line = text.count('\n', 0, index) + 1
+        line_start = text.rfind('\n', 0, index) + 1
+        column = index - line_start + 1
+        snippet_start = max(0, index - context_chars)
+        snippet_end = min(len(text), index + len(needle) + context_chars)
+        snippet = re.sub(r'\s+', ' ', text[snippet_start:snippet_end]).strip()
+        contexts.append((line, column, snippet))
+        start = index + max(1, len(needle))
+    return contexts
+
+
 def apply_rules(text, rules):
     """
     按优先级排序后逐条替换。
     返回：(修订文本, 触发统计 {rule_idx: count}, 触发顺序列表)
     """
-    sorted_rules = sorted(enumerate(rules), key=lambda x: -x[1]['priority'])
+    # 同优先级内，显式标记的上下文锚定规则先于历史规则执行；锚定规则之间
+    # 再按 source 长度降序，避免短规则抢先改坏长上下文。未标记的历史规则
+    # 仍保持词典原始顺序，确保执行策略升级不会扰动既有回归基线。
+    sorted_rules = sorted(
+        enumerate(rules),
+        key=lambda x: (
+            -x[1]['priority'],
+            -int(x[1].get('context_anchored', False)),
+            -len(x[1]['from']) if x[1].get('context_anchored', False) else 0,
+        ),
+    )
     stats = defaultdict(int)
     triggered_warnings = []
+    protected_outputs = []
 
     for idx, rule in sorted_rules:
         # 跳过 "_" 标记的"仅记录"条目
@@ -86,10 +132,25 @@ def apply_rules(text, rules):
         # 计数 + 替换
         count = text.count(rule['from'])
         if count > 0:
-            text = text.replace(rule['from'], rule['to'])
+            warning_contexts = None
+            if rule.get('warning'):
+                warning_contexts = find_occurrence_contexts(text, rule['from'])
+            if rule.get('context_anchored'):
+                # 上下文规则的 target 已由人工精校稿确定，不应再被后续低优先级
+                # 裸词规则二次改写。先以私用区字符占位，全部规则结束后恢复。
+                marker = chr(0xF0000 + len(protected_outputs))
+                if marker in text:
+                    raise ValueError('上下文规则保护占位符与输入文本冲突')
+                text = text.replace(rule['from'], marker)
+                protected_outputs.append((marker, rule['to']))
+            else:
+                text = text.replace(rule['from'], rule['to'])
             stats[idx] = count
             if rule.get('warning'):
-                triggered_warnings.append((rule, count))
+                triggered_warnings.append((rule, count, warning_contexts))
+
+    for marker, target in protected_outputs:
+        text = text.replace(marker, target)
 
     return text, stats, triggered_warnings, sorted_rules
 
@@ -123,12 +184,18 @@ def make_report(stats, sorted_rules, warnings, total_chars, dict_meta=None):
             "",
             "以下规则带有 `warning` 字段（可能误伤、需视上下文），请逐条核对：",
             "",
-            "| ASR | 修订为 | 触发次数 | 风险说明 |",
-            "|---|---|---|---|",
+        "| ASR | 修订为 | 触发次数 | 位置与上下文 | 风险说明 |",
+        "|---|---|---|---|---|",
         ]
-        for rule, cnt in warnings:
+        for rule, cnt, contexts in warnings:
+            locations = '<br>'.join(
+                f"L{line}:C{column} `{snippet.replace('|', '\\|').replace('`', 'ˋ')}`"
+                for line, column, snippet in contexts
+            )
+            if cnt > len(contexts):
+                locations += f"<br>…共 {cnt} 处"
             lines.append(
-                f"| `{rule['from']}` | `{rule['to']}` | {cnt} | {rule['warning']} |"
+                f"| `{rule['from']}` | `{rule['to']}` | {cnt} | {locations} | {rule['warning']} |"
             )
 
     lines += [
