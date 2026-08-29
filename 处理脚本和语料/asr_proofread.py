@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.2
+宁波口音佛教讲经 ASR 自动校对工具 v1.3
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -73,6 +73,17 @@ def validate_dict(dictionary):
         ):
             raise ValueError(
                 f"词典第 {index + 1} 条 learned_version 必须是非空字符串"
+            )
+        has_source_lecture = 'source_lecture' in rule
+        has_learned_version = 'learned_version' in rule
+        if has_source_lecture != has_learned_version:
+            raise ValueError(
+                f"词典第 {index + 1} 条来源元数据必须同时包含 "
+                "source_lecture 和 learned_version"
+            )
+        if rule.get('context_anchored') and not has_source_lecture:
+            raise ValueError(
+                f"词典第 {index + 1} 条上下文锚定规则缺少来源元数据"
             )
         previous = seen_sources.get(rule['from'])
         if previous is not None:
@@ -147,6 +158,16 @@ def apply_rules(text, rules):
             warning_contexts = None
             if rule.get('warning'):
                 warning_contexts = find_occurrence_contexts(text, rule['from'])
+                # 上下文锚定规则会暂时以私用区字符保护输出。高风险报告应展示
+                # 人可读的修订上下文，不能泄露内部占位符。
+                warning_contexts = [
+                    (
+                        line,
+                        column,
+                        _restore_protected_text(snippet, protected_outputs),
+                    )
+                    for line, column, snippet in warning_contexts
+                ]
             if rule.get('context_anchored'):
                 # 上下文规则的 target 已由人工精校稿确定，不应再被后续低优先级
                 # 裸词规则二次改写。先以私用区字符占位，全部规则结束后恢复。
@@ -165,6 +186,13 @@ def apply_rules(text, rules):
         text = text.replace(marker, target)
 
     return text, stats, triggered_warnings, sorted_rules
+
+
+def _restore_protected_text(text, protected_outputs):
+    """仅供报告展示：把当前已保护的上下文目标恢复为可读文本。"""
+    for marker, target in protected_outputs:
+        text = text.replace(marker, target)
+    return text
 
 
 def make_report(stats, sorted_rules, warnings, total_chars, dict_meta=None):

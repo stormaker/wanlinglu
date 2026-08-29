@@ -86,6 +86,18 @@ class DictionaryValidationTests(unittest.TestCase):
         dictionary["rules"][0]["learned_version"] = "6.15"
         asr_proofread.validate_dict(dictionary)
 
+    def test_rule_provenance_must_be_complete(self):
+        dictionary = self.valid_dictionary()
+        dictionary["rules"][0]["source_lecture"] = 20
+        with self.assertRaisesRegex(ValueError, "来源元数据必须同时包含"):
+            asr_proofread.validate_dict(dictionary)
+
+    def test_context_anchored_rule_requires_provenance(self):
+        dictionary = self.valid_dictionary()
+        dictionary["rules"][0]["context_anchored"] = True
+        with self.assertRaisesRegex(ValueError, "上下文锚定规则缺少来源元数据"):
+            asr_proofread.validate_dict(dictionary)
+
 
 class RuleOrderingTests(unittest.TestCase):
     def test_context_anchored_rule_wins_at_same_priority(self):
@@ -171,6 +183,32 @@ class WarningContextTests(unittest.TestCase):
         self.assertIn("位置与上下文", report)
         self.assertIn("L2:C4", report)
         self.assertIn("这里是自信", report)
+
+    def test_warning_context_restores_protected_output(self):
+        rules = [
+            {
+                "from": "王博一听到这个话",
+                "to": "黄檗一听到这个话",
+                "priority": 90,
+                "category": "上下文",
+                "context_anchored": True,
+            },
+            {
+                "from": "自信",
+                "to": "自性",
+                "priority": 60,
+                "category": "心性见知",
+                "warning": "需按语境复核",
+            },
+        ]
+        _, stats, warnings, sorted_rules = asr_proofread.apply_rules(
+            "王博一听到这个话，自信。", rules
+        )
+        report = asr_proofread.make_report(
+            stats, sorted_rules, warnings, 13, {"version": "test", "date": "2026-08-29"}
+        )
+        self.assertIn("黄檗一听到这个话", report)
+        self.assertNotIn(chr(0xF0000), report)
 
 
 if __name__ == "__main__":

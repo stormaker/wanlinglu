@@ -34,6 +34,9 @@ venv/
 *.tar.gz
 *.7z
 
+# 本地强制对齐缓存（模型、音频、识别中间件，可重新生成）
+04\ 分析与处理/forced-alignment/
+
 # 编辑器
 .idea/
 .vscode/
