@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.3
+宁波口音佛教讲经 ASR 自动校对工具 v1.4
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -18,7 +18,9 @@ import json
 import sys
 import os
 import re
+import hashlib
 from collections import defaultdict
+from pathlib import Path
 
 
 def load_dict(dict_path):
@@ -105,6 +107,30 @@ def resolve_input_path(input_path):
         if os.path.exists(alternate):
             return alternate, True
     return input_path, False
+
+
+def audit_input_identity(input_path):
+    """计算输入 SHA-256，并查找同目录中其他讲次的逐字重复稿。
+
+    同一讲次的 .txt/.md 双格式存档不视为误用；不同讲次之间
+    哈希相同时返回预警清单，供新讲首跑前核对。
+    """
+    current = Path(input_path)
+    payload = current.read_bytes()
+    digest = hashlib.sha256(payload).hexdigest()
+    lecture_match = re.search(r'_(\d+)_语音稿$', current.stem)
+    lecture = lecture_match.group(1) if lecture_match else None
+    duplicates = []
+    for candidate in sorted(current.parent.glob('*_语音稿.*')):
+        if candidate == current or candidate.suffix.lower() not in {'.txt', '.md'}:
+            continue
+        candidate_match = re.search(r'_(\d+)_语音稿$', candidate.stem)
+        candidate_lecture = candidate_match.group(1) if candidate_match else None
+        if lecture is not None and candidate_lecture == lecture:
+            continue
+        if hashlib.sha256(candidate.read_bytes()).hexdigest() == digest:
+            duplicates.append(str(candidate))
+    return digest, duplicates
 
 
 def find_occurrence_contexts(text, needle, context_chars=18, limit=5):
@@ -195,17 +221,35 @@ def _restore_protected_text(text, protected_outputs):
     return text
 
 
-def make_report(stats, sorted_rules, warnings, total_chars, dict_meta=None):
+def make_report(
+    stats, sorted_rules, warnings, total_chars, dict_meta=None, input_meta=None
+):
     """生成 Markdown 校对报告"""
     dict_meta = dict_meta or {}
+    input_meta = input_meta or {}
     lines = [
         "# ASR 校对报告",
         "",
         f"- 词典版本：v{dict_meta.get('version', 'unknown')}（{dict_meta.get('date', 'unknown')}）",
         f"- 总字数：{total_chars}",
-        f"- 触发规则数：{len(stats)} / {sum(1 for _, r in sorted_rules if not r.get('_'))} 条可用规则",
+        f"- 输入 SHA-256：`{input_meta.get('sha256', 'unknown')}`",
+        f"- 触发规则数：{len(stats)} / "
+        f"{sum(1 for _, r in sorted_rules if not r.get('_') and r['from'] != r['to'])} "
+        "条可用规则",
         f"- 总替换次数：{sum(stats.values())}",
         "",
+    ]
+    duplicates = input_meta.get('duplicates') or []
+    if duplicates:
+        lines += [
+            "## ⚠️ 重复讲稿预警",
+            "",
+            "当前输入与以下其他讲次文件逐字相同，新讲首跑前必须核对：",
+            "",
+        ]
+        lines.extend(f"- `{path}`" for path in duplicates)
+        lines.append("")
+    lines += [
         "## 一、触发的规则（按优先级）",
         "",
         "| 优先级 | 类别 | ASR | 修订为 | 次数 |",
@@ -275,6 +319,7 @@ def main():
     # 读取
     with open(input_path, 'r', encoding='utf-8') as f:
         original = f.read()
+    input_digest, duplicate_inputs = audit_input_identity(input_path)
     try:
         dictionary = load_dict(dict_path)
     except (OSError, json.JSONDecodeError, ValueError) as exc:
@@ -284,13 +329,25 @@ def main():
     print(f"→ 词典版本：{dictionary['meta']['version']}（{dictionary['meta']['date']}）")
     print(f"→ 词典条数：{dictionary['meta']['total_entries']}")
     print(f"→ 输入文件：{input_path}  ({len(original)} 字)")
+    print(f"→ 输入 SHA-256：{input_digest}")
+    if duplicate_inputs:
+        print("⚠️  输入与其他讲次逐字相同：")
+        for duplicate in duplicate_inputs:
+            print(f"   - {duplicate}")
     print(f"→ 开始替换...\n")
 
     # 应用
     revised, stats, warnings, sorted_rules = apply_rules(original, dictionary['rules'])
 
     # 报告
-    report = make_report(stats, sorted_rules, warnings, len(original), dictionary.get('meta'))
+    report = make_report(
+        stats,
+        sorted_rules,
+        warnings,
+        len(original),
+        dictionary.get('meta'),
+        {'sha256': input_digest, 'duplicates': duplicate_inputs},
+    )
 
     # 输出
     base, _ = os.path.splitext(input_path)

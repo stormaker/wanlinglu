@@ -98,7 +98,6 @@ class DictionaryValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "上下文锚定规则缺少来源元数据"):
             asr_proofread.validate_dict(dictionary)
 
-
 class RuleOrderingTests(unittest.TestCase):
     def test_context_anchored_rule_wins_at_same_priority(self):
         rules = [
@@ -138,7 +137,6 @@ class RuleOrderingTests(unittest.TestCase):
         self.assertEqual(revised, "黄檗一听到这个话。")
         self.assertEqual(sum(stats.values()), 1)
 
-
 class InputPathResolutionTests(unittest.TestCase):
     def test_missing_txt_falls_back_to_existing_md(self):
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -157,6 +155,69 @@ class InputPathResolutionTests(unittest.TestCase):
             resolved, used_fallback = asr_proofread.resolve_input_path(str(txt_path))
             self.assertEqual(resolved, str(txt_path))
             self.assertFalse(used_fallback)
+
+
+class InputIdentityAuditTests(unittest.TestCase):
+    def test_duplicate_transcript_from_another_lecture_is_reported(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            transcript_dir = Path(temp_dir)
+            current = transcript_dir / "黄檗祖师_宛陵录_22_语音稿.md"
+            duplicate = transcript_dir / "黄檗祖师_宛陵录_21_语音稿.md"
+            current.write_text("同一份语音稿", encoding="utf-8")
+            duplicate.write_text("同一份语音稿", encoding="utf-8")
+
+            digest, duplicates = asr_proofread.audit_input_identity(str(current))
+
+            self.assertEqual(len(digest), 64)
+            self.assertEqual(duplicates, [str(duplicate)])
+
+    def test_alternate_extension_of_same_lecture_is_not_a_duplicate(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            transcript_dir = Path(temp_dir)
+            current = transcript_dir / "黄檗祖师_宛陵录_7_语音稿.md"
+            alternate = transcript_dir / "黄檗祖师_宛陵录_7_语音稿.txt"
+            current.write_text("同一讲的双格式存档", encoding="utf-8")
+            alternate.write_text("同一讲的双格式存档", encoding="utf-8")
+
+            _, duplicates = asr_proofread.audit_input_identity(str(current))
+
+            self.assertEqual(duplicates, [])
+
+    def test_report_records_input_digest_and_duplicate_warning(self):
+        report = asr_proofread.make_report(
+            {},
+            [],
+            [],
+            6,
+            {"version": "test", "date": "2026-09-04"},
+            {
+                "sha256": "a" * 64,
+                "duplicates": ["黄檗祖师_宛陵录_21_语音稿.md"],
+            },
+        )
+
+        self.assertIn("输入 SHA-256", report)
+        self.assertIn("a" * 64, report)
+        self.assertIn("重复讲稿预警", report)
+        self.assertIn("黄檗祖师_宛陵录_21_语音稿.md", report)
+
+    def test_report_available_rule_count_excludes_inert_rules(self):
+        rules = [
+            (0, {"from": "甲", "to": "乙", "priority": 80, "category": "测试"}),
+            (1, {"from": "丙", "to": "丙", "priority": 80, "category": "测试"}),
+            (
+                2,
+                {
+                    "from": "丁",
+                    "to": "戊",
+                    "priority": 80,
+                    "category": "测试",
+                    "_": "仅记录",
+                },
+            ),
+        ]
+        report = asr_proofread.make_report({}, rules, [], 3)
+        self.assertIn("触发规则数：0 / 1 条可用规则", report)
 
 
 class WarningContextTests(unittest.TestCase):
