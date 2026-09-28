@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.4
+宁波口音佛教讲经 ASR 自动校对工具 v1.7
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -13,6 +13,12 @@
     Step 1: 按 priority 从高到低，逐条全局替换
     Step 2: 输出修订版 + 校对报告（哪些规则触发、各触发几次）
     Step 3: 高风险规则（带 warning 字段）单独列出，提示人工复核
+
+规则类型：
+    context_anchored=True 且 from==to 的规则是「保护规则」：它不改字，只把
+    已知误伤语境锁住，阻止同优先级及更低优先级的裸规则改写该片段。
+    可选 audit 字段 {help, harm, unknown} 记录裸规则在历史人工稿上的逐处
+    精度（由 04 分析与处理/_rule_audit.py 生成），报告中展示供复核参考。
 """
 import json
 import sys
@@ -87,6 +93,15 @@ def validate_dict(dictionary):
             raise ValueError(
                 f"词典第 {index + 1} 条上下文锚定规则缺少来源元数据"
             )
+        if 'audit' in rule:
+            audit = rule['audit']
+            if not isinstance(audit, dict) or any(
+                not isinstance(audit.get(key), int) or audit[key] < 0
+                for key in ('help', 'harm', 'unknown')
+            ):
+                raise ValueError(
+                    f"词典第 {index + 1} 条 audit 必须含非负整数 help/harm/unknown"
+                )
         previous = seen_sources.get(rule['from'])
         if previous is not None:
             raise ValueError(
@@ -152,6 +167,28 @@ def find_occurrence_contexts(text, needle, context_chars=18, limit=5):
     return contexts
 
 
+def is_guard_rule(rule):
+    """上下文锚定且 from==to：只锁定语境、不改字的保护规则。"""
+    return bool(rule.get('context_anchored')) and rule['from'] == rule['to']
+
+
+def is_usable_rule(rule):
+    return not rule.get('_') and (rule['from'] != rule['to'] or is_guard_rule(rule))
+
+
+def audit_label(rule):
+    """把历史逐处精度渲染成报告文本；无审计数据返回 '-'。"""
+    audit = rule.get('audit')
+    if not audit:
+        return '-'
+    judged = audit['help'] + audit['harm']
+    if not judged:
+        return f"未判定 {audit['unknown']}"
+    precision = audit['help'] / judged * 100
+    label = f"{audit['help']}✓/{audit['harm']}✗（{precision:.0f}%）"
+    return ('⚠️ ' + label) if audit['harm'] >= audit['help'] else label
+
+
 def apply_rules(text, rules):
     """
     按优先级排序后逐条替换。
@@ -176,7 +213,7 @@ def apply_rules(text, rules):
         # 跳过 "_" 标记的"仅记录"条目
         if rule.get('_'):
             continue
-        if rule['from'] == rule['to']:
+        if not is_usable_rule(rule):
             continue
         # 计数 + 替换
         count = text.count(rule['from'])
@@ -221,12 +258,41 @@ def _restore_protected_text(text, protected_outputs):
     return text
 
 
+def _markdown_table_cell(value):
+    """Escape rule text before embedding it in a Markdown table cell."""
+    return re.sub(r'\s+', ' ', str(value)).strip().replace('|', '\\|').replace('`', 'ˋ')
+
+
 def make_report(
     stats, sorted_rules, warnings, total_chars, dict_meta=None, input_meta=None
 ):
     """生成 Markdown 校对报告"""
     dict_meta = dict_meta or {}
     input_meta = input_meta or {}
+    anchored_rule_hits = sum(
+        1 for index, rule in sorted_rules
+        if index in stats and rule.get('context_anchored')
+    )
+    anchored_replacements = sum(
+        stats[index] for index, rule in sorted_rules
+        if index in stats and rule.get('context_anchored')
+    )
+    warning_rule_hits = len(warnings)
+    warning_replacements = sum(count for _, count, _ in warnings)
+    unanchored_warning_hits = sum(
+        1 for rule, _, _ in warnings if not rule.get('context_anchored')
+    )
+    unanchored_warning_replacements = sum(
+        count for rule, count, _ in warnings if not rule.get('context_anchored')
+    )
+    guard_hits = sum(
+        stats[index] for index, rule in sorted_rules
+        if index in stats and is_guard_rule(rule)
+    )
+    audited_harm_rules = [
+        (rule, count) for rule, count, _ in warnings
+        if rule.get('audit') and rule['audit']['harm'] > 0
+    ]
     lines = [
         "# ASR 校对报告",
         "",
@@ -234,9 +300,17 @@ def make_report(
         f"- 总字数：{total_chars}",
         f"- 输入 SHA-256：`{input_meta.get('sha256', 'unknown')}`",
         f"- 触发规则数：{len(stats)} / "
-        f"{sum(1 for _, r in sorted_rules if not r.get('_') and r['from'] != r['to'])} "
+        f"{sum(1 for _, r in sorted_rules if is_usable_rule(r))} "
         "条可用规则",
         f"- 总替换次数：{sum(stats.values())}",
+        f"- 上下文锚定触发：{anchored_rule_hits} 条 / "
+        f"{anchored_replacements} 次",
+        f"- 高风险触发：{warning_rule_hits} 条 / {warning_replacements} 次；"
+        f"其中非锚定裸规则 {unanchored_warning_hits} 条 / "
+        f"{unanchored_warning_replacements} 次",
+        f"- 保护规则锁定误伤语境：{guard_hits} 处",
+        f"- 高风险中有历史误伤记录：{len(audited_harm_rules)} 条 / "
+        f"{sum(count for _, count in audited_harm_rules)} 次",
         "",
     ]
     duplicates = input_meta.get('duplicates') or []
@@ -252,13 +326,24 @@ def make_report(
     lines += [
         "## 一、触发的规则（按优先级）",
         "",
-        "| 优先级 | 类别 | ASR | 修订为 | 次数 |",
-        "|---|---|---|---|---|",
+        "| 优先级 | 类别 | ASR | 修订为 | 次数 | 来源讲次 | 学习版本 |",
+        "|---|---|---|---|---|---|---|",
     ]
     for idx, rule in sorted_rules:
         if idx in stats:
+            source_lecture = (
+                f"L{rule['source_lecture']}" if rule.get('source_lecture') else '-'
+            )
+            learned_version = (
+                f"v{rule['learned_version']}" if rule.get('learned_version') else '-'
+            )
+            category = _markdown_table_cell(rule['category'])
+            source = _markdown_table_cell(rule['from'])
+            target = _markdown_table_cell(rule['to'])
             lines.append(
-                f"| P{rule['priority']} | {rule['category']} | `{rule['from']}` | `{rule['to']}` | {stats[idx]} |"
+                f"| P{rule['priority']} | {category} | `{source}` | "
+                f"`{target}` | {stats[idx]} | "
+                f"{source_lecture} | {learned_version} |"
             )
 
     if warnings:
@@ -268,8 +353,8 @@ def make_report(
             "",
             "以下规则带有 `warning` 字段（可能误伤、需视上下文），请逐条核对：",
             "",
-        "| ASR | 修订为 | 触发次数 | 位置与上下文 | 风险说明 |",
-        "|---|---|---|---|---|",
+        "| ASR | 修订为 | 触发次数 | 历史精度 | 位置与上下文 | 风险说明 |",
+        "|---|---|---|---|---|---|",
         ]
         for rule, cnt, contexts in warnings:
             locations = '<br>'.join(
@@ -278,8 +363,12 @@ def make_report(
             )
             if cnt > len(contexts):
                 locations += f"<br>…共 {cnt} 处"
+            source = _markdown_table_cell(rule['from'])
+            target = _markdown_table_cell(rule['to'])
+            warning = _markdown_table_cell(rule['warning'])
             lines.append(
-                f"| `{rule['from']}` | `{rule['to']}` | {cnt} | {locations} | {rule['warning']} |"
+                f"| `{source}` | `{target}` | {cnt} | {audit_label(rule)} | "
+                f"{locations} | {warning} |"
             )
 
     lines += [

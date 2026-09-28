@@ -219,8 +219,74 @@ class InputIdentityAuditTests(unittest.TestCase):
         report = asr_proofread.make_report({}, rules, [], 3)
         self.assertIn("触发规则数：0 / 1 条可用规则", report)
 
+    def test_report_records_triggered_rule_provenance(self):
+        rule = {
+            "from": "万事",
+            "to": "宛陵录",
+            "priority": 90,
+            "category": "公案专名",
+            "context_anchored": True,
+            "source_lecture": 22,
+            "learned_version": "6.18",
+        }
+        _, stats, warnings, sorted_rules = asr_proofread.apply_rules("学习万事", [rule])
+
+        report = asr_proofread.make_report(
+            stats,
+            sorted_rules,
+            warnings,
+            4,
+            {"version": "6.18", "date": "2026-09-12"},
+        )
+
+        self.assertIn("来源讲次", report)
+        self.assertIn("学习版本", report)
+        self.assertIn("| L22 | v6.18 |", report)
+        self.assertIn("上下文锚定触发：1 条 / 1 次", report)
+
+    def test_report_escapes_markdown_table_cells(self):
+        rule = {
+            "from": "甲|乙`",
+            "to": "丙|丁`",
+            "priority": 90,
+            "category": "分类|测试",
+        }
+        _, stats, warnings, sorted_rules = asr_proofread.apply_rules("甲|乙`", [rule])
+
+        report = asr_proofread.make_report(stats, sorted_rules, warnings, 4)
+
+        self.assertIn(r"分类\|测试", report)
+        self.assertIn(r"甲\|乙ˋ", report)
+        self.assertIn(r"丙\|丁ˋ", report)
+
 
 class WarningContextTests(unittest.TestCase):
+    def test_report_summarizes_unanchored_warning_risk(self):
+        rules = [
+            {
+                "from": "升起",
+                "to": "生起",
+                "priority": 55,
+                "category": "心性见知",
+                "warning": "升起本身合法",
+            },
+            {
+                "from": "浪花升起",
+                "to": "浪花生起",
+                "priority": 90,
+                "category": "上下文",
+                "warning": "需复核",
+                "context_anchored": True,
+            },
+        ]
+        _, stats, warnings, sorted_rules = asr_proofread.apply_rules(
+            "念头升起，浪花升起。", rules
+        )
+        report = asr_proofread.make_report(stats, sorted_rules, warnings, 10)
+
+        self.assertIn("高风险触发：2 条 / 2 次", report)
+        self.assertIn("其中非锚定裸规则 1 条 / 1 次", report)
+
     def test_occurrence_contexts_include_line_and_column(self):
         contexts = asr_proofread.find_occurrence_contexts(
             "第一行\n这里是自信。\n再次自信。", "自信"
@@ -270,6 +336,47 @@ class WarningContextTests(unittest.TestCase):
         )
         self.assertIn("黄檗一听到这个话", report)
         self.assertNotIn(chr(0xF0000), report)
+
+    def test_guard_rule_blocks_bare_rule_in_known_false_positive_context(self):
+        rules = [
+            {"from": "本性", "to": "本心", "priority": 60, "category": "心性见知",
+             "warning": "需复核"},
+            {"from": "真如本性空", "to": "真如本性空", "priority": 60,
+             "category": "保护规则", "context_anchored": True,
+             "source_lecture": 24, "learned_version": "test"},
+        ]
+        revised, stats, warnings, _ = asr_proofread.apply_rules(
+            "真如本性空，识得本性。", rules
+        )
+        self.assertEqual(revised, "真如本性空，识得本心。")
+        self.assertEqual(stats[0], 1)
+        self.assertEqual(stats[1], 1)
+
+    def test_report_counts_guard_rule_as_usable_and_shows_audit(self):
+        rules = [
+            {"from": "一层", "to": "一乘", "priority": 60, "category": "教相",
+             "warning": "一层本身合法", "audit": {"help": 3, "harm": 10, "unknown": 4}},
+            {"from": "多一层理解", "to": "多一层理解", "priority": 60,
+             "category": "保护规则", "context_anchored": True,
+             "source_lecture": 24, "learned_version": "test"},
+        ]
+        _, stats, warnings, sorted_rules = asr_proofread.apply_rules(
+            "多一层理解，说一层教。", rules
+        )
+        report = asr_proofread.make_report(stats, sorted_rules, warnings, 11)
+        self.assertIn("触发规则数：2 / 2 条可用规则", report)
+        self.assertIn("保护规则锁定误伤语境：1 处", report)
+        self.assertIn("高风险中有历史误伤记录：1 条 / 1 次", report)
+        self.assertIn("⚠️ 3✓/10✗（23%）", report)
+
+    def test_audit_field_must_hold_non_negative_counts(self):
+        dictionary = {
+            "meta": {"version": "test", "date": "2026-09-28", "total_entries": 1},
+            "rules": [{"from": "甲", "to": "乙", "priority": 80, "category": "测试",
+                       "audit": {"help": 1, "harm": -1, "unknown": 0}}],
+        }
+        with self.assertRaisesRegex(ValueError, "audit"):
+            asr_proofread.validate_dict(dictionary)
 
 
 if __name__ == "__main__":
