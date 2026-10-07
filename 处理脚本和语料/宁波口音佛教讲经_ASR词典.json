@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.20",
-    "date": "2026-09-28",
-    "source": "黄檗祖师《宛陵录》第 1-24 讲 ASR 与人工精校差异归纳",
+    "version": "6.21",
+    "date": "2026-10-07",
+    "source": "黄檗祖师《宛陵录》第 1-25 讲 ASR 与人工精校差异归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 降序替换；同优先级时上下文锚定规则优先，锚定规则再按 from 长度降序，未标记历史规则保持词典顺序",
-    "total_entries": 5134,
+    "total_entries": 5437,
     "changelog": [
       {
         "version": "1.0",
@@ -163,6 +163,11 @@
         "version": "6.20",
         "date": "2026-09-28",
         "note": "L24 人工精校稿回流：新增 L24 上下文锚定规则 163 条；过滤纯增删 31 块、顺稿/文风 15 块。裸规则精度强化（_rule_audit.py，L1-24 排除 L19）：撤回净误伤裸规则 21 条并以 121 条历史正确语境锚定规则替代；保留利大于弊裸规则 2 条并新增保护规则 2 条；新增跨讲通用音变 21 条（审计零误伤）；132 条裸规则写入 audit 精度字段。"
+      },
+      {
+        "version": "6.21",
+        "date": "2026-10-07",
+        "note": "L25 人工精校稿回流：新增 L25 上下文锚定规则 232 条；过滤纯增删 28 块、顺稿/文风 9 块。裸规则精度强化（_rule_audit.py，L1-25 排除 L19）：撤回净误伤裸规则 1 条并以 0 条历史正确语境锚定规则替代；保留利大于弊裸规则 1 条并新增保护规则 1 条；新增跨讲通用音变 70 条（审计零误伤）；旧讲语境修复锚定规则 1 条；135 条裸规则写入 audit 精度字段。"
       }
     ]
   },
@@ -642,8 +647,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1074,8 +1079,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1178,8 +1183,8 @@
         "help": 17,
         "harm": 0,
         "unknown": 24,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1204,8 +1209,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1218,8 +1223,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 3,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1255,10 +1260,10 @@
       "warning": "需视上下文",
       "audit": {
         "help": 2,
-        "harm": 1,
+        "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1271,8 +1276,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1283,10 +1288,10 @@
       "warning": "仅佛教语境",
       "audit": {
         "help": 3,
-        "harm": 1,
+        "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1299,8 +1304,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 8,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1325,8 +1330,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1339,8 +1344,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1353,8 +1358,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1367,8 +1372,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1381,8 +1386,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1395,8 +1400,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1415,8 +1420,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1429,8 +1434,8 @@
         "help": 3,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1443,8 +1448,8 @@
         "help": 3,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1457,8 +1462,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1538,8 +1543,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1582,8 +1587,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1596,8 +1601,8 @@
         "help": 3,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1616,8 +1621,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1630,8 +1635,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1696,8 +1701,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 3,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1728,8 +1733,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1748,8 +1753,8 @@
         "help": 9,
         "harm": 0,
         "unknown": 3,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1774,8 +1779,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1806,8 +1811,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1826,8 +1831,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1858,8 +1863,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1878,8 +1883,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1944,10 +1949,10 @@
       "warning": "需视上下文：学法者 vs 在校学生",
       "audit": {
         "help": 12,
-        "harm": 0,
+        "harm": 1,
         "unknown": 9,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -1978,8 +1983,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2017,15 +2022,9 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
-    },
-    {
-      "priority": 40,
-      "category": "音变-高风险",
-      "from": "认识本性",
-      "to": "认识本心"
     },
     {
       "priority": 40,
@@ -2079,8 +2078,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2093,8 +2092,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2116,8 +2115,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2132,8 +2131,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2173,8 +2172,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2197,8 +2196,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 5,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2221,8 +2220,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -2711,8 +2710,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -3036,8 +3035,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -3440,8 +3439,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4134,8 +4133,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4247,8 +4246,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4269,8 +4268,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4348,8 +4347,8 @@
         "help": 3,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4363,8 +4362,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4378,8 +4377,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4451,8 +4450,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4481,8 +4480,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4538,8 +4537,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4560,8 +4559,8 @@
         "help": 5,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4589,8 +4588,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4611,8 +4610,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4640,8 +4639,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4655,8 +4654,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4709,11 +4708,11 @@
       "source": "L4_v3.0",
       "warning": "仅整词替换",
       "audit": {
-        "help": 1,
+        "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4741,8 +4740,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4869,8 +4868,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -4920,8 +4919,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5090,8 +5089,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5119,8 +5118,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5155,8 +5154,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5269,8 +5268,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5299,8 +5298,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5335,8 +5334,8 @@
         "help": 14,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5350,8 +5349,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5407,8 +5406,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5450,8 +5449,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5563,8 +5562,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5614,8 +5613,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5629,8 +5628,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -5973,8 +5972,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6107,8 +6106,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6122,8 +6121,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6628,8 +6627,8 @@
         "help": 5,
         "harm": 0,
         "unknown": 4,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6643,8 +6642,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6658,8 +6657,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6702,8 +6701,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6812,8 +6811,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6856,8 +6855,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6913,8 +6912,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6938,8 +6937,8 @@
         "help": 4,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6954,8 +6953,8 @@
         "help": 3,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -6995,8 +6994,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7019,8 +7018,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7035,8 +7034,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7186,11 +7185,11 @@
       "category": "经文整句",
       "warning": "仅在经文语境，日常口语中'不做法'不可替换",
       "audit": {
-        "help": 0,
+        "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7275,8 +7274,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7289,8 +7288,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7321,8 +7320,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7377,8 +7376,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7421,8 +7420,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -7447,8 +7446,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8217,8 +8216,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8593,8 +8592,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8638,8 +8637,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8768,8 +8767,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8916,8 +8915,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8943,8 +8942,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -8987,8 +8986,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9280,8 +9279,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9318,8 +9317,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9457,8 +9456,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 2,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9483,8 +9482,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9618,8 +9617,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9657,8 +9656,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -9892,8 +9891,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10118,8 +10117,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10168,8 +10167,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10270,8 +10269,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10308,8 +10307,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10353,8 +10352,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10385,8 +10384,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10479,8 +10478,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10687,8 +10686,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10799,8 +10798,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10813,8 +10812,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -10839,8 +10838,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -11064,8 +11063,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -11212,8 +11211,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -11771,8 +11770,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -11954,8 +11953,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -12734,11 +12733,11 @@
       "category": "心性见知",
       "warning": "仅在“以为见到了本心”语境",
       "audit": {
-        "help": 0,
+        "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -12853,8 +12852,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 0,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -36510,8 +36509,8 @@
         "help": 1,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -36526,8 +36525,8 @@
         "help": 0,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -36542,8 +36541,8 @@
         "help": 2,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
     },
     {
@@ -36558,9 +36557,2718 @@
         "help": 2,
         "harm": 0,
         "unknown": 1,
-        "lectures": "L1-24（排除 L19）",
-        "version": "6.20"
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
       }
+    },
+    {
+      "from": "善姿势，同修。我们",
+      "to": "善知识同修：我们",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "续来学习王博代替主持人万零洛。主持说骆作自然界，揭露自然味道。佛和祖",
+      "to": "续来学习黄檗断际禅师的《宛陵录》。若作自然见，即落自然外道。佛和祖",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "说，无修无正。这不是让",
+      "to": "说“无修无证”，这不是让",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "们去放任，去自留。我们现在有很多学才的同学。也是最容易犯",
+      "to": "们去放任自流，我们现在有很多学禅的同修，最容易犯",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "病。特别是薛禅中的人，很容",
+      "to": "病，特别是学禅宗的人，很容",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有些同学他们一听到，总是在说法尔兹然，本来如是。他们就会理解",
+      "to": "有些同修一听到祖师说“法尔自然，本来如是”，就会理解",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "不是什么菜。这是一个懒病。是在指控。这些人其",
+      "to": "不是什么禅，这是一个懒病，是在执空，这些人其",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "都是自然味道",
+      "to": "都是自然外道",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "的通透。无职无父。能够随顺法性的运转。知道英国而不被英国捆捆绑，遇到",
+      "to": "的通透，无执无缚，能够随顺法性运转；知道因果而不被因果捆绑，遇到",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "得患失。世界当中种种的事情万般",
+      "to": "得患失；世间当中的种种事情、万般",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "中。都没有关隘。这才是真",
+      "to": "中都没有挂碍。这才是真",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "道的自然界，他们的心",
+      "to": "道的自然见，他们的心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "没有消掉。这是在嘴巴上在讲，这个是自然界的空话",
+      "to": "没有消掉，只是在嘴巴上讲，这是自然见的空话",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "自然外道的自然界的人，他们",
+      "to": "自然外道、自然见的人，他们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "与失。遇到了人情，遇到了聂境。他们就立马就会烦恼重生。他们的内心就拉",
+      "to": "与失、遇到人情、遇到逆境，他们立马就会烦恼丛生，内心就拉",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "执着念头。却还要硬说什么烦恼及不烦恼及普提，一切自",
+      "to": "执着、念头，还要硬说什么“烦恼即菩提，一切自",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "然了了？不是不只是看自己嘴上再怎么说，就要看自己",
+      "to": "然了了？不只是看自己嘴上怎么说，要看自己",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "在什么的进介绍。若自己遇",
+      "to": "在什么的境界上。若自己遇",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "境界以后，心里如果还会纠结，他会恐惧，他会惯爱。它会产生分别",
+      "to": "境界以后，还会纠结、还会恐惧、还会挂碍，还会产生分别",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "会进行评判。说明？自己还需要去老老实实",
+      "to": "还会进行评判，那么说明自己还需要老老实实",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "做功课，去心里望远镜，去静坐，去摸牛。去转念修行。如果还没",
+      "to": "做功课、去息虑忘缘、去静坐、去牧牛、去转念修心。如果还没",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "心自在的这种功夫，这是在空谈无休无证。尽管柴门上的无",
+      "to": "心自在的功夫，只是在空谈“无修无证”，那么尽管禅门上的无",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "醍醐。反而就会变成了伤害自己",
+      "to": "醍醐，反而会变成伤害自己",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "种放任的自见，就是在圆觉经当中，修行人有4种病的一",
+      "to": "种放任的知见，就是《圆觉经》中所说“修行人有四种病”的一",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "很明显的认定，就是放任自己忘性，执着于空想。觉得一切",
+      "to": "很明显的“任病”：放任自己的妄心、执着于空相，觉得一切",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "样子，自己的深沉的执念丝毫都没有被突破，只是在自我的麻痹自己而已",
+      "to": "样子，自己深层的执念丝毫没有被突破，只是自我麻痹而已",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "弱者无我，无我所见。坐在三协学生会学生会上。就是说。他只是在执着无我。那人就是它是一个牢",
+      "to": "若作无我、无我所见，堕在三贤十圣位中。就是说，只是在执着无我，那仍旧还是一个牢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "位上，这还是不是就近的大解脱",
+      "to": "位上，这还不是究竟的大解脱",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "人，他们从反复的执着当中，从反复的职责游荡中。又走到了另一个阶段，就拼命去指责无我空间。就会死死地去守着一切",
+      "to": "人，他们从凡夫的“执着有”又走到了另一个极端——拼命去执着无我、空寂，死死守着“一切",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "种固有的，直接上以为这",
+      "to": "种固有的知见上，以为这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祖师在这个地方告诉我们，执着无我，那也是一种大支柱",
+      "to": "祖师在这里告诉我们：执着无我，也是一种大执着",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "的一切，我之。但是他们却指责了一个无我的。道理指着一个空",
+      "to": "的一切我执，但是他们却执着了一个无我的道理、执着一个空",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "经超脱了反腐。实际上，他",
+      "to": "经超脱了凡夫，实际上他",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "还是被圣剑空间在捆绑，在",
+      "to": "还是被圣见、空见在捆绑、在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是不能够就近的解脱",
+      "to": "是不能够究竟的解脱",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "起来好像在静静修行。实质他们是在。为了如来造为了如来征兆。所以说实地菩萨他们都上上谦，还被无我之间的霍乱，还是根",
+      "to": "起来好像是在精进修行，实则是在坏了如来真藏。所以说，十地菩萨他们尚且还被无我之见惑乱，还是根",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "清真实之复兴。更何况我",
+      "to": "清真实之佛性，更何况我",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "凡夫学人。所以我们要分清楚",
+      "to": "凡夫学人呢？所以，我们要分清楚",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这个禅宗它与通俗的叫法的。根本的区别，那就是。通读通途教法",
+      "to": "禅宗与通途教法的根本区别：通途教法",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "门里，大多都可以颇有我修吾我真空性。作为",
+      "to": "门里，大多还以“破有我、修无我、证空性”作为",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "但是禅宗它是不讲半面空，也不讲直走无果。他只是讲无知、无着、无意。心无所住",
+      "to": "但是禅宗不讲断灭空，也不讲执着无我，只讲无执、无着、无依、心无所住",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "追求一个我，去死守一个孔里",
+      "to": "追求一个无我，去死守一个空理，而是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "中，根本不利一个我们，也不利一个无我",
+      "to": "中，根本不立一个我相、也不立一个无我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "们不分别，也不铸造不起任何的支持，这是随缘妙用，自在其中。但是却又没有一",
+      "to": "们不分别、不住着、不起任何知见，只是随缘妙用，自在起用，但又没有一",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这种执念里，这才是中文字中心。但凡是我",
+      "to": "这种执念，这才是宗门之真性。但凡是我",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "里还有一点，我要无我",
+      "to": "里还有一念“我要无我",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是堕落在指尖里面，依旧",
+      "to": "是堕落在知见里面，依旧",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "能够真正的自在的大解脱",
+      "to": "能够真正自在、得大解脱",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "所以接下去主师就呵斥这些学生，你如今云何将1尺1寸碧便宜，便以量度虚空？一切之见。那都是。测与衬。但是这些尺寸",
+      "to": "所以接下去，祖师就呵斥学人：你如今云何将一尺一寸，便拟量度虚空。一切知见，那都是尺与寸，但这些尺寸",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "法测量本身的虚空的。什么是一层一层呢？但凡是",
+      "to": "法测量本心、虚空的。什么是一尺一寸呢？但凡是",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "定义，包括繁复件、外大件、自然界、无我见、菩萨界、佛界等等，这些统统都是1尺1寸的局限之间",
+      "to": "定义，包括凡夫见、外道见、自然见、无我见、菩萨见、佛见等等，这些统统都是一尺一寸的局限之",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "那么什么是虚空呢？这个虚空就是",
+      "to": "见。什么是虚空呢？虚空就是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "本具的自信佛信。本心本性",
+      "to": "本具的自性、佛性。本心、本性",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "际，无形无限。妙云，妙用无穷无穷。本次圆满。所以",
+      "to": "际、无形无相、妙用无穷、本自圆满。所以",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "去概括，本性用各种佛法名下去界定。中午。这都是在用狭小的支架。却在捆绑",
+      "to": "去概括本心、用各种佛法名相去界定真如，这都是在用狭小的知见，却在捆绑",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "广大的自信。这要有一个",
+      "to": "广大的自性。只要有一个",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "了，我已经挣到了。凡事如果还有这样的定论。那都是那些执念，那都是障碍",
+      "to": "了、我已经证道了”等等这样的定论，那都是执念、都是障碍",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "他分明相儒道法，法不相刀，法治结构。世界的一切做法、一切境",
+      "to": "他分明向汝道：法法不相到，法自寂故。世间的一切诸法、一切境",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一切人事，他本来就是清清净净，本来就是界面的山河万物、盛念境界，喜怒哀乐。他本身就是没有对与对与错，也没有迷与",
+      "to": "一切人事，本来就是清清静静、本来就是寂灭的。山河万物、顺逆境界、喜怒哀乐，本身就是没有对与错，没有迷与",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "间，互相不千里，互相不攀援，互相不干扰，不爱其味",
+      "to": "间，互相不牵连、互相不攀缘、互相不干扰，各安其",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "本子空间。所以所有的烦",
+      "to": "位，本自空寂。所有的烦",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有的执着，昨日的痛苦，卓越的纠缠。那统统都是我们人心往下分辨出来的。当我们往心一动，就会立了一个能手。就会封锁了你我，就会",
+      "to": "有的执着、所有的痛苦、所有的纠缠，统统都是我们人心妄想分别出来的，当我们妄心一动，就会立一个能所，就会分出你我，就会",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "与坏，就会去执着于取舍。这样子就叫清净的做法。就变成了我们束缚我们",
+      "to": "与坏，就会执着取舍，就将清净的诸法，变成了束缚我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "所谓当初自助，当处自尊。就是一切",
+      "to": "所谓“当处自住，当处自真”。就是一切",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有的境界。他本来就是安坐于中位上的，因为世界现场主法法皆是真如，皆是正如。万禁万法。它本来。没有满足。万象他本来。这是空心的。只要我",
+      "to": "有的境界，本来就是安住于真位上的。因为世间相常住，法法皆是真如，万境万法本来没有染着，万相本来皆是空性的，只要我",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "的心。不要再念上去生念，不要在向上去做，下不去分别",
+      "to": "的心不要在念上生念、不要在相上住相，不去分别",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "于第一义地而不动。就",
+      "to": "于第一义谛而不动”，就",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "们心里，不辇卒于一切像，虽然能够",
+      "to": "们心里不粘着于一切相，虽然能够",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "种道理，但是在治，但是自本心上自己的本性上一丝一",
+      "to": "种道理，但在自己的本心上，一丝一",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这就是当初集中当下觉悟",
+      "to": "这就是：当处即真，当下即悟",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "以深空以深空，故名法",
+      "to": "以身空故名法",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是真实的发现空。我们有",
+      "to": "是真实的法性空。我们有",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "以为空是头脑，是我们一直在想的一切见空的这个道理。如果是这样子的话，那这就是在自己控制，不是在真正的空心深空，那只是放下对",
+      "to": "以为空是我们头脑意识在想的“一切皆空”的道理，这就是在知解“空”了，不是在真正的空性。身空那是放下对",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "执念，不去疼爱，不去执着落实的感受，不执着",
+      "to": "执念，不去贪爱，不去执着肉身的感受，不执着",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "月6层，那么星空是写下所有的妄念，仔细一切的执着，得手关爱，不去分别",
+      "to": "五蕴六尘。心空是歇下所有的妄念，止息一切的执着、得舍、挂碍，不去分别",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "心彻底的奚落了，空空荡荡了，无助无资料，那才是真正的发行国。柳州大师说，菩",
+      "to": "心彻底的歇落了，空空荡荡了，无住无执了，那才是真正的法性空。六祖大师说“菩",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "亦非台。六柱大师他这样说，他不只是一个简单的一个道理和理论，是啊。与身心全然",
+      "to": "亦非台”，六祖大师这样说，不只是一个简单的道理和理论，而是“身心全然",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "空，当下无误地走失政的境界",
+      "to": "空、当下无物”的实证境界",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祖师说乃至千途一硕皆不离你之本心。就是他在这个地方，直子就是说千金万仞，一切的教法都不利于本性。十方三藏千种法门，万般的修法，所有的善恶毅力，全部都是",
+      "to": "乃至千途异说，皆不离你之本心。祖师在这里直指：千经万论、一切的教法都不离于本心，十方三藏，千宗法门，万般修法，所有的善恶义理，全部都是",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "法，一切的毅力，那都是诸佛",
+      "to": "法、一切的义理，都是诸佛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祖父和祖师他们都只是为",
+      "to": "善巧。诸佛和祖师都只是为",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们不同职业的这些学生。而是在破除我们",
+      "to": "我们不同执念的学人，破除我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "们在执着诉说，那么佛他就方便给我们。加很多的因",
+      "to": "们在执着世俗，佛就方便给我们讲很多的因",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当在执着胎撑这个时候，佛就",
+      "to": "当在执着贪嗔的时候，佛就",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "给我们讲界定修行。当",
+      "to": "给我们讲戒定修行；当",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "讲空当。在制作空的时候",
+      "to": "讲空；当在执着空的时候",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有所以所有的演说。都是佛和祖师他们。为了给我们制约",
+      "to": "妙有。所以，所有的言说，都是佛和祖师为了给我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一个手指。但这个手指它不是月亮，罚也不是心",
+      "to": "指月的手指，但这个手指不是月亮，法也不是心",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "着修行名下，那就在树中琢磨了",
+      "to": "着修行名相，那就在舍本逐末了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "所以祖师说，如今是菩提涅盘，真如佛性",
+      "to": "所以祖师说：如今说菩提涅槃真如佛性",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "乘菩萨者接子接职业，为环境权找指数落叶斩首至此一切大众若天若人见见掌中无一物。所",
+      "to": "乘菩萨者，皆指叶为黄金拳掌之说。若也展手之时，一切大众若天若人，皆见掌中都无一物。所",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一物何处惹尘埃本既无物，三季本无所有",
+      "to": "一物，何处有尘埃。本既无物，三际本无所有",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是菩提、涅盘、佛性、净土。那都是佛，他在王爷肢体都是佛，在",
+      "to": "是菩提、涅槃、佛性、净土，那都是佛在“黄叶止啼”，都是佛在",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "拳诳小儿，不是很方便。所以",
+      "to": "拳诳小儿”，都是一种方便。所以",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "究竟的开始。就是我们平时",
+      "to": "究竟的开示：我们平时",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "求的菩提也好，涅盘也好，真如也好，佛性也好，净土也好，功德也好，福报也好，智慧也好等等。这些其实通通都不是持有的法。这",
+      "to": "求的菩提、涅槃、真如、佛性、净土、功德、福报、智慧等等，这些统统都不是实有的法，这",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "全部都是放在烘我们的这种方便，也",
+      "to": "全部都是佛在哄我们的一种方便，也",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "黄叶和空权",
+      "to": "黄叶和空拳",
+      "priority": 85,
+      "category": "其他",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有个大人，他拿了一匹王爷，我就用空拳头",
+      "to": "有个大人，拿了一片黄叶或者用空拳头",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "了，这就是中宝。这就是中智宝贝。这小孩子听到以后，他便停止了哭闹",
+      "to": "了，这就是珍宝，这就是珍珠宝贝”，小孩子听到以后便停止了哭闹",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祝福他的说法，他也是这样",
+      "to": "诸佛在说法，也是这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "们沉迷在诉说的烦恼当中，在造业受苦当中。诸佛就用国中的佛法和",
+      "to": "们沉迷在世俗烦恼中，在造业受苦中，诸佛就用各种的佛法和",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "功德利益，精通庄严。修行的境界等等。把我们从开城池里面拉出",
+      "to": "功德利益、净土庄严、修行境界等等，把我们从贪嗔痴里面拉出",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "断恶修善修篱，进行踏实地区进行修行",
+      "to": "断恶修善、息虑静心，踏实的去进行修行",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祝福他，就又会展",
+      "to": "那么诸佛就又会展",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "菩提可证，也怕可得。复兴可求，这些全部",
+      "to": "菩提可证、涅槃可得、佛性可取，这些全部",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "便的一种加密。为什么？因为没有依法，它是真实可",
+      "to": "便的一种假名，为什么？因为没有一法是真实可",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "的。所以六处大师他告诉我们",
+      "to": "的。所以六祖大师告诉我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一物，何处落尘埃。在本性之中，他是无佛、无",
+      "to": "一物，何处惹尘埃”。在本性之中，是无佛无",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "提，也无涅盘，也无过去现在未来3G的差别。本性中，他既无有一物",
+      "to": "提也无涅槃，也无过去现在未来三际的差别，本性中即无有一物",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "就是没有石油。当我们修行。所以首先就是",
+      "to": "就是没有实有。当我们修行，首先就是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "诸法的空想，就是要通达没有依法是私有的。就要悟到诸法不是空，这样子才能够接到本心。所以六祖大师他说本来无",
+      "to": "诸法的空相，就是要通达没有一法是实有的，就要悟到诸法都是空，这样子才能够见到本心。六祖大师说“本来无",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "埃，也就是其要见到本",
+      "to": "埃”，也就是先要见到本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "都是假的，那才是唯一的证实。所以所有的迷雾修正得损生烦，这些全都是妄想和坏话",
+      "to": "都是假的”才是唯一的真实。所以，所有的迷悟、修证、得舍、圣凡，也全都是妄想和",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "古学道人单道之路，须见这个意识德。单刀直入这句话，他不是去拿这个刀，而不老万了。什么叫担当直入呢？也",
+      "to": "幻化。故学道人单刀直入须见者个意始得。“单刀直入”这句话不是说拿着刀不绕弯了，什么叫“单刀直入”呢？也",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "去砍什么，这是不绕弯",
+      "to": "去砍什么，只是不绕弯",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "面转圈圈在纠结了。也就是这是言下便见，当下有论，如果眼下不见，那",
+      "to": "面转圈圈了、不纠结了，也就是只是言下便见、当下就认。如果言下不见，那",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "了。所以有些同有同学问老师，怎么是单道直路呢",
+      "to": "了。所以，有同修问：“老师啊，什么是单刀直入呢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "禅宗经常讲班道之路，那什么是",
+      "to": "禅宗经常讲单刀直入，那什么是",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "刀就已经歪了。为什么？因为踩中祖师常常讲你心急错动念奇怪",
+      "to": "刀就已经弯了。为什么？因为禅宗祖师常常讲“拟心即错，动念",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当我们再想一想。想一想，这",
+      "to": "即乖”。当我们再想一想，这个想一想，这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "只有直接处理我们的头脑，直接处理意识的自己，直接用我",
+      "to": "只有直接出离我们的头脑，直接出离意识的知解，直接用我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "那么什么叫做把德便用呢？就",
+      "to": "知解。那么什么叫作“把得便用”呢？就",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "惑，也没有助长，用了以后",
+      "to": "惑，也没有住着，用了以后",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "放下不生气。一个我在用的这样一个想法，这样",
+      "to": "放下，不生起“我在用”的想法，这样",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "行，最妙的街头，也是最妙的一种方法。林基祖师他说把德必用号之为选址，所以我们要把这个四个字要刻在指甲",
+      "to": "行、最妙的解脱，也是最妙的一种法门。临济祖师说：把得便用，号之为玄旨。所以我们要把这四个字刻在指甲",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "也不为过。因为禅中修行的核心，它就是在讲自用自行把德便用。这也就是六座大事说常用作羹用，而不是用下分别，一切法不做分别想",
+      "to": "也不为过。禅宗修行的核心就是在讲：直用直行，把得便用。这也就是六祖大师说“常应诸根用，而不生用想。分别一切法，不作分别想",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "东山梁界主持，他说举证正是我，我今不是举，切忌从他觅，迢迢与我疏等等。其实有很",
+      "to": "洞山良价祖师说“渠今正是我，我今不是渠。切记从他觅，迢迢与我疏”。其实有很",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这样直用，自行担道直入。那么",
+      "to": "这样直用直行、单刀直入，那么",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这个须见，这个意，那不是我们去想出来的",
+      "to": "这个“须见者个意”，那不是我们想出来的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "故达摩大师从西天来至此处，近多少国土之谜的可达11人面喘心硬。心硬，他不在人多。达摩大师，他从印度来",
+      "to": "故达磨大师从西天来至此土，经多少国土，祇觅得可大师一人，密传心印。心印不在人多，达摩大师从印度来",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "跋山涉水，禁锢了多少的国土，他见到了多",
+      "to": "跋山涉水，经过了多少的国土，见到了多",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "的人。最后钱迷得了慧可大师",
+      "to": "的人，最后却觅得慧可大师",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一个人才灭传心意",
+      "to": "一个人，才密传心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们要听清楚。禅宗这个法门。他不是在说",
+      "to": "印。我们要听清楚哦，禅宗这个法门，不是在说",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "听众，能够叫了多少的",
+      "to": "听众，能够教了多少的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "少部经典，多了多少人在出家，造了",
+      "to": "少部经典，度了多少人出家，造了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "些都是有违法，都是有为向上的事情。禅宗，他只是默默，他只是默契",
+      "to": "些都是有为法，都是有为相上的事情。禅宗只是默契",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "邢翠，我们的本性并没有一个死法可以喘，可以硬。所以要学习惨重的刑法。那就要看我们学了每个人的",
+      "to": "心，行出于我们的本心，并没有一个实法可以传、可以印。所以要学习禅宗的心法，就要看我们学人每个人的",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "话，那可能就是一句话他",
+      "to": "话，那可能祖师一句话，他",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "新法它不是有为",
+      "to": "心法不是有为",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "达摩大师，他当年不是达摩大师，他找不到",
+      "to": "达摩大师，当年不是他找不到",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "真正默契与实现的这个人",
+      "to": "真正默契于实相的这个人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "少。所谓的这个心愿，其实我们",
+      "to": "少。所谓的心印，其实我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "个人都有。这是我们的中心，被我们",
+      "to": "个人都有，只是我们的真心被我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "来就是大幅涨走，却现在在做流浪的乞丐",
+      "to": "来就是大富长者，却现在作流浪的乞丐",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "古人阐释说，修也，我不能明了此",
+      "to": "古人禅师说：休言我独能明了，此",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "人尽可为。也就是只要我们能够卸下。我们能够言下卸下妄想和",
+      "to": "人尽可为。意思只要我们能够言下息下妄想和",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "因你本心以心应法，依法应信这个因你本身。不是在用六主的本性，也不是在用历代祖师的心。他是在用我们自己",
+      "to": "印你本心，以心印法，以法印心。这个“印你本心”，不是在印六祖的本心，也不是在印历代祖师的心，是在印我们自己",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "面上只有惠克塔斯。他得了达摩",
+      "to": "面上，只有慧可大师得了达摩",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "印，其实在德心应这样的人",
+      "to": "印，其实，在得心印这样的人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "什么？因为手绘轴眼下必会得到者数量没",
+      "to": "什么？因为所会者言下必会，得道者数量没",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "量。所以说因你本性，其实你",
+      "to": "量。所以说“印你本心”，其实这个“你",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "下正在用心的用的心，就是我们的本心。离开",
+      "to": "下正在用的心，就是我们之本心，离开",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "本心可得说放诸佛，那也是不离",
+      "to": "本心可得。十方诸佛，也是不离",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当下之本性。十法界当",
+      "to": "当下之本心；十法界当",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们的本性，根本没有",
+      "to": "我们的本心，根本没有",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "么任何的必然。所以如果",
+      "to": "么任何的别人。所以如果",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "下就是在做佛，就能够",
+      "to": "下就是在作佛，就能够",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "就是以心应法，依法应信",
+      "to": "就是“以心印法，以法",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当我们眼下一听一",
+      "to": "印心”。当我们言下一听、一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "已经得了惨重的衣钵了。所以标志会可。我们只",
+      "to": "已经得了禅宗的衣钵了。所以，六祖慧可，我们只",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "义的讲二组，其实我们的自信它本来就超",
+      "to": "义的讲二祖，其实，我们的自性本来就超",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "达摩大师他就是我们自己留住慧可那就是我们",
+      "to": "达摩大师就是我们自己，六祖慧能就是我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们自己，留住是我们自",
+      "to": "我们自己，六祖是我们自",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "宛陵录的广播主持，那就是我们",
+      "to": "宛陵录的黄檗祖师就是我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "应的时候，释放祝福。那就是我们",
+      "to": "应的时候，十方诸佛就是我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "就没有一证持有的佛可得。也没有做事可得。所以说以心应心，他不是应留住慧能大师的心，也不是在应二祖慧可大师的信，也不是在印释迦牟尼佛的信。而是在用我们自己当下的。本性所以应心，他也不是让我们去指责谁谁谁已经得法了，是这样反观自己，有自己去默契于这个思想",
+      "to": "就没有一尊实有的佛可得，也没有祖师可得。所以说，以心印心，不是在印六祖慧能大师的心，不是在印二祖慧可大师的心，也不是在印释迦摩尼佛的心，而是在印我们自己当下的本心。所以，印心不是让我们去执着谁谁谁已经得法了，而是在反观自己，由自己去默契于这个",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "有一些同修他总会问他说六祖大师",
+      "to": "实相。有一些同修，总会问：“六祖大师",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "后，他的神色去了哪里了？留宿大师的阿兰也是如来，照他在哪里？其实他问",
+      "to": "后，他的神识去了哪里？六祖大师的阿赖耶识如来藏在哪里呀？”其实他问",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们修行那是根本了如教授因为他都是在打妄想，所以这跟我们的修行是没有半毛钱的关系",
+      "to": "我们修行根本了无交涉，都是在打妄想，这跟我们修行没有半毛钱关系",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "注什么六组、五组、四组，也无需去关注六叔去了哪里",
+      "to": "注什么六祖五祖四祖，也无需去关注六祖去了哪里",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这一念心他在干什么。他不他是不是默契与本性？当我们当下没有在打妄想的时候。留住就现钱了，说放诸佛，那就是我们",
+      "to": "这一念心在干什么，是不是默契于本心？当我们当下没有打妄想的时候，六祖就现前了，十方诸佛就是我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "己的本心。没有什么留出大事。为什么？因为留住它就是我们自己的本性，真正的佛",
+      "to": "己的本心，那么没有什么六祖大师。为什么？因为六祖就是我们自己的本心，真正的佛",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们的自信。在时空当中是没有",
+      "to": "我们的自心。在时空中，是没有",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "真正的佛的，也没有个真正的做事的。凡是有佛",
+      "to": "真正的佛、也没有一个真正的祖师，凡是有佛",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "念，那都是这是我们的本性，也包括了地域，徐敏三四大部洲",
+      "to": "念，那都是直指我们的本心，也包括了地狱、须弥山、四大部洲",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "那都是在支持我们的本性。因为没有任何一法，它在时空当",
+      "to": "那都是在直指我们的本心。因为没有任何一法，在时空当",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "也不要问留住大市塔去了哪里",
+      "to": "也不要问六祖大师去了哪里",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "法的时候，留住大师。他不在别处，他就在我们",
+      "to": "法的时候，六祖大师不在别处，就在我们",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当前这一年的灵芝当中",
+      "to": "当前这一念的灵知当中",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "得这个法。就是留住他在听，留住在讲谈经，王博在听，王博大师在讲创新，发扬在讲万里路。而不是一",
+      "to": "得这个法，那么就是六祖在听六祖在讲《坛经》，黄檗在听黄檗大师在讲《传心法要》、在讲《宛陵录》，而不是一",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这些大德。他跑出来在讲这些话。都是我们自己的本性在自听、自说、自言。所以说",
+      "to": "这些大德，跑出来在讲这些法，都是我们自己的本心在自听自说自演。所以说",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "就是不见信，他就会去指责有一个向上的佛，向上的祖师爷。如果这个人已经见信了以后，他",
+      "to": "就是：不见性就会去执着有个相上的佛、相上的祖师；如果这个人已经见性了以后，他",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是我们自身的一个映射。一个投诉",
+      "to": "是我们自心的一个映射、一个投",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "心既如此，法业如此，同众基等法性法性空中谁的受益人，谁是成佛人，谁是都发了。新法同重计，谁受益，谁成佛，谁得法。中心，它没有任何",
+      "to": "射。心既如此，法亦如此。同真际等法性。法性空中谁得授记人。谁是成佛人。谁是得法人。真心没有任何",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "没有任何石油的事物存",
+      "to": "没有任何实有的事物存",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "过。既然心它不是所有的，那么",
+      "to": "过，既然心不是实有的，那么",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "法也是如此，也不是所有的。只要",
+      "to": "法也是如是，也不是实有的。只要",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一切都是思想，一切都是",
+      "to": "一切都是实相，一切都是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "在给我们在受气呢？那么谁",
+      "to": "在给我们授记呢？那么谁",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "实都是在吸引任务而已",
+      "to": "实都是在戏论而已",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "者不可以生得，身无相",
+      "to": "者不可以身得，身无相",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "故不可以信得信界便是本源",
+      "to": "故。不可以性得，性即便是本源",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "性，天真佛果。其实这段话的原意，它是出自于",
+      "to": "性天真佛故。其实这段话的原意，是出自于",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "中。尽管与韦某结晶中的文字",
+      "to": "中，尽管与《维摩诘经》中的文字",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "提不可以生得，为什么？因为生是无相，菩",
+      "to": "提不可以身得，为什么？因为身是无相；菩",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "不可以性的。为什么？因",
+      "to": "不可以性得，为什么？因",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "是菩提性他本来就是本源自信天政府身心佛性，那都是一种假名的事实，他并不是真",
+      "to": "是菩提，性本来就是本源自性、天真佛。身心、佛性，都是一种假名的施设，并不是真",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "这样的法。所以也不可以佛更得一种佛，也不可以无相，更得一个无相，不可以空，更得一个空，不可以到根的一个道。因为自信它本来是佛",
+      "to": "这样的法。不可以佛更得佛。不可以无相更得无相。不可以空更得空。不可以道更得道。因为自性本来是佛",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "根求去求一个佛自心，它本是无相",
+      "to": "更求一个佛；自性本是无相",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "可以无相跟求一个无相自心，它本来空，不可以空跟求一个空自心即法自信皆道，不可以法去根求一个法，以道根求一个道",
+      "to": "可以无相更求一个无相；自性本来空，不可以空更求一个空；自性即法、自性即道，不可以法更求一个法、以道更求一个道",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "佛，那就是在骑驴在焦虑。一切众生他都是菩提下，所以不可以菩提根得一个菩",
+      "to": "佛，那就是骑驴在找驴。一切众生都是菩提相，所以不可以菩提更得一个菩",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "切众生本质涅盘，所以不可以涅盘去跟求一个涅盘。一切众生皆是如雷杖，也不可以如雷杖去耕得一个如雷账。所以在我们的举手投足当中，任用思维当中，一切思想意识，它本来就是",
+      "to": "切众生本自涅槃，所以不可以涅槃更求一个涅槃；一切众生皆是如来藏，也不可以如来藏更得一个如来藏。所以，在我们举手投足中、日用思维中，一切思想意识本来就是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "本身就是我的状态。就",
+      "to": "本身就是佛的状态，就",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "道，以佛去求佛，骑驴去",
+      "to": "道，以佛去找佛，骑驴去",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "没有一个它不是佛性，自然的呈现都是",
+      "to": "没有一个不是佛性自然在呈现，都是",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "性的思维。这是我们多了一个",
+      "to": "性的思维。只是我们却多了一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "多了一个幻想的心。所以我在智商去列支，就被这一",
+      "to": "多了一个妄想的心，所以，会在知上去立知，就被这一",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "着这个心他也不离开刀，因为执着他也不会做的。所以止心它也是空的",
+      "to": "着、这个心，也不离开道，因为执着也不会住的，所以执心也是空的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "就是道在其中而已",
+      "to": "就是道在起用了而已",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "本无所得，无得也不可得。所",
+      "to": "本无所得。无得亦不可得。所",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "一法可得，这叫你了却本心，当下了事不得了，相",
+      "to": "一法可得。祇教你了取本心。当下了时不得了相",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "无不了，相也不可得。这",
+      "to": "无不了相亦不可得。这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "所得，就是你这个不可",
+      "to": "所得”，就是连这个“不可",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "也不要去榨取。因为。一切的明智，一切的法，但有只要有名字，那他都并无实意。为什么？因为本来就是不合格，所谓的不可得，它只是一种",
+      "to": "也不要去抓取，因为一切的名字、一切的法，但凡有名字，并无实义，因为本来就是不可得。所谓的“不可得”也只是一种",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "不能够去指责这个不合格。所以在经典当中",
+      "to": "不能够去执着这个“不可得”。所以经典当中",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "少法可得，就是所有的一些叫法，他都是让我",
+      "to": "少法可得”。所有的一切教法都是让我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "去认识本性、表达本性、悟达本性",
+      "to": "去认识本心、了达本心、悟达本",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当我们正正聊证悟的时",
+      "to": "心。当我们证了、证悟的时",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "没有一个聊的像，也没有一个悟的像，所有也不可去注意这个了跟物。因为他根本也没有什么了不了相，也没有物不务实，一切皆是",
+      "to": "没有一个了的相，也没有一个悟的相，所以也不可去住于这个了这个悟，也根本没有了不了相，也没有悟不悟事，一切皆是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "可得不可做。所以古人主事，他常常讲，见而不生，见响绝不胜绝响，唯去终如法海不尽。就是这样",
+      "to": "可得、不可住。所以，古人祖师常常讲：见而不生见想，觉不生觉想，唯契真如法海不尽",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "我们还有一个生一个钟茹的想，生一个建信的想，其实",
+      "to": "只要我们还有一个真如的想，一个见性的想，其实",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "那也是不合格，所以这个聊他也是中对不了而涉猎的一个加名。这个物也是对迷",
+      "to": "那也是不可得。所以这个“了”，是针对“不了”而设立的一个假名；这个“悟”，也是对“迷",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "了与不了，它都是重对我们众生在世这种状态的一个假名。字色方便其实都没有一个真实的疗法和不疗法的可能性。所以我们就知道了，即使是得法悟道的大善之事。只要他讲到实现这个地方，他也是离去此去。黔驴技穷，因为显得非常",
+      "to": "了与不了，都是针对我们众生暂时状态的一个假名施设的方便，都没有一个真实的了法和不了法可得。所以，我们就知道，即使是得法、悟道的一个大善知识，只要他讲到实相这个地方，他也是理屈词穷，黔驴技穷，显得非常",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "祖师大善之时，他们还是",
+      "to": "祖师、大善知识，他们还是",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "解，用文字、用语言、用种种的言辞来说话。令我们了达本性。引导我们默契与思想",
+      "to": "解，用文字、语言、种种的言辞来说法。令我们了达本心，引导我们默契",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "手把手的教我们如",
+      "to": "于实相，手把手教我们如",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "都不离自信。如果会得的，檐下便是。如",
+      "to": "都不离自性。如果会得的，言下便是；如",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "不要着急。这是我们当下卸下这个妄念心，这是当下去卸下这个一念妄想，把德必用之用之行。也就是",
+      "to": "不要着急，只是我们当下歇下这个妄念心，只是当下去息下这个一念妄想，把得便用，直用直行。也就是",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "水。眼前这些清清楚楚",
+      "to": "水，眼前这念清清楚楚",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "习到这里，擅自是同修，吉祥如意",
+      "to": "习到这里。善知识同修，吉祥如意，谢谢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "弟和学生",
+      "to": "弟和学生",
+      "priority": 50,
+      "category": "保护规则",
+      "context_anchored": true,
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "origin_rule": "学生"
+    },
+    {
+      "from": "自然味道",
+      "to": "自然外道",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "法尔兹然",
+      "to": "法尔自然",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "第一义地",
+      "to": "第一义谛",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "实地菩萨",
+      "to": "十地菩萨",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "1尺1寸",
+      "to": "一尺一寸",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "千途一硕",
+      "to": "千途异说",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "界定修行",
+      "to": "戒定修行",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当初自助",
+      "to": "当处自住",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "当处自尊",
+      "to": "当处自真",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "以心应法",
+      "to": "以心印法",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "依法应信",
+      "to": "以法印心",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "以心应心",
+      "to": "以心印心",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "因你本心",
+      "to": "印你本心",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "面喘心硬",
+      "to": "密传心印",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "韦某结晶",
+      "to": "维摩诘经",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "骑驴在焦虑",
+      "to": "骑驴找驴",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "离去此去",
+      "to": "理屈词穷",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "大幅涨走",
+      "to": "大富长者",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "无休无证",
+      "to": "无修无证",
+      "priority": 85,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "单道之路",
+      "to": "单刀直入",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "班道之路",
+      "to": "单刀直入",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "担当直入",
+      "to": "单刀直入",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "单道直路",
+      "to": "单刀直入",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "把德便用",
+      "to": "把得便用",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "把德必用",
+      "to": "把得便用",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "林基祖师",
+      "to": "临济祖师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "东山梁界",
+      "to": "洞山良价",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "惠克塔斯",
+      "to": "慧可大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "柳州大师",
+      "to": "六祖大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "六柱大师",
+      "to": "六祖大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "六处大师",
+      "to": "六祖大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "六座大事",
+      "to": "六祖大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "留宿大师",
+      "to": "六祖大师",
+      "priority": 85,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "大善之事",
+      "to": "大善知识",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "大善之时",
+      "to": "大善知识",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "擅自是同修",
+      "to": "善知识同修",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "善姿势",
+      "to": "善知识",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "说放诸佛",
+      "to": "十方诸佛",
+      "priority": 85,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "如雷杖",
+      "to": "如来藏",
+      "priority": 85,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "如雷账",
+      "to": "如来藏",
+      "priority": 85,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "烦恼重生",
+      "to": "烦恼丛生",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "普提",
+      "to": "菩提",
+      "priority": 85,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "钟茹",
+      "to": "真如",
+      "priority": 85,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "薛禅",
+      "to": "学禅",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "胎撑",
+      "to": "贪嗔",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "空权",
+      "to": "空拳",
+      "priority": 85,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "摸牛",
+      "to": "牧牛",
+      "priority": 70,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "中宝",
+      "to": "珍宝",
+      "priority": 70,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "加名",
+      "to": "假名",
+      "priority": 70,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21"
+    },
+    {
+      "from": "不合格",
+      "to": "不可得",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "自然界",
+      "to": "自然见",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "就近的",
+      "to": "究竟的",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "默契与",
+      "to": "默契于",
+      "priority": 60,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "英国",
+      "to": "因果",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "地域",
+      "to": "地狱",
+      "priority": 60,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "灵芝",
+      "to": "灵知",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核",
+      "audit": {
+        "help": 0,
+        "harm": 0,
+        "unknown": 1,
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
+      }
+    },
+    {
+      "from": "刑法",
+      "to": "心法",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "受气",
+      "to": "授记",
+      "priority": 60,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "禅中",
+      "to": "禅宗",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核",
+      "audit": {
+        "help": 2,
+        "harm": 0,
+        "unknown": 1,
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
+      }
+    },
+    {
+      "from": "圣剑",
+      "to": "圣见",
+      "priority": 60,
+      "category": "心性见知",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核",
+      "audit": {
+        "help": 0,
+        "harm": 0,
+        "unknown": 1,
+        "lectures": "L1-25（排除 L19）",
+        "version": "6.21"
+      }
+    },
+    {
+      "from": "反腐",
+      "to": "凡夫",
+      "priority": 60,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "学才",
+      "to": "学禅",
+      "priority": 60,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "选址",
+      "to": "玄旨",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "王爷",
+      "to": "黄叶",
+      "priority": 60,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "徐敏",
+      "to": "须弥",
+      "priority": 60,
+      "category": "经文整句",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "祝福他",
+      "to": "诸佛他",
+      "priority": 60,
+      "category": "其他",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "六组",
+      "to": "六祖",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "五组",
+      "to": "五祖",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "四组",
+      "to": "四祖",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "二组",
+      "to": "二祖",
+      "priority": 60,
+      "category": "公案专名",
+      "source_lecture": 25,
+      "learned_version": "6.21",
+      "warning": "本身是合法词，仅在讲经语境改写，首跑须复核"
+    },
+    {
+      "from": "学生在指责英国的时候，做这些参与的英国插到最后",
+      "to": "学人在执着因果的时候，祖师就拆你的因果。拆到最后",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 5,
+      "learned_version": "6.21"
     }
   ]
 }

@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.7
+宁波口音佛教讲经 ASR 自动校对工具 v1.8
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
     python3 asr_proofread.py <input.txt> --report   # 仅生成校对报告，不修改
+    python3 asr_proofread.py <input.txt> [output.txt] --report-path <报告.md>
+    python3 asr_proofread.py <input.txt> [output.txt] --overwrite-report
+
+报告位置（v1.8）：
+    默认写到输入同目录的 <输入名>_校对报告.md。若该文件已存在（已交付讲次
+    重跑），不覆盖，改写到 <输入名>_校对报告_v<词典版本>.md；
+    --overwrite-report 显式覆盖，--report-path 指定任意路径。
 
 依赖：
     宁波口音佛教讲经_ASR词典.json （需与本脚本在同一目录）
@@ -263,6 +270,46 @@ def _markdown_table_cell(value):
     return re.sub(r'\s+', ' ', str(value)).strip().replace('|', '\\|').replace('`', 'ˋ')
 
 
+def resolve_report_path(input_path, dict_version, explicit=None, overwrite=False):
+    """决定报告写入位置：显式路径优先；默认路径已存在且未要求覆盖时，
+    改写到带词典版本号的旁路文件，避免覆盖已交付报告。"""
+    if explicit:
+        return explicit
+    base, _ = os.path.splitext(input_path)
+    default = base + '_校对报告.md'
+    if overwrite or not os.path.exists(default):
+        return default
+    return f"{base}_校对报告_v{dict_version}.md"
+
+
+def parse_cli(argv):
+    """解析 argv[1:]：返回 (输入, 输出或 None, 选项 dict)。"""
+    positional, options = [], {
+        'report': False, 'report_path': None, 'overwrite_report': False,
+    }
+    index = 0
+    while index < len(argv):
+        arg = argv[index]
+        if arg == '--report':
+            options['report'] = True
+        elif arg == '--overwrite-report':
+            options['overwrite_report'] = True
+        elif arg == '--report-path':
+            if index + 1 >= len(argv):
+                raise ValueError('--report-path 需要一个路径参数')
+            index += 1
+            options['report_path'] = argv[index]
+        elif arg.startswith('--'):
+            raise ValueError(f'未知选项：{arg}')
+        else:
+            positional.append(arg)
+        index += 1
+    if not positional or len(positional) > 2:
+        raise ValueError('需要 1 个输入路径和可选的 1 个输出路径')
+    output = positional[1] if len(positional) == 2 else None
+    return positional[0], output, options
+
+
 def make_report(
     stats, sorted_rules, warnings, total_chars, dict_meta=None, input_meta=None
 ):
@@ -389,9 +436,13 @@ def main():
         print(__doc__)
         sys.exit(0)
 
-    requested_input_path = sys.argv[1]
+    try:
+        requested_input_path, output_arg, options = parse_cli(sys.argv[1:])
+    except ValueError as exc:
+        print(f"✗ 参数错误：{exc}", file=sys.stderr)
+        sys.exit(2)
     input_path, used_fallback = resolve_input_path(requested_input_path)
-    report_only = '--report' in sys.argv
+    report_only = options['report']
 
     if not os.path.exists(input_path):
         print(f"✗ 找不到输入文件：{requested_input_path}", file=sys.stderr)
@@ -440,16 +491,20 @@ def main():
 
     # 输出
     base, _ = os.path.splitext(input_path)
-    report_path = base + '_校对报告.md'
+    report_path = resolve_report_path(
+        input_path,
+        dictionary['meta']['version'],
+        options['report_path'],
+        options['overwrite_report'],
+    )
+    if report_path != base + '_校对报告.md' and not options['report_path']:
+        print(f"↪ 已有交付报告，不覆盖；本次报告另存为版本旁路文件")
     with open(report_path, 'w', encoding='utf-8') as f:
         f.write(report)
     print(f"✓ 校对报告：{report_path}")
 
     if not report_only:
-        if len(sys.argv) >= 3 and not sys.argv[2].startswith('--'):
-            output_path = sys.argv[2]
-        else:
-            output_path = base + '_修订版.txt'
+        output_path = output_arg or base + '_修订版.txt'
         with open(output_path, 'w', encoding='utf-8') as f:
             f.write(revised)
         print(f"✓ 修订文本：{output_path}")

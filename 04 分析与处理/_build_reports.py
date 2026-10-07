@@ -9,6 +9,7 @@
 """
 import re
 import json
+import sys
 from pathlib import Path
 from collections import Counter, defaultdict
 
@@ -638,6 +639,10 @@ def write_merge():
 
 write_merge()
 write_ngram()
-added_count = write_dict_v2()
-
-print(f"\n✓ 全部产物已落盘，词典共新增 {added_count} 条规则")
+# 历史 v2.0 归并会直接改写生产词典（v6.x 起由 _upgrade_v6_*.py 管理），
+# 默认关闭；仅在显式给出 --legacy-dict 时执行。
+if '--legacy-dict' in sys.argv:
+    added_count = write_dict_v2()
+    print(f"\n✓ 全部产物已落盘，词典共新增 {added_count} 条规则")
+else:
+    print("\n✓ 报告已落盘；未改动生产词典（历史 v2.0 归并需 --legacy-dict）")

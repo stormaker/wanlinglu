@@ -379,5 +379,49 @@ class WarningContextTests(unittest.TestCase):
             asr_proofread.validate_dict(dictionary)
 
 
+class ReportPathTests(unittest.TestCase):
+    def test_new_lecture_uses_default_report_path(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "黄檗祖师_宛陵录_26_语音稿.md"
+            source.write_text("x", encoding="utf-8")
+            self.assertEqual(
+                asr_proofread.resolve_report_path(str(source), "6.21"),
+                str(Path(tmp) / "黄檗祖师_宛陵录_26_语音稿_校对报告.md"),
+            )
+
+    def test_existing_delivered_report_is_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "黄檗祖师_宛陵录_25_语音稿.md"
+            source.write_text("x", encoding="utf-8")
+            (Path(tmp) / "黄檗祖师_宛陵录_25_语音稿_校对报告.md").write_text(
+                "已交付", encoding="utf-8")
+            self.assertEqual(
+                asr_proofread.resolve_report_path(str(source), "6.21"),
+                str(Path(tmp) / "黄檗祖师_宛陵录_25_语音稿_校对报告_v6.21.md"),
+            )
+            self.assertEqual(
+                asr_proofread.resolve_report_path(str(source), "6.21", overwrite=True),
+                str(Path(tmp) / "黄檗祖师_宛陵录_25_语音稿_校对报告.md"),
+            )
+            self.assertEqual(
+                asr_proofread.resolve_report_path(str(source), "6.21", "/x/r.md"),
+                "/x/r.md",
+            )
+
+    def test_cli_parses_output_and_report_options(self):
+        source, output, options = asr_proofread.parse_cli(
+            ["in.md", "--report-path", "r.md", "out.txt", "--overwrite-report"])
+        self.assertEqual((source, output), ("in.md", "out.txt"))
+        self.assertEqual(options["report_path"], "r.md")
+        self.assertTrue(options["overwrite_report"])
+        self.assertFalse(options["report"])
+
+    def test_cli_rejects_unknown_option_and_missing_value(self):
+        with self.assertRaisesRegex(ValueError, "未知选项"):
+            asr_proofread.parse_cli(["in.md", "--reprot"])
+        with self.assertRaisesRegex(ValueError, "--report-path"):
+            asr_proofread.parse_cli(["in.md", "--report-path"])
+
+
 if __name__ == "__main__":
     unittest.main()
