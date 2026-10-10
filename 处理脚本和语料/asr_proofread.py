@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.8
+宁波口音佛教讲经 ASR 自动校对工具 v1.9
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -8,7 +8,9 @@
     python3 asr_proofread.py <input.txt> [output.txt] --report-path <报告.md>
     python3 asr_proofread.py <input.txt> [output.txt] --overwrite-report
 
-报告位置（v1.8）：
+    python3 asr_proofread.py <input.txt> [output.txt] --dict-path <历史词典.json>
+
+报告位置（v1.8 起）：
     默认写到输入同目录的 <输入名>_校对报告.md。若该文件已存在（已交付讲次
     重跑），不覆盖，改写到 <输入名>_校对报告_v<词典版本>.md；
     --overwrite-report 显式覆盖，--report-path 指定任意路径。
@@ -286,6 +288,7 @@ def parse_cli(argv):
     """解析 argv[1:]：返回 (输入, 输出或 None, 选项 dict)。"""
     positional, options = [], {
         'report': False, 'report_path': None, 'overwrite_report': False,
+        'dict_path': None,
     }
     index = 0
     while index < len(argv):
@@ -294,11 +297,11 @@ def parse_cli(argv):
             options['report'] = True
         elif arg == '--overwrite-report':
             options['overwrite_report'] = True
-        elif arg == '--report-path':
-            if index + 1 >= len(argv):
-                raise ValueError('--report-path 需要一个路径参数')
+        elif arg in {'--report-path', '--dict-path'}:
+            if index + 1 >= len(argv) or argv[index + 1].startswith('--'):
+                raise ValueError(f'{arg} 需要一个路径参数')
             index += 1
-            options['report_path'] = argv[index]
+            options['report_path' if arg == '--report-path' else 'dict_path'] = argv[index]
         elif arg.startswith('--'):
             raise ValueError(f'未知选项：{arg}')
         else:
@@ -451,7 +454,9 @@ def main():
         print(f"↪ 输入文件不存在，已自动改用：{input_path}")
 
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    dict_path = os.path.join(script_dir, '宁波口音佛教讲经_ASR词典.json')
+    dict_path = options['dict_path'] or os.path.join(
+        script_dir, '宁波口音佛教讲经_ASR词典.json'
+    )
     if not os.path.exists(dict_path):
         print(f"✗ 找不到词典：{dict_path}", file=sys.stderr)
         sys.exit(1)
@@ -466,6 +471,8 @@ def main():
         print(f"✗ 词典校验失败：{exc}", file=sys.stderr)
         sys.exit(1)
 
+    print(f"→ 词典文件：{Path(dict_path).resolve()}")
+    print(f"→ 词典 SHA-256：{hashlib.sha256(Path(dict_path).read_bytes()).hexdigest()}")
     print(f"→ 词典版本：{dictionary['meta']['version']}（{dictionary['meta']['date']}）")
     print(f"→ 词典条数：{dictionary['meta']['total_entries']}")
     print(f"→ 输入文件：{input_path}  ({len(original)} 字)")

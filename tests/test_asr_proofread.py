@@ -423,5 +423,22 @@ class ReportPathTests(unittest.TestCase):
             asr_proofread.parse_cli(["in.md", "--report-path"])
 
 
+class HistoricalDictionaryCliTests(unittest.TestCase):
+    def test_explicit_dictionary_and_report_paths(self):
+        source, output, options = asr_proofread.parse_cli(
+            ["in.md", "out.txt", "--dict-path", "baseline.json", "--report-path", "audit.md"]
+        )
+        self.assertEqual((source, output), ("in.md", "out.txt"))
+        self.assertEqual(options["dict_path"], "baseline.json")
+        self.assertEqual(options["report_path"], "audit.md")
+
+    def test_dictionary_option_cannot_consume_another_flag(self):
+        with self.assertRaisesRegex(ValueError, "需要一个路径参数"):
+            asr_proofread.parse_cli(["in.md", "--dict-path", "--report"])
+
+    def test_default_dictionary_is_selected_when_option_absent(self):
+        self.assertIsNone(asr_proofread.parse_cli(["in.md"])[2]["dict_path"])
+
+
 if __name__ == "__main__":
     unittest.main()
