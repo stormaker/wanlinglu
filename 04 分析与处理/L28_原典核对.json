@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-15",
+  "source_organization": "CBETA",
+  "edition_note": "原始XML为CBETA电子版；仅留古代正文摘录和来源哈希，校对稿转简体并调整标点",
+  "main_juan": 3,
+  "main_location": "X68n1315 p.0021a15-0021b10",
+  "main_text_traditional": "云：不可以智更斷智，不可以劍更斷劍。師云：劍自害劍，劍劍相害，即劍亦不可得。智自害智，智智相害，即智亦不可得。母子俱喪，亦復如是。問：如何是見性？云：性即是見，見即是性，不可以性更見性。聞即是性，不可以性更聞性。祇你作性見，能聞能見性，便有一異法生。他分明道：所可見者，不可更見。你云何頭上更著頭？他分明道：如盤中散珠，大者大圓，小者小圓。各各不相知，各各不相礙。起時不言我起，滅時不言我滅。所以四生六道，未有不如時。且眾生不見佛，佛不見眾生。四果不見四向，四向不見四果。三賢十聖不見等妙二覺，等妙二覺不見三賢十聖。乃至水不見火，火不見水。地不見風，風不見地。眾生不入法界，佛不出法界。所以法性無去來，無能所見。既如此，因什麼道我見我聞，於善知識處得契悟？善知識與我說法，諸佛出世與眾生說法？迦旃延祇為以生滅心傳實相法，被淨名呵責。分明道：一切法本來無縛，何用解他？本來不染，何用淨他？故云：實相如是，豈可說乎？汝今祇成是非心．染淨心，學得一知一解，繞天下行，見人便擬定，當取誰有心眼？誰強誰弱？若也如此，天地懸殊，更說什麼見性？",
+  "sources": [
+    {
+      "id": "X68n1315",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/X/X68/X68n1315.xml",
+      "sha256": "adcddde4ee7665799c6e471f6e2e4fd7b9d3746960de642c89e6937c76e9c2bf"
+    },
+    {
+      "id": "T14n0475",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T14/T14n0475.xml",
+      "sha256": "2325e4bd3ba45c2ca93e8cb8459eeb37b3941328ae6bab7da9de9551728387c3"
+    },
+    {
+      "id": "T48n2008",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T48/T48n2008.xml",
+      "sha256": "f9d1737493075891b5b2b1d7a69764c5f8ddf20c33794fe07f9d2499247666f9"
+    },
+    {
+      "id": "T47n1986B",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T47/T47n1986B.xml",
+      "sha256": "6d64049f765dc967adaa9b0c582ae8f1d3b083bd0e76c199767526f343c22332"
+    },
+    {
+      "id": "T08n0235",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0235.xml",
+      "sha256": "45c5103fa03a6f12338cb7c5680a7b9a82e034c661ea9687e4b9f99540adea55"
+    },
+    {
+      "id": "T19n0945",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T19/T19n0945.xml",
+      "sha256": "ae261d68ba2457fcf3d556ac1ffa251594e3ca1479b74407cab2ffee3e7764e9"
+    },
+    {
+      "id": "T51n2076",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T51/T51n2076.xml",
+      "sha256": "41e4717ce9c71ff6892f8a83d6a28438cf67a1dc09e8e938165b1222daa9e40e"
+    },
+    {
+      "id": "T09n0262",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T09/T09n0262.xml",
+      "sha256": "c8975bef9da3bbe0faec9d47ab3f2efb8147fb530d5c17f130045a336c5df017"
+    }
+  ],
+  "quote_boundaries": [
+    "所可见者不可更见：黄檗本文有；所核T19n0945未检出逐字句",
+    "实相如是：X68核对本；正文宝相暂保留听音/版本待核",
+    "诸法实相不可言说：讲者概括；法华经列相关原文",
+    "苦空无常无我与四谛：保留讲者说法并注，不混同术语"
+  ]
+}

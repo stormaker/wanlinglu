@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.9
+宁波口音佛教讲经 ASR 自动校对工具 v1.10
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -28,6 +28,9 @@
     已知误伤语境锁住，阻止同优先级及更低优先级的裸规则改写该片段。
     可选 audit 字段 {help, harm, unknown} 记录裸规则在历史人工稿上的逐处
     精度（由 04 分析与处理/_rule_audit.py 生成），报告中展示供复核参考。
+
+v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
+也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
 """
 import json
 import sys
@@ -421,6 +424,35 @@ def make_report(
                 f"{locations} | {warning} |"
             )
 
+    original = input_meta.get('original')
+    if original is not None:
+        lines += [
+            '',
+            '## 非锚定规则原始语境复核（含未标 warning 的规则）',
+            '',
+            '仅列实际触发的非锚定规则；原文出现次数不等于实际替换次数。'
+            '原文语境用于核对字义，不表示每处均被替换；无原文命中提示可能的级联替换。',
+            '',
+            '| ASR | 修订为 | 实际替换 | 原文出现 | 原始位置与上下文 |',
+            '|---|---|---|---|---|',
+        ]
+        for idx, rule in sorted_rules:
+            if idx not in stats or rule.get('context_anchored'):
+                continue
+            contexts = find_occurrence_contexts(original, rule['from'])
+            locations = '<br>'.join(
+                f'L{line}:C{column} `{_markdown_table_cell(snippet)}`'
+                for line, column, snippet in contexts
+            ) or '原文无字面命中；请核查前序规则造成的级联替换'
+            original_count = original.count(rule['from'])
+            if original_count > len(contexts):
+                locations += f'<br>…原文共 {original_count} 处，展示前 {len(contexts)} 处'
+            lines.append(
+                f"| `{_markdown_table_cell(rule['from'])}` | "
+                f"`{_markdown_table_cell(rule['to'])}` | {stats[idx]} | "
+                f'{original_count} | {locations} |'
+            )
+
     lines += [
         "",
         "## 三、修订后建议人工复核的语境",
@@ -493,7 +525,7 @@ def main():
         warnings,
         len(original),
         dictionary.get('meta'),
-        {'sha256': input_digest, 'duplicates': duplicate_inputs},
+        {'sha256': input_digest, 'duplicates': duplicate_inputs, 'original': original},
     )
 
     # 输出

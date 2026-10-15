@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-15",
+  "dictionary_version": "6.23",
+  "proofreader_version": "1.10",
+  "tests_passed": 48,
+  "training_hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_27_语音稿.md": "819e1aa6ff4c31544058525a60435ddbcf294745cb842e71c03f14e9bccef806",
+    "03 精校稿/黄檗祖师_宛陵录_27_精校稿.md": "20e46921d0d669599d4e2343e649c4dc2f9bc6880611336f0fd62482f91cacc6",
+    "04 分析与处理/L27_整列差分.tsv": "b6469f91ad7ad0a808a19a4bb07ef82bf3be6cd690aee8012cedde3f76c0ddb9",
+    "04 分析与处理/L27_规则学习决策.tsv": "66e8c46ea948afe26c614a65612200f4ed7cbb2e5c8c705f78d1ca0195ea5cac"
+  },
+  "old_lecture_outputs_identical": true,
+  "l28_input_present": false,
+  "files": {
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "fd02cb1c811acd12061ae9ffbf1efac62d547a93451e616a0a4831fa768fad7f",
+    "处理脚本和语料/asr_proofread.py": "80b093a6ea190682f168a43da986b7c1b03d1a081c3ac634c72163f45d46c0c4",
+    "04 分析与处理/_upgrade_v6_23.py": "cd59b55eb02ffebfbd9739c494e52ae56ef36f7cdf4fe38b882ef5d68de6aebf",
+    "tests/test_asr_proofread.py": "c01ce614a5f68b73faae64276621448318b906495acc5949f7a36841b6fe0157",
+    "tests/test_upgrade_v6_23.py": "cbf3cfb2530d1633854d83be5a0c79a71388f31eb98f04345d9175153e8bf080",
+    "04 分析与处理/L27处理报告_v6.23.md": "e71afc37e0e8c76740684caaf293c578d5f60cf9fa2033693c24dee8f296dec0",
+    "04 分析与处理/L27_v6.23回归指标.json": "e24932d18679cc9b9d3f221b9c10dd2cc7c7dd59174f0352883b08adb4f02275",
+    "04 分析与处理/L27_v6.23残差.tsv": "3e372f35250ad100b6f207f8fe80c44b3aa772e135e33445a5b5672de9cb8cc7",
+    "04 分析与处理/L27_v6.23裸规则精度审计.tsv": "3d7fe5965d11041dee4407de68383dcdb10d68dd5f9e95de12a447114f060d54",
+    "04 分析与处理/回归测试输出/L27_v6.23校对报告.md": "34e65083079aba5659003784167eec86017cce6343211dc04a7cc563c87a526a"
+  },
+  "git_committed": false,
+  "git_pushed": false
+}

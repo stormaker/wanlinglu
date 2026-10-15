@@ -423,6 +423,45 @@ class ReportPathTests(unittest.TestCase):
             asr_proofread.parse_cli(["in.md", "--report-path"])
 
 
+class RawUnanchoredReviewTests(unittest.TestCase):
+    def report(self, original, rules):
+        revised, stats, warnings, ordered = asr_proofread.apply_rules(original, rules)
+        return revised, asr_proofread.make_report(
+            stats, ordered, warnings, len(original), input_meta={"original": original})
+
+    def test_unwarned_bare_rule_is_listed_with_original_context(self):
+        _, report = self.report("开头\n这是一件食物。", [
+            {"from": "食物", "to": "实无", "priority": 70, "category": "旧规则"}])
+        self.assertIn("非锚定规则原始语境复核", report)
+        self.assertIn("L2:C5", report)
+        self.assertIn("这是一件食物", report)
+        self.assertIn("| `食物` | `实无` | 1 | 1 |", report)
+
+    def test_raw_count_is_separate_from_effective_hits_and_guard_is_excluded(self):
+        _, report = self.report("一件食物，食物。", [
+            {"from": "一件食物", "to": "一件实物", "priority": 90,
+             "category": "上下文", "context_anchored": True},
+            {"from": "食物", "to": "实无", "priority": 70, "category": "旧规则"}])
+        raw_section = report.split("## 非锚定规则原始语境复核", 1)[1]
+        self.assertIn("| `食物` | `实无` | 1 | 2 |", raw_section)
+        self.assertNotIn("| `一件食物` |", raw_section)
+        self.assertIn("一件食物", raw_section)
+        self.assertNotIn(chr(0xF0000), raw_section)
+
+    def test_cascade_without_raw_literal_has_explicit_notice(self):
+        _, report = self.report("甲", [
+            {"from": "甲", "to": "乙", "priority": 90, "category": "测试"},
+            {"from": "乙", "to": "丙", "priority": 70, "category": "测试"}])
+        self.assertIn("| `乙` | `丙` | 1 | 0 | 原文无字面命中", report)
+
+    def test_raw_context_is_escaped_and_truncation_is_explicit(self):
+        _, report = self.report("`|自信" * 7, [
+            {"from": "自信", "to": "自性", "priority": 70, "category": "测试"}])
+        raw_section = report.split("## 非锚定规则原始语境复核", 1)[1]
+        self.assertIn("原文共 7 处，展示前 5 处", raw_section)
+        self.assertIn("ˋ\\|自信", raw_section)
+
+
 class HistoricalDictionaryCliTests(unittest.TestCase):
     def test_explicit_dictionary_and_report_paths(self):
         source, output, options = asr_proofread.parse_cli(
