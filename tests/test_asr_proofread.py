@@ -20,6 +20,29 @@ class DictionaryValidationTests(unittest.TestCase):
             ],
         }
 
+    def test_feedback_requires_complete_hashes(self):
+        dictionary = self.valid_dictionary()
+        dictionary['meta']['feedback_training'] = {'lecture': 28}
+        with self.assertRaisesRegex(ValueError, 'feedback_training'):
+            asr_proofread.validate_dict(dictionary)
+
+    def test_feedback_rejects_boolean_lecture(self):
+        dictionary = self.valid_dictionary()
+        dictionary['meta']['feedback_training'] = {
+            'lecture': True, 'asr_sha256': 'a' * 64,
+            'gold_sha256': 'b' * 64, 'decisions_sha256': 'c' * 64,
+        }
+        with self.assertRaisesRegex(ValueError, 'feedback_training'):
+            asr_proofread.validate_dict(dictionary)
+
+    def test_feedback_report_includes_provenance_and_fit_boundary(self):
+        feedback = {'lecture': 28, 'asr_sha256': 'a' * 64,
+                    'gold_sha256': 'b' * 64, 'decisions_sha256': 'c' * 64}
+        report = asr_proofread.make_report({}, [], [], 0, {'feedback_training': feedback})
+        self.assertIn('不能推定新讲准确率', report)
+        self.assertIn('b' * 64, report)
+        self.assertIn('c' * 64, report)
+
     def test_valid_dictionary_is_accepted(self):
         asr_proofread.validate_dict(self.valid_dictionary())
 

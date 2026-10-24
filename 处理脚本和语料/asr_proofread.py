@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.10
+宁波口音佛教讲经 ASR 自动校对工具 v1.11
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -60,6 +60,15 @@ def validate_dict(dictionary):
         raise ValueError(
             f"词典条数不一致：meta.total_entries={expected}，rules={len(rules)}"
         )
+    feedback = dictionary['meta'].get('feedback_training')
+    if feedback is not None:
+        if (not isinstance(feedback, dict)
+                or type(feedback.get('lecture')) is not int
+                or feedback['lecture'] < 1
+                or any(not isinstance(feedback.get(key), str)
+                       or not re.fullmatch(r'[0-9a-f]{64}', feedback[key])
+                       for key in ('asr_sha256', 'gold_sha256', 'decisions_sha256'))):
+            raise ValueError('feedback_training 必须包含讲次及完整训练输入 SHA-256')
     required = {'from', 'to', 'priority', 'category'}
     seen_sources = {}
     for index, rule in enumerate(rules):
@@ -366,6 +375,14 @@ def make_report(
         f"{sum(count for _, count in audited_harm_rules)} 次",
         "",
     ]
+    feedback = dict_meta.get('feedback_training')
+    if feedback:
+        lines += [
+            f"- 最近人工反馈来源：L{feedback['lecture']}；本讲回归相似度属于训练拟合，不能推定新讲准确率。",
+            f"- 人工稿 SHA-256：`{feedback['gold_sha256']}`",
+            f"- 审阅决策 SHA-256：`{feedback['decisions_sha256']}`",
+            "",
+        ]
     duplicates = input_meta.get('duplicates') or []
     if duplicates:
         lines += [

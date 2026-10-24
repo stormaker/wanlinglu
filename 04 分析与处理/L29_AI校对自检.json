@@ -1,0 +1,90 @@
+{
+  "lecture": 29,
+  "status": "AI校对完成，未听音，待人工终校",
+  "source": "02 语音稿/黄檗祖师_宛陵录_29_语音稿.md",
+  "source_sha256": "b2515ba11728dff98978a3627212b3a3155dada79ea0db57f6036a6c2c8cdd9b",
+  "draft": "04 分析与处理/回归测试输出/L29_AI校对稿.md",
+  "draft_sha256": "2193a7510360ede359db8eaa9b7e9876818e285ce185d62dbbe7ee879028561b",
+  "dictionary_version": "6.24",
+  "dictionary_sha256": "01f176870306dddc81a26d94a71e2ef83a708fe518c636bbf2dab22db1e2a0b1",
+  "source_net": 7863,
+  "body_net": 7785,
+  "body_source_ratio": 0.990080122090805,
+  "net_count_method": "只计汉字、英文字母、数字；原稿去说话人与时间戳；正文去稿首原文、说明、校注、待核括注、时间标记及文末清单",
+  "time_blocks": 70,
+  "time_sequence_matches": true,
+  "all_blocks_nonempty": true,
+  "pending_numbered_items": 22,
+  "extra_notes": [
+    "A 引文归属待核",
+    "B 分明／分别异读",
+    "C 十二因缘讲解连接词",
+    "D 口语义理保留"
+  ],
+  "audio_reviewed": false,
+  "human_final": false,
+  "training_truth": false,
+  "sources": [
+    {
+      "id": "X68n1315",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/X/X68/X68n1315.xml",
+      "span": "p.21b10–21c03",
+      "sha256": "adcddde4ee7665799c6e471f6e2e4fd7b9d3746960de642c89e6937c76e9c2bf",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "T08n0235",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T08/T08n0235.xml",
+      "span": "本讲旁引",
+      "sha256": "45c5103fa03a6f12338cb7c5680a7b9a82e034c661ea9687e4b9f99540adea55",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "T48n2014",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T48/T48n2014.xml",
+      "span": "本讲两处旁引",
+      "sha256": "021a141fe7dc499f3ed9bcc613dbb06d87eb0212ac57c7998bb26d0b69287e80",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "T19n0945",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T19/T19n0945.xml",
+      "span": "卷二",
+      "sha256": "ae261d68ba2457fcf3d556ac1ffa251594e3ca1479b74407cab2ffee3e7764e9",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "T14n0475",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T14/T14n0475.xml",
+      "span": "卷上弟子品",
+      "sha256": "2325e4bd3ba45c2ca93e8cb8459eeb37b3941328ae6bab7da9de9551728387c3",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "T47n1986B",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T47/T47n1986B.xml",
+      "span": "过水睹影偈",
+      "sha256": "6d64049f765dc967adaa9b0c582ae8f1d3b083bd0e76c199767526f343c22332",
+      "quote_anchors_found": true
+    },
+    {
+      "id": "X80n1565",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/X/X80/X80n1565.xml",
+      "span": "卷十六 p.328c06",
+      "sha256": "01a810d5a45b58aed4621d773270df060d65b6eab95500e2cc7ed127b0a84242",
+      "quote_anchors_found": true
+    }
+  ],
+  "rule_review": {
+    "path": "04 分析与处理/L29_自动规则复核.tsv",
+    "sha256": "b71da1c85629804c82bfee319ff0d7283faa9d25cfda84a276c334284c835a71"
+  },
+  "block_review": {
+    "path": "04 分析与处理/L29_AI校对分段核验.tsv",
+    "sha256": "eeaef29cb587585886cd1c0a2751c2695034e49fc587f05f0f2caaf6376b5f61"
+  },
+  "report": {
+    "path": "04 分析与处理/L29处理报告_AI校对.md",
+    "sha256": "ecf65946bb4bc7fb957c13a12808d4c78998f56e3b578d08e3cd2dd94ed5349a"
+  }
+}
