@@ -5,17 +5,17 @@
   "human_final": false,
   "training_truth": false,
   "source_blocks": 65,
-  "draft_blocks": 65,
-  "timestamps_identical": true,
+  "format": "自然段正文，无时间戳",
+  "historical_timestamp_alignment": "初稿65/65对应，格式修订已移除时间标记",
   "asr_net_characters": 6504,
-  "body_net_characters": 6340,
-  "body_asr_ratio": 0.9747847478474785,
+  "body_net_characters": 6330,
+  "body_asr_ratio": 0.9732472324723247,
   "ratio_note": "排除经文前言、正文说明、待核标记、校注及时间戳；仅为覆盖指标",
   "pending_audio_groups": 24,
   "hashes": {
     "02 语音稿/黄檗祖师_宛陵录_30_语音稿.md": "a07cc732e4efed1058cf95b9c7f561fe9637e4cd0c27368744d539913a440dce",
-    "04 分析与处理/回归测试输出/L30_AI校对稿.md": "8ff994395515d12e702bd8168767313386fd241ae35e89a3b2209280f3502537",
-    "04 分析与处理/L30处理报告_AI校对.md": "aaf6eefb3216f99193f07c108c2ef4c3a1037d22ae142739e0c3ce13f209427e",
+    "04 分析与处理/回归测试输出/L30_AI校对稿.md": "9d860108463829762df002bbc8c98add9a6966ccd9d0bec822b2a65d42c0efee",
+    "04 分析与处理/L30处理报告_AI校对.md": "5698eb71c007ff460645ee14d944578770ab1b2003587cd60a5a8c522c2d5336",
     "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "91286c836bf931da00fee0142e5e75880584b743ffe6d49c24bd545f35025d18"
   }
 }
