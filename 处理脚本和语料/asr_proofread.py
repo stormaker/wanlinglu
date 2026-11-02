@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.12
+宁波口音佛教讲经 ASR 自动校对工具 v1.13
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -381,6 +381,12 @@ def make_report(
     ]
     feedback = dict_meta.get('feedback_training')
     if feedback:
+        digest = input_meta.get('sha256')
+        if digest:
+            relation = ('与最近回流的训练ASR相同，属于训练集复跑'
+                        if digest == feedback['asr_sha256']
+                        else '与最近回流的训练ASR不同，需独立原典与听音核对')
+            lines.append(f'- 当前输入关系：{relation}。')
         lines += [
             f"- 最近人工反馈来源：L{feedback['lecture']}；本讲回归相似度属于训练拟合，不能推定新讲准确率。",
             f"- 人工稿 SHA-256：`{feedback['gold_sha256']}`",

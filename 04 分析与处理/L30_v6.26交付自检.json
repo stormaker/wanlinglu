@@ -1,0 +1,26 @@
+{
+  "lecture": 30,
+  "dictionary_version": "6.26",
+  "script_version": "1.13",
+  "tests_passed": 73,
+  "asr_similarity": 0.9851613409751119,
+  "residual_blocks": 69,
+  "high_confidence_residuals": 13,
+  "L31_status": "自动首跑；尚待原典与逐段AI校对、听音及人工终校",
+  "L19_note": "与L21 ASR重复，仅作回归保持门禁，非独立准确率样本",
+  "hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_30_语音稿.md": "a07cc732e4efed1058cf95b9c7f561fe9637e4cd0c27368744d539913a440dce",
+    "03 精校稿/黄檗祖师_宛陵录_30_精校稿.md": "1e5884b2130f393bb8b525f9968e58c6fbd1b041704e2efc86d0ddb3e005e378",
+    "04 分析与处理/L30_整列差分.tsv": "b9f9cd95992dc939817fc862ae3c75248344195eac2753925f67476e59bca188",
+    "04 分析与处理/L30_规则学习决策.tsv": "6216ca331990e57937a8a58977f2549866c84cbf68858f2bcbecfefd301cdca7",
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "28f294ae55305589e232cef13f7514e5143b7953be19d1afa29530a3a6795b3f",
+    "处理脚本和语料/asr_proofread.py": "c0550992ad3ed6f8cc0efc1813c4b255b00e19b601b75a4a50f07f890da89f78",
+    "02 语音稿/黄檗祖师_宛陵录_31_语音稿.md": "747579287ee514f05facd50344fba28a95a41f12ef72b70d570e64771e61483f",
+    "04 分析与处理/L30处理报告_v6.26.md": "a2102ba53f29eadae5e02f25bef810b469c4b9cbc77707e6e7e8d9ed2d85aa6a",
+    "04 分析与处理/L30_v6.26回归指标.json": "28205dd47fde993412cac925c7b266fe583f3742c2d63ecf2bba822d41e3c73d",
+    "04 分析与处理/回归测试输出/L31_v6.26自动校对.txt": "c5f1eae575163393c1d87728b893f4b6f5f211a51c5ebe2bd83a0e0b2aef3509",
+    "04 分析与处理/回归测试输出/L30_v6.26校对报告.md": "1ab455791d8892a2ed92da04f1be6c30b5d6892e16488a8f405a3df50672a140",
+    "04 分析与处理/回归测试输出/L30_v6.26自动校对.txt": "b59ce7fd4c75e1412ee89a4b462712525d699b743d4e44aca98962c508a03f4b",
+    "04 分析与处理/回归测试输出/L31_v6.26校对报告.md": "7e0d81354be9affab24b327e1a99384c040a16de18975505ed1e860455e7a45c"
+  }
+}
