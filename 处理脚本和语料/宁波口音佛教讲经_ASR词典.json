@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.24",
-    "date": "2026-10-21",
-    "source": "黄檗祖师《宛陵录》第 1-28 讲 ASR 与人工精校差异归纳",
+    "version": "6.25",
+    "date": "2026-11-02",
+    "source": "黄檗祖师《宛陵录》第 1-29 讲 ASR 与人工精校差异归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 降序替换；同优先级时上下文锚定规则优先，锚定规则再按 from 长度降序，未标记历史规则保持词典顺序",
-    "total_entries": 6148,
+    "total_entries": 6353,
     "changelog": [
       {
         "version": "1.0",
@@ -183,13 +183,20 @@
         "version": "6.24",
         "date": "2026-10-21",
         "note": "L28 回流 260 条锚定 + 3 条带复核提醒的术语规则；绑定人工审阅决策哈希，校验目标人工稿连续片段及生产触发；L1-27 输出逐字不变，L1-28 三项指标无退化。"
+      },
+      {
+        "version": "6.25",
+        "date": "2026-11-02",
+        "note": "L29 人工终校回流 205 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；L1-28 输出逐字不变。"
       }
     ],
     "feedback_training": {
-      "lecture": 28,
-      "asr_sha256": "a017d17edec0e50d19088fa98af609eac985a0630a9a473d12c2f8192ae2c5e3",
-      "gold_sha256": "71eaa53e935c322541eaee741b06351c05b2f3aebffd5a65f2ea8bd3a9c0616f",
-      "decisions_sha256": "0c3202cba520d0284f9bbf4d39512dca772cd932aec64ce1816c75b3140bf799"
+      "lecture": 29,
+      "asr_sha256": "b2515ba11728dff98978a3627212b3a3155dada79ea0db57f6036a6c2c8cdd9b",
+      "gold_sha256": "06cf3779c2ad09f8898129eb3214fd927a17da4de3eea2f7579369b987c0ca94",
+      "decisions_sha256": "daf1d07e650ad4751698bf573fe469830d89df20fa6b1049cc1a19235f14c367",
+      "diff_sha256": "c1247379897fdd2002d5fbe0a494a4ae81d993e69002a063ed2d990a120dac71",
+      "baseline_sha256": "01f176870306dddc81a26d94a71e2ef83a708fe518c636bbf2dab22db1e2a0b1"
     }
   },
   "rules": [
@@ -45794,6 +45801,1851 @@
         "lectures": "L28 原始局部上下文；L1-28 人工稿原形排查（排除 L19）",
         "version": "6.24"
       }
+    },
+    {
+      "from": "的《宛陵录》。云既言性，即见见接信则如性质无障碍，无界限，云何隔物皆不见，又于",
+      "to": "的《宛陵录》。问：既言性即见，见即性，只如性自无障碍，无剂限，云何隔物即不见？又于",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "学人。他以诺言之见在测度信心。他说信既然没有",
+      "to": "学人，他以肉眼之见在测度心性。他说：性既然没有",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "什么？隔着雾就见不到",
+      "to": "什么隔着物就见不到",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "虚空当中尽可以见得到。如果原料就见不到",
+      "to": "虚空当中，近可以见得到，如果远了就见不到",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "呢？难道说信用卡也有近与",
+      "to": "呢？难道说性它也有近与",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "吗？这个学问的问题，他把信挡住了能见的",
+      "to": "吗？这个学人问的问题，他把性当作了能见的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "误的认知商量。他把智慧的降格为工程之间了",
+      "to": "误的认知上了，他把智慧降格为根尘之见了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "光亮。坐在葡萄上在打坐",
+      "to": "光亮；坐在蒲团上在打坐",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这是不是野兽见性了",
+      "to": "这是不是也是见性了",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "明。那就是。是不是没有建信等等等等",
+      "to": "明，那就是不是没有见性？等等等等",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不见了呢？心怎么也有",
+      "to": "不见了呢？性怎么也有",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "雷翁建信。这就好比",
+      "to": "来问见性。这就好比",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "样子，这根称再好也崩也称不出",
+      "to": "样子，这根秤再好，也称不出",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "见性。那个剑，它根本不",
+      "to": "见性，那个“见”，它根本不",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "睛的那个剑。但是这个学人才要把两件",
+      "to": "睛的那个“见”。但是这个学人，他要把两件",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "越糊涂了。诗云，此诗以望生一键",
+      "to": "越糊涂了。 师云：此是你妄生异见",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一种觉悟，他是对实相的一种认。这个剑它的作用",
+      "to": "一种觉悟，它是对实相的一种认知。这个“见”，它的作用",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一个作用讲明叫见性，而",
+      "to": "一个作用假名叫见性，而",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "答这位学生就当头一",
+      "to": "答这位学人就当头一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一个见见。信自建是无助的智慧，是对时下的一种默",
+      "to": "一个见。见性之见是无住的智慧，是对实相的一种默",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "眼所见的你要什么东西",
+      "to": "眼所见的一样什么东西",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "么。也就是与借物的刹那",
+      "to": "么。也就是于见物的刹那",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不生一个剑侠，假名歼星。剑的作用当初即空，本无",
+      "to": "不生一个见想，假名见性。见的作用当处即空，本无",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "刚经说的繁琐有限，皆是虚妄",
+      "to": "刚经》说的“凡所有相，皆是虚妄",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "永加当时他在郑大哥当中说，取",
+      "to": "永嘉大师他在《证道歌》当中说：“取",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "斥这个学生，你这是在旺盛。一键",
+      "to": "斥这个学人：你这是在妄生异见。",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "什么是叫做望生？意见就是这个学生要的见性，是想要建一个东西",
+      "to": "什么是叫作妄生异见？就是这个学人要的见性，是想要见一个东西",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是一个大望想。你生的这个贱，跟见性是",
+      "to": "是一个大妄想。你生的这个见，跟见性是",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那么中间性是什么呢？就是在建付的那个一餐，没有生任何的我在建的这种响。我正在看",
+      "to": "那么真“见性”是什么呢？就是在见物的那个一刹那，没有生任何的“我在见”的这种想。我正在看",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "下假名为建行。但要注意",
+      "to": "下，假名为见性。 但要注意",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "我现在在假的这种说",
+      "to": "我现在在讲的这种说",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "东西可得剑的作用，唰的一下眼下就过去",
+      "to": "东西可得。“见”的作用，唰的一下，言下就过去",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就已经是礼到十万八千",
+      "to": "就已经是离道十万八千",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "过长空，影城海苔夜无疑中之意，虽无流莺之心，这就假名是建信的建",
+      "to": "过长空，影沉寒潭。雁无遗踪之意，水无留影之心”，这就假名是见性的见",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "物，言见便会信有割爱者，全无交",
+      "to": "物言见，便谓性有隔碍者，全无交",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "认为这是格物割开，物主怎么见了",
+      "to": "认为这是隔物，隔开物资，怎么见了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "子，便断定性性就有个爱了。如果是",
+      "to": "子，便断定心性就有隔碍了。如果是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是他意识性的测度，这",
+      "to": "是他意识心的测度，这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "了无交涉。心如虚空，无来就现，我去也不长，所以哪里还有格与不可呢？所以祖师得学人家这样是全无教授，就是说与建行没有一定的关系",
+      "to": "了无交涉。 性如虚空，物来就现物，物去也不藏，所以哪里还有“隔与不隔”呢？所以祖师对学人讲：这样是全无交涉，就是说与见性没有一点的关系",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "我们世间反复的思维逻",
+      "to": "我们世间凡夫的思维逻",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "但是这个姓是你想象的中性，而不是中信。那么中信是什么样的呢？他就如禁止造东西一样，来了就献，走了就不",
+      "to": "但是这个性是你想象中的性，而不是真性。 那么真性是什么样的呢？它就如镜子照东西一样，来了就现，走了就不",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "拿看得见我或者看不见的测度这个间隙。他跟真正的姓八竿子也",
+      "to": "拿看得见或者看不见来测度这个见性，那么它跟真正的性八竿子也",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不着，所以就是说这样是全部教授。性且非见非不见，法言非见非不见。若见性者，何处不是",
+      "to": "不着，所以祖师说这样是全无交涉。 性且非见非不见，法亦非见非不见。若见性人，何处不是",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "本性，它是鲤见与不见",
+      "to": "本性，它是离见与不见",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "诸法实相，他也是如此，也是这样子。中间性的人，他",
+      "to": "诸法实相，它也复如此，也是这样子。真见性的人，他",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是默默地妾会而已，而是举一切实不起一个见识。因为他完全表达于行住",
+      "to": "是默默地契会而已，而是于一切时不起一个见想。因为它完全了达于行住",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "无不是我，是本溪",
+      "to": "无不是我之本性。",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "故所以说六",
+      "to": "所以说，六",
+      "priority": 85,
+      "category": "其他",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那都是自信清清净明觉之体，都是1752的这这个是论眼当中讲的",
+      "to": "那都是自性清净明觉之体，都是一体无二的。这就是《楞严经》当中讲的",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "虚空大地前是妙明真",
+      "to": "虚空大地，全是妙明真",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "非不见，法言非见虽不见。我们",
+      "to": "非不见，法亦非见非不见。”我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这个地方，主事早就只给我们一",
+      "to": "这个地方，祖师早就指给我们一",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就是说千一步树下",
+      "to": "说，前一步，树下",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "想的时候，眼下",
+      "to": "想的时候，言下",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "即为相应，怎样成为默契？如果升起了一个",
+      "to": "即为相应，这样称为默契。如果生起了一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "去了，这又遇见信了无角色了",
+      "to": "去了，这又与见性了无交涉了",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "中间性的人是",
+      "to": "真见性的人是",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "全部在自信里。他端起",
+      "to": "全部在自性里。他端起",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "候是本性的健忘。所以说他",
+      "to": "候，是本性在见闻。所以说，他",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一处。都在信上，所以他",
+      "to": "一处都在性上，所以他",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不是在见信，哪一法不是在见信？就是说六道四",
+      "to": "不是在见性，哪一法不是在见性？祖师说，“六道四",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "总是我之心景铭体。这就是说他整个天地",
+      "to": "总是我之性净明体”。这就是说，整个天地",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "都是我们一颗这一颗青金铭爵的心都是",
+      "to": "都是我们这一颗清净明觉的心，都是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就在我们。在一个眼睛",
+      "to": "就在我们眨一个眼睛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "孤云见色便",
+      "to": "故云：见色便",
+      "priority": 85,
+      "category": "其他",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "色心不异古。建设基建，新设信不2。就是这样讲",
+      "to": "色心不异故。 见色即见心，色心不二，祖师这样讲",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "为了让学生能够自证的限量情节。但是他也不是让我们去升起一个建设基建性的这一种直接正当我们",
+      "to": "为了让学人能够自证的现量境界。但是它也不是让我们去生起一个“见色即见性”的这一种知解。正当我们",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "用时没有升起一个用",
+      "to": "用时，没有生起一个用",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "能所都不利，这个当下",
+      "to": "能所都不立，这个当下",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "分别，一切反而不生分",
+      "to": "分别一切法，而不生分",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "果这一念。一落到字节里面去，就变成了色语心两个东",
+      "to": "果这一念落到知解里面去，就变成了色与心两个东",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就分成了静与色二发了72建设变建新这一句话他被很多的",
+      "to": "就分成了心与色二法了。其实，“见色便见心”这一句话，它被很多的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "还是会分辨得清清楚",
+      "to": "还是会分别得清清楚",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就把它叫做不易了，那这就",
+      "to": "就把它叫作不异了。那这就",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "让我们去质证的，而不",
+      "to": "让我们去自证的，而不",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "去听着去肢解的",
+      "to": "去听着、去知解的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "当我们在建花的那一",
+      "to": "当我们在见花的那一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "地方能见于所见，根本",
+      "to": "地方，能见与所见根本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "家。当这个人和锁没有分家",
+      "to": "家。当这个能和所没有分家",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "的状态下。这假名称之为色心不易稍有默契。如果一旦。看似有色和心的这个枝节的那一刻",
+      "to": "的状态下，才假名称之为色心不异，稍有默契。如果一旦开始有色和心的这个知解的那一刻",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是色心不易",
+      "to": "是色心不异",
+      "priority": 85,
+      "category": "其他",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "上去用的。贱则是贱，不增添任",
+      "to": "上去用的。见则是见，不增添任",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这为取向作见闻觉知。拒绝前，沃斯尼的建筑极度二层人中一通间谍。这句话就是说。我们反复见到的境",
+      "to": "只为取相作见闻觉知，去却前物，始拟得见者，即堕二乘人中，依通见解也。 这句话就是说，我们凡夫见到的境",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "总会去取向，取向就会见曲线，就会升起一个见",
+      "to": "总会去取相，取相就会生起一个见",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这样子就灭了",
+      "to": "这样子就迷了",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那么二层学法的人",
+      "to": "那么二乘学法的人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "开这个六层境界当中去，想躲开这个六六层境界，就跑",
+      "to": "开这个六尘境界，想躲开这个六尘境界，就跑",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "清净处去去建设下。他们这样子一朵，其实他已",
+      "to": "清净处去见实相。 他们这样子一躲，其实他已",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "堕落到二层人的有所",
+      "to": "堕落到二乘人的有所",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "断烦恼而落涅盘，永嘉大师正大哥当中说的放肆大没把住，讲的都是",
+      "to": "断烦恼而入涅槃”，永嘉大师《证道歌》当中说的“放四大，莫把捉”，讲的都是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "第一步就是就会去渐进取向，也就是他",
+      "to": "第一步就会去见境取相，也就是他",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "觉不对了，只要是不对，所",
+      "to": "觉不对了，知道这样子是不对，所",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就会觉得流程当中全部",
+      "to": "就会觉得六尘当中全部",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "在这个亲所谓的情境当中去安住在无念当中，觉得",
+      "to": "在这个所谓的清净当中，去安住在无念无见当中，觉得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "总该可以落到了。但是主席说，他们虽然是。就已经堕落到了二层楼里面去了",
+      "to": "总该可以入道了。但是祖师说，他们这样子就已经堕落到了二乘路里面去了",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "个境界。六层的境界是",
+      "to": "个境界：六尘的境界是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "里会讨厌流程。为喜欢情景。说明他还",
+      "to": "里会讨厌六尘，会喜欢清净，说明他还",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这些二层人，他们修",
+      "to": "这些二乘人，他们修",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "躲进一个坑里面不出",
+      "to": "躲进一个空里面不出",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "依着一个肢解出来的",
+      "to": "依着一个知解出来的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "都不会染物。就是烦恼",
+      "to": "都不会染污。就是烦恼",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "真如。如果多烦多烦脑去求取一",
+      "to": "真如。如果躲烦恼去求取一",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "虚空中近，渐渐远则不见",
+      "to": "虚空中近则见，远则不见",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "只是说如果以诺言为近的见",
+      "to": "祖师说，如果以肉眼为近的见",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "子来测度信心自信的话，那这",
+      "to": "子来测度心性、自性的话，那这",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "们看到楞眼睛当中，阿南他7处在振兴。但是他寻",
+      "to": "们看到《楞严经》当中，阿难他七处在征心，但是他寻",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "去，他都是舵落在他的",
+      "to": "去，他都是堕落在他的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "得的。见明爱见有无见远远近。那多于见性，没有",
+      "to": "得的。见明暗、见有无、见远近，那都与见性没有",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "了无交涉。坚信他是超越一切而法的。所以祖师讲这是外大丰收这四个",
+      "to": "了无交涉。见性它是超越一切二法的。所以祖师讲这“外道中收”这四个",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "师又在给徐林一大鹏",
+      "to": "师又在给学人一大棒。",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "刚才学生在问，近的",
+      "to": "刚才学人在问：近的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就看不见近，怎么还有",
+      "to": "就看不见，性怎么还有",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "时祖师就朝敕这个学生说你的这",
+      "to": "时祖师就呵斥这个学人说：你的这",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是外道呢？眼睛里面，阿南在早心，他找遍",
+      "to": "是外道呢？《楞严经》里面，阿难在找心，他找遍",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "里的，有多元的，能看得",
+      "to": "里的”“有多远的”“能看得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "看不见的人问这颗心",
+      "to": "看不见的”来问这颗心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "都是在给新在找地方，如果心他也有了双手。那不就成",
+      "to": "都是在给心在找地方？如果心它也有了方所，那不就成",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "了一个生命了吗？如果",
+      "to": "了一个生灭了吗？如果",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "了，与真心之了无交涉",
+      "to": "了，与真心是了无交涉",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "可以见的信，那全部都是新意识的一",
+      "to": "可以见的性，那全部都是心意识的一",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不光是渐近。渐远不是兼爱、兼名、兼有兼无，通通都不是建信这个见它是超越名与爱，超越远与",
+      "to": "不光是见近、见远，不是；见暗、见明、见有见无，通通都不是见性。这个见性的见，它是超越明与暗，超越远与",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "立的。所以他不再看得见那边，也不再看不见那",
+      "to": "立的。所以它不在看得见那边，也不在看不见那",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "进而不可见",
+      "to": "近而不可见",
+      "priority": 85,
+      "category": "其他",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "物之性也。经上不可见跟到远二不可见有什么一致？就是说这",
+      "to": "物之性也。近尚不可见，更道远而不可见，有什么意旨？ 就是说，这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "都是这个姓，他都就在我",
+      "to": "都是这个性，它都就在我",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "恰又不是他。所以近上千不可见，不可以见跟台什么在远",
+      "to": "恰又不是它。所以近尚且不可见，更谈什么在远",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "他最后就边问学这个学生，你到底想",
+      "to": "他最后就反问这个学人：你到底想",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "说这个道他究竟进到什么程度呢？他道就在我",
+      "to": "说，这个道它究竟近到什么程度呢？它道就在我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "在给我们的说法，只有我们当下不懂妄念。已经默契",
+      "to": "在给我们说法，只要我们当下不动妄念，那已经默契",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "西。但我们现在这个看见看东西的事后在找眼睛，其实当运来找他的那个，他本来就是",
+      "to": "西，但我们却在这个看东西的时候在找眼睛，其实当用来找它的那个，它本来就是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "往，处处得问菊。举经正是我，我今不是举。所以祖师",
+      "to": "往，处处得逢渠。渠今正是我，我今不是渠。” 所以祖师",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "个地方，他核实到核实这个学生说近的你",
+      "to": "个地方，他呵斥这个学人说：近的你",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "底要什么？总是这样一问，其实总是这样问的，他是我们所",
+      "to": "底要什么？祖师这样一问，其实祖师这样问的，是我们所",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "在求一个建信吗？可是性",
+      "to": "在求一个见性吗？可是性",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "在放光。当球的这一个念头，一吸下来不用球了，那西就是铺底呀",
+      "to": "在放光。当求的这一个念头一歇下来，不用求了，那歇即是菩提呀",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "示？有个学生，他问祖师",
+      "to": "示？ 有个学人，他问祖师",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "要急着听老师他怎么",
+      "to": "要急着听祖师他怎么",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "我们先去评一评这个学生对这个问题",
+      "to": "我们先去品一品这个学人这个问题",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "身。这个学生说我不会",
+      "to": "身。这个学人说“我不会",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就知道为贴身衣物穿冷穿暖和点",
+      "to": "就知道为自己添身衣物，穿暖和点",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是他的自信在起作用",
+      "to": "是他的自性在起作用",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "它不是世界的这个血手印这么回事情，因为财他是我们本",
+      "to": "它不是世间的这个学手艺这么回事情。因为禅，它是我们本",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是空空的，衣物也没有。从来没有刻意给任何人",
+      "to": "是空空的，一物也没有，从来没有可以给任何人",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "仿佛好像总是在推脱一样。其实主要是把沉重的全部的",
+      "to": "仿佛好像祖师在推托一样。其实祖师把禅宗的全部的",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "仿佛都是穿着口空的口袋",
+      "to": "仿佛都是揣着个空的口袋",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "法的口诀，找一个境界，找一个开悟",
+      "to": "法的口诀，装一个境界，装一个开悟",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不得给学了，因为是本",
+      "to": "不得给学人，因为是本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "个比方。学生要月亮。难道算子时它可以从它的口袋里",
+      "to": "个比方：学人要月亮，难道善知识他可以从他的口袋里",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这个时候扇子是他顶多只是松一下手指头，你看那你看月亮",
+      "to": "这个时候，善知识他顶多只是伸一下手指头：你看，月亮",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "着呢。但是扇子时的这个手",
+      "to": "着呢。但是善知识的这个手",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "所以开悟他也不是深紫色，他口袋里",
+      "to": "所以开悟，它也不是善知识他口袋里",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "出来给你还上。永嘉大师，他在正道歌里面说，自信远非向外求",
+      "to": "出来给你含上。 永嘉大师，他在《证道歌》里面说：“自性原非向外求",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "你有史以来这位被人指示。如实回答说人这一句，无一物于人。其实啊，这句话它本身就是财门最彻底",
+      "to": "你无始已来，只为被人指示。 祖师回答学人这一句“无一物与人”，其实这句话它本身就是禅门最彻底",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "透的一个走势。主是他不是没",
+      "to": "透的一个指示。祖师他不是没",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "回答学人主是他已经把才能中文的底牌直接亮给雪冷了。这样讲",
+      "to": "回答学人，祖师他已经把禅宗中的底牌直接亮给学人了。这样讲",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "句无一物于人，可能他",
+      "to": "句“无一物与人”，可能他",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "里面还在颠覆着。难道祖",
+      "to": "里面还在嘀咕着：难道祖",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那就胜过多。三藏十二",
+      "to": "那就胜过读三藏十二",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "他接着讲，米切米会，此可不",
+      "to": "他接着讲：觅契觅会，此可不",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "师俱陷。王耐。在这里主持，他就直接点科学了。他说，你无",
+      "to": "师俱陷王难？ 在这里，祖师他就直接点破学人。他说：你无",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "示，所以你气李慧。这个切就是默契的气你气他就是意思",
+      "to": "示，所以你觅契觅会。这个“契”就是默契的契。“觅契”，它就是意思",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "够对得上平躺的、平道的，能够",
+      "to": "够对得上频道的、能够",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "会的。那么你会他就是想找",
+      "to": "会的。那么“觅会”，它就是想找",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就是当参与了这个师",
+      "to": "就是当参学了这个师",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就想再去踩另一个法式。当学习了",
+      "to": "就想再去参另一个法师。当学习了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这个法门休学段时间以",
+      "to": "这个法门，修学一段时间以",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "什么都有稻真的发现",
+      "to": "什么都有。到真的发现",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "着头皮从京师上背了一",
+      "to": "着头皮从经书上背了一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "的次第、五运、十八戒、什么戒律、异鬼，他会讲的天花乱坠",
+      "to": "的次第、五蕴、十八界，什么戒律、仪轨，他会讲得天花乱坠",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "结果呢？守卫他的师父",
+      "to": "结果呢？所谓他的师父",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "他很多年。彼此也把他的把他似乎撑起了一",
+      "to": "他很多年，弟子也把他师父撑起了一",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "傅的一个价值。这就是祖",
+      "to": "傅的一个架子。这就是祖",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "子与师俱现王奈这个黄奈是什么呢？就是在法商。他既。骗了",
+      "to": "子与师俱陷王难”。这个王难是什么呢？就是在法上，他既骗了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这样子就诞生了自己的发生规律。总而言之",
+      "to": "这样子就断送了自己的法身慧命。总而言之",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "慢，也就是请勿不得。所以",
+      "to": "慢，也就是轻忽不得。 所以",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "我们自己写下来，回光",
+      "to": "我们自己息下来，回光",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "为真正的大爱，他不在别人",
+      "to": "为真正的答案，它不在别人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一旦知一念不",
+      "to": "你但知一念不",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "但是不去借这个苦。当",
+      "to": "但是不去接这个苦。当",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "个招，虽然瘦还是瘦，痛还是痛。这是不做，不往心里去修，不往心里",
+      "to": "个招。虽然受还是受，痛还是痛，只是不住，不往心里去收，不往心里",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "一念不详即是无想生，也就是悼念头来了",
+      "to": "一念不想，即是无想身。也就是说，念头来了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "不迁流造者，皆是无形生",
+      "to": "不迁流造作，即是无行身",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "话心也不傻，听到骂人",
+      "to": "话，心也不散；听到骂人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "就是心如毛一样定在",
+      "to": "就是心如锚一样定在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "大。尽管随他变化。莫斯亮白度分别皆是50升",
+      "to": "大，尽管随它变化。 莫思量卜度分别，即是无识身",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "意识去。当做自己的法官试试去分析，去对错、好坏",
+      "to": "意识去当作自己的法官，时时去分析对错、好坏",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "其实我们重视的意识，他就是一个",
+      "to": "其实我们众生的意识，它就是一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "什么修行他不是在做减法，他只是在做减法。当剪刀什么都没",
+      "to": "什么。修行它不是在做加法，它只是在做减法。当减到什么都没",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "可以再减量，那说明也",
+      "to": "可以再减了，那说明也",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "在憋气一年接入12亿元。就是说，当",
+      "to": "你如今才别起一念，即入十二因缘。就是说，当",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "牵引。这一年的布局就是5米这一个无名一推动。那",
+      "to": "牵引。这一念的不觉就是无明，这一个无明一推动，那",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那就变成涩了。涩就源于明色，名色就源于六乐六乐就源于错错就源于受受就源于爱爱就源于曲就源于忧忧就源于生生就源于乐",
+      "to": "那就变成识了。识就缘于名色，名色就缘于六入，六入就缘于触，触就缘于受，受就缘于爱，爱就缘于取，取就缘于有，有就缘于生，生就缘于老。",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "老旧由于死，生老",
+      "to": "老就缘于死。生老",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "我们这一年当中，在没有觉察、看得住，没有觉察",
+      "to": "我们这一念当中，在没有觉察",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "住的这一面妄想里面",
+      "to": "住的这一念妄想里面",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "给批准的。他都是我们自己这一年一年亲手所签",
+      "to": "给批准的，它都是我们自己这一念一念亲手所签",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "觉，这样一年的合同因",
+      "to": "觉。这样一念的合同，因",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "这个十二姻缘的环节",
+      "to": "这个十二因缘的环节",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "无名即是行的因",
+      "to": "无明既是行的因",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "是老死的国行。既是无名的国，又是色的因。这就",
+      "to": "是老死的果；行既是无明的果，又是识的因。这就",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "己意识的末道里面，这",
+      "to": "己意识的磨道里面，这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "转出了一声又一声。但自己还",
+      "to": "转出了一生又一生，但自己还",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "己很勤快，还自己觉得自己很静静。所以我们",
+      "to": "己很勤快，自己觉得自己很精进。所以我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "那一套呢？总之没有了。所以只要当眼下这一年明了决心，那就是十",
+      "to": "那一套呢？种子没有了。所以只要当言下这一念明了觉醒，那就是十",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
+    },
+    {
+      "from": "真正的。主任好，我们今",
+      "to": "真正的主人。 好，我们今",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 29,
+      "learned_version": "6.25"
     }
   ]
 }

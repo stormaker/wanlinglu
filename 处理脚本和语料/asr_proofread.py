@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.11
+宁波口音佛教讲经 ASR 自动校对工具 v1.12
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -69,6 +69,10 @@ def validate_dict(dictionary):
                        or not re.fullmatch(r'[0-9a-f]{64}', feedback[key])
                        for key in ('asr_sha256', 'gold_sha256', 'decisions_sha256'))):
             raise ValueError('feedback_training 必须包含讲次及完整训练输入 SHA-256')
+        for key in ('diff_sha256', 'baseline_sha256'):
+            if key in feedback and (not isinstance(feedback[key], str)
+                    or not re.fullmatch(r'[0-9a-f]{64}', feedback[key])):
+                raise ValueError(f'feedback_training {key} 必须是完整 SHA-256')
     required = {'from', 'to', 'priority', 'category'}
     seen_sources = {}
     for index, rule in enumerate(rules):
@@ -383,6 +387,9 @@ def make_report(
             f"- 审阅决策 SHA-256：`{feedback['decisions_sha256']}`",
             "",
         ]
+        for key, label in [('diff_sha256', '训练差分'), ('baseline_sha256', '回流前词典')]:
+            if key in feedback:
+                lines.append(f"- {label} SHA-256：`{feedback[key]}`")
     duplicates = input_meta.get('duplicates') or []
     if duplicates:
         lines += [
