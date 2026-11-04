@@ -11,6 +11,20 @@ class FeedbackReportTests(unittest.TestCase):
         self.assertIn('属于训练集复跑', same)
         self.assertIn('需独立原典与听音核对', other)
 
+    def test_history_identifies_earlier_training_lecture(self):
+        item = lambda n, c: {'lecture': n, 'asr_sha256': c*64, 'gold_sha256': 'b'*64,
+                             'decisions_sha256': 'c'*64}
+        meta = {'feedback_training': item(31, 'a'),
+                'feedback_training_history': [item(29, 'e'), item(31, 'a')]}
+        report = asr_proofread.make_report({}, [], [], 0, meta, {'sha256': 'e'*64})
+        self.assertIn('与 L29 回流的训练ASR相同，属于训练集复跑', report)
+
+    def test_invalid_history_is_rejected(self):
+        dictionary = {'meta': {'total_entries': 0,
+                      'feedback_training_history': [{'lecture': 29}]}, 'rules': []}
+        with self.assertRaisesRegex(ValueError, 'feedback_training_history'):
+            asr_proofread.validate_dict(dictionary)
+
     def test_missing_hash_does_not_claim_unseen_input(self):
         meta = {'feedback_training': {'lecture': 30, 'asr_sha256': 'a'*64,
                 'gold_sha256': 'b'*64, 'decisions_sha256': 'c'*64}}

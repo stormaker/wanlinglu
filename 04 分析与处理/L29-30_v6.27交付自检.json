@@ -1,0 +1,45 @@
+{
+  "lectures": [
+    29,
+    30
+  ],
+  "dictionary_version": "6.27",
+  "script_version": "1.13",
+  "tests_passed": 74,
+  "tests_skipped": 4,
+  "metrics": {
+    "29": {
+      "asr_similarity": 0.9888340690729681,
+      "residual_blocks": 95,
+      "high_confidence_residuals": 7
+    },
+    "30": {
+      "asr_similarity": 0.9892865645583684,
+      "residual_blocks": 71,
+      "high_confidence_residuals": 8
+    }
+  },
+  "L31_status": "v6.27 首跑与 v6.26 逐字相同；现有 L31 AI 稿不受重训影响",
+  "L19_note": "与L21 ASR重复，仅作回归保持门禁，非独立准确率样本",
+  "hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_29_语音稿.md": "b2515ba11728dff98978a3627212b3a3155dada79ea0db57f6036a6c2c8cdd9b",
+    "03 精校稿/黄檗祖师_宛陵录_29_精校稿.md": "b59ae135a5b681429b1369af0c309228f4730187db751c8844a40479fde6fcd7",
+    "04 分析与处理/L29_整列差分.tsv": "5b5712f77b99001fb42411c2c5224d250e39ec01b156bd7cd1937ebdb5e373f9",
+    "04 分析与处理/L29_规则学习决策.tsv": "52b70981a07fc1a9588478af35e15d366c5c1206ba3bf234d46350427f4de8e3",
+    "02 语音稿/黄檗祖师_宛陵录_30_语音稿.md": "a07cc732e4efed1058cf95b9c7f561fe9637e4cd0c27368744d539913a440dce",
+    "03 精校稿/黄檗祖师_宛陵录_30_精校稿.md": "1ca9cc902ec40ff1bd5d53e3267f60f34baccda9f84feb2bedaae2165a39ed6d",
+    "04 分析与处理/L30_整列差分.tsv": "af18b6d61cde032e02d0922ef72cbd31af74bc669117ea90bb41682fc310ce74",
+    "04 分析与处理/L30_规则学习决策.tsv": "88e75eb6d215b3619809a7541d005f9b7b5ef1e47cbe083cbe14cb1e2fa73c45",
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "4ad77d3d51923af9f421e936f8593b7db4ac895bf3a87968dc42623b257c2149",
+    "处理脚本和语料/asr_proofread.py": "c0550992ad3ed6f8cc0efc1813c4b255b00e19b601b75a4a50f07f890da89f78",
+    "02 语音稿/黄檗祖师_宛陵录_31_语音稿.md": "747579287ee514f05facd50344fba28a95a41f12ef72b70d570e64771e61483f",
+    "04 分析与处理/L29-30处理报告_v6.27.md": "55dd28d1635f1cc18bcaa9286ebfed3dc1a529548d61be0fb6c64ec5d4bfb012",
+    "04 分析与处理/L29-30_v6.27回归指标.json": "2f2d82c047a03a63f9e7e23d9f29cd54303cdca6b4b0a15777b4e0cdacc7bac0",
+    "04 分析与处理/回归测试输出/L29_v6.27校对报告.md": "78ca8ed653060ce1a255bfdbcbb32f60da4678296db2c3e9f2a1ae43e6e4da42",
+    "04 分析与处理/回归测试输出/L29_v6.27自动校对.txt": "67dd98fb7f7fa8417e5bb6176c484891902ce9a488cdb53ddc335e88cc9bd667",
+    "04 分析与处理/回归测试输出/L30_v6.27校对报告.md": "9decf136e348007a526716b5c1157a273cddb3201e0264bd45c687426b96aad1",
+    "04 分析与处理/回归测试输出/L30_v6.27自动校对.txt": "e16d50a6eea7e427c6bd417038a4744240d3c911b9493ba4ca4ed88cb9f54293",
+    "04 分析与处理/回归测试输出/L31_v6.27校对报告.md": "a56d2e78fba4d825079d3640c3a623f8e2586041ba5de2cd2c58cefbabbd38f5",
+    "04 分析与处理/回归测试输出/L31_v6.27自动校对.txt": "c5f1eae575163393c1d87728b893f4b6f5f211a51c5ebe2bd83a0e0b2aef3509"
+  }
+}

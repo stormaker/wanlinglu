@@ -1,0 +1,20 @@
+{
+  "lecture": 32,
+  "dictionary_version": "6.28",
+  "audio_reviewed": false,
+  "human_final": false,
+  "training_truth": false,
+  "source_blocks": 58,
+  "format": "自然段、正文无时间戳、经文置顶",
+  "asr_net_characters": 6645,
+  "body_net_characters": 6496,
+  "body_asr_ratio": 0.9775771256583897,
+  "coverage_note": "净字数与关键句仅作文本完整性辅助检查，不代表转写准确率或听音完成",
+  "pending_audio_groups": 35,
+  "hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_32_语音稿.md": "c8e807dcb9314532e216e3d254512cee6af8c03b79c216c1882f3e7cbd7ceb9d",
+    "04 分析与处理/回归测试输出/L32_AI校对稿.md": "1a87e259412e404175517a118ccc572510f5a595e0860835e8d36cc821cee8c0",
+    "04 分析与处理/L32处理报告_AI校对.md": "730e3868ce8146c4c08d8bebef98b0377ea0dc91c951e96d31f82e18d425915d",
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "c4ea5882dbacca3d8df7d4c916f442952048f7e5f7155ede7de175dbd6221fb2"
+  }
+}

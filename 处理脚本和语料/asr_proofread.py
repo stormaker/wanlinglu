@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.13
+宁波口音佛教讲经 ASR 自动校对工具 v1.14
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -31,6 +31,9 @@
 
 v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
 也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
+
+v1.14 可选 meta.feedback_training_history 记录各回流讲次的训练输入哈希；
+输入 ASR 命中任一讲时报告为该讲训练集复跑，不再只比对最近一讲。
 """
 import json
 import sys
@@ -61,18 +64,22 @@ def validate_dict(dictionary):
             f"词典条数不一致：meta.total_entries={expected}，rules={len(rules)}"
         )
     feedback = dictionary['meta'].get('feedback_training')
-    if feedback is not None:
-        if (not isinstance(feedback, dict)
-                or type(feedback.get('lecture')) is not int
-                or feedback['lecture'] < 1
-                or any(not isinstance(feedback.get(key), str)
-                       or not re.fullmatch(r'[0-9a-f]{64}', feedback[key])
+    history = dictionary['meta'].get('feedback_training_history')
+    if history is not None and not isinstance(history, list):
+        raise ValueError('feedback_training_history 必须是数组')
+    for name, item in ([('feedback_training', feedback)] if feedback is not None else []) + \
+            [('feedback_training_history', item) for item in history or []]:
+        if (not isinstance(item, dict)
+                or type(item.get('lecture')) is not int
+                or item['lecture'] < 1
+                or any(not isinstance(item.get(key), str)
+                       or not re.fullmatch(r'[0-9a-f]{64}', item[key])
                        for key in ('asr_sha256', 'gold_sha256', 'decisions_sha256'))):
-            raise ValueError('feedback_training 必须包含讲次及完整训练输入 SHA-256')
+            raise ValueError(f'{name} 必须包含讲次及完整训练输入 SHA-256')
         for key in ('diff_sha256', 'baseline_sha256'):
-            if key in feedback and (not isinstance(feedback[key], str)
-                    or not re.fullmatch(r'[0-9a-f]{64}', feedback[key])):
-                raise ValueError(f'feedback_training {key} 必须是完整 SHA-256')
+            if key in item and (not isinstance(item[key], str)
+                    or not re.fullmatch(r'[0-9a-f]{64}', item[key])):
+                raise ValueError(f'{name} {key} 必须是完整 SHA-256')
     required = {'from', 'to', 'priority', 'category'}
     seen_sources = {}
     for index, rule in enumerate(rules):
@@ -383,9 +390,15 @@ def make_report(
     if feedback:
         digest = input_meta.get('sha256')
         if digest:
-            relation = ('与最近回流的训练ASR相同，属于训练集复跑'
-                        if digest == feedback['asr_sha256']
-                        else '与最近回流的训练ASR不同，需独立原典与听音核对')
+            trained = [item['lecture'] for item in
+                       [feedback] + (dict_meta.get('feedback_training_history') or [])
+                       if item['asr_sha256'] == digest]
+            if digest == feedback['asr_sha256']:
+                relation = '与最近回流的训练ASR相同，属于训练集复跑'
+            elif trained:
+                relation = f'与 L{trained[0]} 回流的训练ASR相同，属于训练集复跑'
+            else:
+                relation = '与最近回流的训练ASR不同，需独立原典与听音核对'
             lines.append(f'- 当前输入关系：{relation}。')
         lines += [
             f"- 最近人工反馈来源：L{feedback['lecture']}；本讲回归相似度属于训练拟合，不能推定新讲准确率。",
