@@ -30,3 +30,14 @@ class FeedbackReportTests(unittest.TestCase):
                 'gold_sha256': 'b'*64, 'decisions_sha256': 'c'*64}}
         report = asr_proofread.make_report({}, [], [], 0, meta)
         self.assertNotIn('当前输入关系', report)
+
+class AnchoredSourceReportTests(unittest.TestCase):
+    def test_anchored_source_counts_only_triggered_rules(self):
+        rules = [(0, {'from':'a', 'to':'b', 'priority': 100, 'category':'test',
+                       'context_anchored': True, 'source_lecture': 32}),
+                 (1, {'from':'x', 'to':'y', 'priority': 100, 'category':'test',
+                       'context_anchored': True, 'source_lecture': 31})]
+        report = asr_proofread.make_report({0: 2}, rules, [], 1, {})
+        self.assertIn('L32（2 次）', report)
+        self.assertNotIn('L31（', report)
+        self.assertIn('不代表新讲泛化准确率', report)

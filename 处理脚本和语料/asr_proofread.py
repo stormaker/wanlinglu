@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.14
+宁波口音佛教讲经 ASR 自动校对工具 v1.15
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -32,6 +32,7 @@
 v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
 也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
 
+v1.15 报告列出历讲上下文规则命中来源，避免混淆训练拟合与新讲泛化。
 v1.14 可选 meta.feedback_training_history 记录各回流讲次的训练输入哈希；
 输入 ASR 命中任一讲时报告为该讲训练集复跑，不再只比对最近一讲。
 """
@@ -386,6 +387,16 @@ def make_report(
         f"{sum(count for _, count in audited_harm_rules)} 次",
         "",
     ]
+    # 训练讲的整句锚定命中不能当作新讲词汇泛化能力。
+    learned_hits = [(rule, stats[index]) for index, rule in sorted_rules
+                    if index in stats and rule.get('context_anchored')
+                    and rule.get('source_lecture')]
+    if learned_hits:
+        lines.append('- 历讲上下文规则命中来源：' + '、'.join(
+            f'L{lecture}（{sum(count for rule, count in learned_hits if rule["source_lecture"] == lecture)} 次）'
+            for lecture in sorted({rule['source_lecture'] for rule, _ in learned_hits})) +
+            '。这些命中不代表新讲泛化准确率。')
+        lines.append('')
     feedback = dict_meta.get('feedback_training')
     if feedback:
         digest = input_meta.get('sha256')

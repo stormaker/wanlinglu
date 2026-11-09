@@ -64,7 +64,7 @@ class L31FeedbackTests(unittest.TestCase):
 
     def test_history_covers_all_feedback_lectures(self):
         meta = json.loads(upgrade.DICT.read_text())['meta']
-        self.assertEqual([item['lecture'] for item in meta['feedback_training_history']], [29, 30, 31])
+        self.assertEqual([item['lecture'] for item in meta['feedback_training_history'] if item['lecture'] <= 31], [29, 30, 31])
         self.assertNotIn('feedback_training_batch', meta)
 
 

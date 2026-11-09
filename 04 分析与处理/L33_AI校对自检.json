@@ -1,0 +1,25 @@
+{
+  "lecture": 33,
+  "dictionary_version": "6.29",
+  "proofreader_version": "1.15",
+  "source_blocks": 82,
+  "aligned_blocks": 82,
+  "asr_net_characters": 8105,
+  "body_net_characters": 7618,
+  "body_asr_ratio": 0.9399136335595312,
+  "pending_audio_groups": 39,
+  "audio_reviewed": false,
+  "human_final": false,
+  "training_truth": false,
+  "coverage_note": "字符对齐、字数比及文本审阅不能替代音频核听或作为准确率",
+  "hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_33_语音稿.md": "7675eebc4e1c4f759fe3111aa975047d232121b69ddcea3cdbf2c40f26234f92",
+    "04 分析与处理/回归测试输出/L33_AI校对稿.md": "a37b9ab765374735fe51673db5c1ed455160e54de28ef2bd6f5915116c9c587f",
+    "04 分析与处理/L33_原典核对.json": "9c3032d0c1d2d42dac5fae9c0a46b090c0698a18f2320b91ccff3323e0f618d0",
+    "04 分析与处理/L33_原典核对.md": "7240a12f9ca6c2779b3c8cef72cf85028869b5a77904f1c8a7b82bfd26ca17e9",
+    "04 分析与处理/L33_AI校对分段核验.tsv": "9d33f6eb0d9c3197560725fec99069183065b9822372fefe99025c7339c4a614",
+    "04 分析与处理/L33_自动规则复核.tsv": "e39e57e722e4b1d12d98d76cf4c4c7f52f445da304659830783251b530c09066",
+    "04 分析与处理/L33处理报告_AI校对.md": "b2dfd5d7e5b284d908e4aa7db48fa115063fe817115d1d472665fd1f14d190c4",
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "74fb73dab9fa6ebfdb70a28d91fdeb8df9dcb330cee82d4f2a25f0f7dad6271b"
+  }
+}

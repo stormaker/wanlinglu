@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.28",
-    "date": "2026-11-04",
-    "source": "黄檗祖师《宛陵录》第 1-31 讲 ASR 与人工精校差异归纳",
+    "version": "6.29",
+    "date": "2026-11-09",
+    "source": "黄檗祖师《宛陵录》第 1-32 讲 ASR 与人工精校差异归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 降序替换；同优先级时上下文锚定规则优先，锚定规则再按 from 长度降序，未标记历史规则保持词典顺序",
-    "total_entries": 6751,
+    "total_entries": 6918,
     "changelog": [
       {
         "version": "1.0",
@@ -193,15 +193,20 @@
         "version": "6.28",
         "date": "2026-11-04",
         "note": "L31 人工终校回流 192 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；加 1 条「阎王爷」保护规则（仅 L29 输出改善）；新增 feedback_training_history（L29–31，校对器 v1.14 识别）；其余 L1-30 输出逐字不变。"
+      },
+      {
+        "version": "6.29",
+        "date": "2026-11-09",
+        "note": "L32 人工终校回流 167 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；保留 feedback_training_history；L1-31 输出逐字不变。"
       }
     ],
     "feedback_training": {
-      "lecture": 31,
-      "asr_sha256": "747579287ee514f05facd50344fba28a95a41f12ef72b70d570e64771e61483f",
-      "gold_sha256": "d2b73628054da3ab08cf44328f226766a626b0de8d88800e0c33cf3ae986bbfb",
-      "decisions_sha256": "cf2091420b56e3e2022b30db3548c8bfd56eb18a1baf3ed8ab3ae8da0632db02",
-      "diff_sha256": "c83937feb8bee944ff92e58c89755164292fb1ff87c4c0eddf5ef8889e5684dd",
-      "baseline_sha256": "4ad77d3d51923af9f421e936f8593b7db4ac895bf3a87968dc42623b257c2149"
+      "lecture": 32,
+      "asr_sha256": "c8e807dcb9314532e216e3d254512cee6af8c03b79c216c1882f3e7cbd7ceb9d",
+      "gold_sha256": "5f0918d9a5a0b7506263d69b35a6c54095635165c0b1793984c650ceab188c5a",
+      "decisions_sha256": "2b9d05f441d0e767be8d45e6c03c2498fa6c1989456b1e2e5095291d672e95a8",
+      "diff_sha256": "0cc1e0727cfb9b338849f1726e7ca53a1ec790fd65b437dc2eb88d5247500b26",
+      "baseline_sha256": "c4ea5882dbacca3d8df7d4c916f442952048f7e5f7155ede7de175dbd6221fb2"
     },
     "feedback_training_history": [
       {
@@ -227,6 +232,14 @@
         "decisions_sha256": "cf2091420b56e3e2022b30db3548c8bfd56eb18a1baf3ed8ab3ae8da0632db02",
         "diff_sha256": "c83937feb8bee944ff92e58c89755164292fb1ff87c4c0eddf5ef8889e5684dd",
         "baseline_sha256": "4ad77d3d51923af9f421e936f8593b7db4ac895bf3a87968dc42623b257c2149"
+      },
+      {
+        "lecture": 32,
+        "asr_sha256": "c8e807dcb9314532e216e3d254512cee6af8c03b79c216c1882f3e7cbd7ceb9d",
+        "gold_sha256": "5f0918d9a5a0b7506263d69b35a6c54095635165c0b1793984c650ceab188c5a",
+        "decisions_sha256": "2b9d05f441d0e767be8d45e6c03c2498fa6c1989456b1e2e5095291d672e95a8",
+        "diff_sha256": "0cc1e0727cfb9b338849f1726e7ca53a1ec790fd65b437dc2eb88d5247500b26",
+        "baseline_sha256": "c4ea5882dbacca3d8df7d4c916f442952048f7e5f7155ede7de175dbd6221fb2"
       }
     ]
   },
@@ -51260,6 +51273,1509 @@
       "source_lecture": 29,
       "learned_version": "6.28",
       "_note": "阻止 P60「王爷→黄叶」改写阎王爷"
+    },
+    {
+      "from": "如我昔为隔离网格件，身体如何？此云仙人者，即是你心",
+      "to": "如我昔为歌利王割截身体，如何？ 师云：仙人者，即是你心",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "薛岭在这个地",
+      "to": "学人在这个地",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是金刚经历的一段公",
+      "to": "是《金刚经》里的一段公",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "说我过去是在做忍辱",
+      "to": "说我过去世在做忍辱",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "的时候，被隔离网隔离身体。这个学生就拿这一段姻缘来问主师，他说金",
+      "to": "的时候，被歌利王割截身体。这个学人就拿这一段因缘来问祖师，他说《金",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "谓的释迦摩尼佛，忍辱仙人歌力王。那都是",
+      "to": "谓的释迦牟尼佛、忍辱仙人、歌利王，那都是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他说，仙人掌就是你的",
+      "to": "他说：仙人者，就是你的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "迦牟尼佛。它就是指我们当下的执念，清净本",
+      "to": "迦牟尼佛，他就是指我们当下的这一念清净本",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "为心外无法心外无法",
+      "to": "为心外无佛，心外无法",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "我们这一年。心。我们在",
+      "to": "我们这一念心。 我们在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "刚经当中得到忍辱仙",
+      "to": "刚经》当中读到忍辱仙",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "己，当我们得到隔离网，这个隔离网还是我们",
+      "to": "己；当我们读到歌利王，这个歌利王还是我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "开我们这念心，那是没有人，乳腺人，也没有格力王可的。格力王好求也不守王位，维持推理推理。这个冷如先人，他是我",
+      "to": "开我们这一念心，那是没有忍辱仙人，也没有歌利王可得的。 歌利王好求也，不守王位，谓之贪利。 这个忍辱仙人，他是我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "本心。这个割离网，它也是我",
+      "to": "本心。这个歌利王，它也是我",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "想之心、无名之心，这就是隔离王。所以祖师说隔离王不守王",
+      "to": "想之心、无明之心，这就是歌利王。所以祖师说，歌利王不守王",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "界，求什么刊物。当有这一",
+      "to": "界、求什么开悟。当有这一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "所谓的推力。它不仅仅",
+      "to": "所谓的贪利，它不仅仅",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "怕就是在他一念清净的境界，他一念开悟的境界，配一个我在",
+      "to": "怕就是在贪一念清净的境界、贪一念开悟的境界，带着一个“我在",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "通通都是胎内胎力，通通都是隔离网，他在不收他自己的",
+      "to": "通通都是贪念，通通都是贪利，通通都是歌利王，他在不守他自己的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "积功累德，渐走渐走便泥雪与隔离网和比如建设时换却仙人也闻生死患却。现任儿主是在这个地",
+      "to": "积功累德，见者便拟学，与歌利王何别？如见色时坏却仙人眼。闻声时坏却仙人耳。 祖师在这个地",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "回光返照，确实要到处去",
+      "to": "回光返照，却是要到处去",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个法师发展的好，就要跟",
+      "to": "这个法师法讲得好，就要跟",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "哪个老师有恒又境界，就很",
+      "to": "哪个老师很有境界，就很",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "就跟这个隔离网有什么两",
+      "to": "就跟这个歌利王有什么两",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "刚经当中，隔离王他就是",
+      "to": "刚经》当中，歌利王他就是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "到处去游历。做实事。想做一些学生，他也是个也是与隔离王没有什",
+      "to": "到处去游猎、作乐的人。祖师说现在的一些学人，他也是与歌利王没有什",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "到处去攀援，去索求。跑",
+      "to": "到处去攀缘、去索求，跑",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "开了自己的本质的这个王位",
+      "to": "开了自己本心的这个王位",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "怎么理的呢？就是说如见色时坏却先人也。就是说当我们的",
+      "to": "怎么理解呢？祖师说，“如见色时坏却仙人眼。”当我们的",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "睛。一见到瑟，我们的心里就有曲折的心灵，就有指着这个好",
+      "to": "睛一见到色，我们的心里就有取舍的心了，就有执着：这个好",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "不是外面装的一把刀",
+      "to": "不是外面真的一把刀",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "我们这一年开着摄像的这个心",
+      "to": "我们这一念砍着色相的这个心",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "欢。听到了聂耳的，那么就称升起来个嗔恨心，真心不喜欢讨",
+      "to": "欢；听到了逆耳的，那么就生起来个嗔恨心，心里不喜欢讨",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "了，这又是隔离网在开。现任的多了，当年格力王他自己忍辱仙人",
+      "to": "了。这又是歌利王在砍仙人的耳朵了。当年歌利王他肢解忍辱仙人",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是这样子。冷如仙人本来",
+      "to": "是这样子。忍辱仙人本来",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "心。所以是隔离网自己在建设曲折，是他自己",
+      "to": "心。所以是歌利王自己在见色取舍，是他自己",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他自己在把妄想，他把",
+      "to": "他自己在打妄想，他把",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "想投射到冷如先生的身上",
+      "to": "想投射到忍辱仙人的身上",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "我们自己的建设，其分别是我",
+      "to": "我们自己在见色起分别，是我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "中间，所以迷醉了不可得这才是实现",
+      "to": "中间，所以觅罪了不可得，这才是实相。",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "就是说，乃至觉知是亦复如是",
+      "to": "祖师说，“乃至觉知时亦复如是",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "己现在很亲近了，觉得自己。平时的绝招的能力也",
+      "to": "己现在很清净了，觉得自己平时觉照的能力也",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "立了一个之，又立了一个建",
+      "to": "立了一个知，又立了一个见。",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这一年的住着的心一旦升起来，照样还是一个隔离网，照样还是在隔绝自己的本",
+      "to": "这一念住着的心一旦生起来，照样还是一个歌利王，照样还是在割截自己的本",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "就变成了字节了。所以说。修行他不是修出",
+      "to": "就变成了知解了。所以说，修行它不是修出",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "东西来的，他只是在一切的始终。都不做不着见色，不注射纹身，不住声觉",
+      "to": "东西来的，它只是在一切时中都不住不着：见色不住色，闻声不住声，觉",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "知，不住在之上。也就是",
+      "to": "知不住在知见上。也就是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "缓中积极资金。也就是这一道，它是怎么",
+      "to": "唤作节节支解。 也就是这一刀一刀，它是怎么",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "那就是一道。当我们的",
+      "to": "那就是一刀。当我们的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "那也就是叨叨不停",
+      "to": "那也就是刀刀不停",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "一节一节的给自己开了。可怜的",
+      "to": "一节一节地给自己砍了。可怜的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "世界。不够亲近。其实从头",
+      "to": "世界不够清净。其实从头",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "本性。所以格力王和冷肉县人。他从来",
+      "to": "本性。所以歌利王和忍辱仙人，他从来",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "云则如仙人人士不合，更有结节肢解，不可一",
+      "to": "云：祗如仙人忍时，不合更有节节支解。不可一",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "心不忍也思。云。你做无声界冷如解，无求解。总是伤身",
+      "to": "心不忍也。 师云：你作无生见、忍辱解、无求解，总是伤损。",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这一位学生，他听了上面主思的这一段，看似以后，他的",
+      "to": "这一位学人，他听了上面祖师的这一段开示以后，他的",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "忍辱，一半再不忍辱吧",
+      "to": "忍辱，一半在不忍辱吧",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "却当成了施法了，他以",
+      "to": "却当成了实法了，他以",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "有一个人。总得有一个不仁。祖师说，你在做无声界稔，如解无求解",
+      "to": "有一个人在忍，有一个不忍。祖师说：你作无生见、忍辱解、无求解",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "总是在伤神伤身。我们要注",
+      "to": "总是在伤损。我们要注",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "否定这个五声，他也不是",
+      "to": "否定这个无生，他也不是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "否定这个。无论如何，祖师他只",
+      "to": "否定这个忍辱，祖师他只",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "斥这个学生，你将无声却当成了",
+      "to": "斥这个学人：你将无生却当成了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "个见解，把冷如。当成了一",
+      "to": "个见解，把忍辱当成了一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "它是在讲武生，讲冷落。因为这些",
+      "to": "它是在讲无生、讲忍辱，因为这些",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是这个学问倒好，他虽",
+      "to": "是这个学人倒好，他虽",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是一个无名。所以这个学生。他又变成了一个隔离网，在损伤自",
+      "to": "是一个无明。所以这个学人，他又变成了一个歌利王，在损伤自",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "所以同学们。他这样",
+      "to": "所以同修们，他这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "虽然在财中道理。能够",
+      "to": "虽然禅宗道理能够",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "何的佛法彩礼。都不能够",
+      "to": "何的佛法禅理，都不能够",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "丝一毫的铸造。云。先人被狗时吓住痛苦，又因此中无受",
+      "to": "丝一毫的住着。 云：仙人被割时，还知痛否？又云：此中无受",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是谁受痛之云？你既不痛，出头来你个什么？我们看这个学生他还不罢",
+      "to": "是谁受痛？ 师云：你既不痛，出头来觅个甚么？ 我们看这个学人，他还不罢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "接着又问朱4，他说先人他在被",
+      "to": "接着又问祖师。他说：仙人他在被",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "说没有受咒，那到底是",
+      "to": "说没有受者，那到底是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "看这个学生。他已经彻底的迷到了这",
+      "to": "看这个学人，他已经彻底地迷到了这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "因为这个通不通，它根本不",
+      "to": "因为这个痛不痛，它根本不",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是这个学生呢。他偏偏",
+      "to": "是这个学人呢，他偏偏",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是专门会被这些文字",
+      "to": "是专门会在这些文字",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "故事、这些字字节节上去",
+      "to": "故事、这些枝枝节节上去",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "以这个学生他问注释了此中无受",
+      "to": "以这个学人他问祖师：此中无受",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "无我无受宙，那么这个冷如仙人，他也",
+      "to": "无我、无受者，那么这个忍辱仙人他也",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是因为忍如霰冷，他轻胜了无我无",
+      "to": "是因为忍辱仙人他亲证了无我、无",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他就不生气。一念的诚信，那这样子才是叫做真的冷如这个冷如他不是自己",
+      "to": "他就不生起一念的嗔恨，那这样子才是叫作真的忍辱。这个忍辱，它不是自己",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "不生气，一念成成型，他是已经",
+      "to": "不生起一念嗔恨，他是已经",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "无我。也无七个州，也没有被",
+      "to": "无我，也无切割他的人，也没有被",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个地方，主师就斩钉",
+      "to": "这个地方，祖师就斩钉",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "痛，出头来一个什么？就",
+      "to": "痛，出头来觅个什么？就",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "道本心是吾受的，没有",
+      "to": "道本心是无受的，没有",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个学生他从开头",
+      "to": "这个学人他从开头",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他都在问先人，问格力王，问人不能问通不通。他问了这",
+      "to": "他都在问仙人、问歌利王、问忍不忍、问痛不痛。他问了这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "心，这就是格力王，他没有",
+      "to": "心，这就是歌利王，他没有",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "以这位学生他这样一",
+      "to": "以这位学人他这样一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "祖师，他的学生就指出来",
+      "to": "祖师给学人就指出来",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "你用刀割减自己老半",
+      "to": "你用刀割截自己老半",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "着这把刀。稔如先人，他本来",
+      "to": "着这把刀？忍辱仙人，他本来",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "果有一念身心动念，向外驰求建设纹身，这样升起一个分",
+      "to": "果有一念生心动念，向外驰求，见色闻声，这样生起一个分",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "的一念悟跟迷的自己。问燃灯佛授记位在500C中，500CY。也就是又",
+      "to": "的一念悟与迷的知见。 问：然灯佛授记，为在五百岁中，五百岁外？ 也就是又",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "一位学人特在夺金的时候得到了金刚",
+      "to": "一位学人，他在读经的时候读到了《金刚",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他看到了市政说自己过去500世中，这人如仙人，无我",
+      "to": "他看到了世尊说自己过去五百世中作忍辱仙人，无我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "世尊说以舍无有法得",
+      "to": "世尊说“以实无有法得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "藐三菩提，自古燃灯佛与我授记",
+      "to": "藐三菩提，是故然灯佛与我受记",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "所以得到这个地",
+      "to": "所以读到这个地",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "的心里就升起了这样",
+      "to": "的心里就生起了这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "他的这个受记到底是在500C修行之中受的技能，还是在500C修行结束",
+      "to": "他的这个授记，到底是在五百世修行之中受的记，还是在五百世修行结束",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "后另外再设计的？我们看这个雪人，他把佛",
+      "to": "后另外再授记的？我们看这个学人，他把佛",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "束的时候最受气的。我们看这个学生他问的全",
+      "to": "束的时候才授记？我们看这个学人，他问的全",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是在时间线上，故事的线上在计较",
+      "to": "是在时间的相上、故事的相上在计较",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个梦中的问题。实相给说破了，诗云五百岁中不得受记，所以受记者。你本",
+      "to": "这个梦中问题的实相给说破了。 师云：五百岁中不得授记。所言授记者，你本",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "定不忘不受有为，不取",
+      "to": "定不忘，不失有为，不取",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "提，但以了是啡事，也不出500岁外。别的手机也不于500C中的手机",
+      "to": "提，但以了世非世，亦不出五百岁外别得授记，亦不于五百岁中得授记。",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "不要在500C中去找一个设计师，为什么呢",
+      "to": "不要在五百世中去找一个授记。为什么呢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "只要还在任，这个500是1种。这个时间就有一个",
+      "to": "只要还在认这个五百世中，在这个时间里就有一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "个所得的受寂寥。如果是这",
+      "to": "个所得的授记。如果是这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "话，这个我想就晚然呈现出来了。稔如先人，他之所",
+      "to": "话，这个我相就宛然呈现出来了。忍辱仙人，他之所",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "外呢？所以500岁中在你设计找一个受祭，那也是了",
+      "to": "外呢？所以在五百岁中，你再去找一个授记，那也是了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "所言受记者，你本",
+      "to": "所言授记者，你本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是真正的设计呢？这个手机不是说我",
+      "to": "是真正的授记呢？这个授记不是说我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "个东西。叫做设计。所谓的这个受记，它就是",
+      "to": "个东西，叫作授记。所谓的这个授记，它就是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "我们自己朋友的这个本",
+      "to": "我们自己本有的这个本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "以古人讲中受集是自己给自己的受集，就是当识",
+      "to": "以古人讲，真授记是自己给自己的授记，就是当识",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "一刻。一切始终都是在收集当中。不说有为，不取",
+      "to": "一刻，一切时中都是在授记当中。 不失有为，不取",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "提。所谓不说有为，就是不坏世间事项",
+      "to": "提。 所谓“不失有为”，就是不坏世间四相，",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "也就是时间像常驻，就是该休的还是休息，该行的还",
+      "to": "也就是世间相常住，就是该修的还是修，该行的还",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "日在修行，且不只取一个。我",
+      "to": "日在修行，却不执取一个“我",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "提而不取，乃这样子是名为无修枝修无证之",
+      "to": "提而不取，那这样子是名为无修之修、无证之",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "就是本不是菩提，也不取菩提。怎样子践行，得到之后自自",
+      "to": "就是本不失菩提，也不取菩提，这样子见性得道之后自自",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "去找一个时间出来。也不是把540修行都给",
+      "to": "去找一个世间出来，也不是把五百世修行都给",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是啡是的人，他虽然身体在500岁当中，但",
+      "to": "了世非世的人，他虽然身体在五百岁当中，但",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "心却不被500C所困。这正",
+      "to": "心却不被五百世所困。这正",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "经常讲的遇人所是无视镶的这样一个主角。也不出500C外别的设计，也不于500C中的设计祖师",
+      "to": "经》常讲的“于尔所事无四相”的这样一个注脚。 亦不出五百岁外别得授记，亦不于五百岁中得授记。 祖师",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "如果说在500CC以外，另外有一个受记得，那也是不",
+      "to": "如果说在五百世以外另外有一个授记，那也是不",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "结束以后受祭，那受记就成了",
+      "to": "结束以后授记，那授记就成了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "所以终也不住，外也不足也不是中，也不是外，受记就不落在两",
+      "to": "所以中也不住，外也不住，也不是中，也不是外，授记它不落在两",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "能够彻底的执着圆满，再也",
+      "to": "能够彻底地知足圆满，再也",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "多次，多少结束，说将来成",
+      "to": "多次多少劫数，说将来成",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "路，也就是王爷只提空拳诳小",
+      "to": "路，也就是“黄叶止啼，空拳诳小",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "云了事山鸡相不可得，一副思云无依法可得。在",
+      "to": "云：了世三际相，不可得已否？ 师云：无一法可得。 在",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "候，这个学生他接着又",
+      "to": "候，这个学人他接着又",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "意思是了得过去现在未来3G之下都不可得",
+      "to": "意思是，了达过去、现在、未来三际之相都不可得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "师回答，无依法可得",
+      "to": "师回答：无一法可得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是学人如故则是认为这个30不可得。还",
+      "to": "是学人如果这样认为，这个三世不可得，还",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "可能在学生的心里还",
+      "to": "可能在学人的心里还",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "在未来三级不可得，是",
+      "to": "在、未来三际不可得，是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "也不可得，受嫉的佛也不可得，被受嫉的人也不",
+      "to": "也不可得，授记的佛也不可得，被授记的人也不",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "也不可得。离这个不可",
+      "to": "也不可得，连这个不可",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个学生他想安利一个三计不可得来",
+      "to": "这个学人他想安立一个“三际不可得”来",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "给这个学生留有一丝",
+      "to": "给这个学人留有一丝",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "故言频经540前后即市场。诗云，540成员当之优势县人故兰登受击时，实无少",
+      "to": "故言频经五百世，前后极时长？ 师云：五百世长远，当知犹是仙人。故然灯授记时，实无少",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "得。这个学生他还是在",
+      "to": "得。 这个学人他还是在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "又经历过伍佰诗前后才能够得阮登佛受记呢",
+      "to": "又经历过五百世前后，才能够得燃灯佛授记呢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "明他还是信任。意思是说明他这",
+      "to": "明他还是仙人。意思是说，说明他这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "是他真正的已经受记了，那就",
+      "to": "是他真正地已经授记了，那就",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "些所谓的500年也好，五百世也好，吴良杰也好，他只是在迷",
+      "to": "些所谓的五百年也好，五百世也好，无量劫也好，它只是在迷",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "有这么个540，这么个长、这么个圆。如果当他",
+      "to": "有这么个五百世，这么个长、这么个远。如果当他",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "这个心灯。兰灯佛他就",
+      "to": "这个心灯。燃灯佛他就",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "自己的本质，是我们自信的一个智",
+      "to": "自己的本心，是我们自性的一个智",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "智慧之心，造就了自己本",
+      "to": "智慧之心，照见了自己本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "子假名叫做燃灯佛在收集。所以哪里",
+      "to": "子假名叫作燃灯佛在授记。所以哪里",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "导我们去表达思想",
+      "to": "导我们去了达实相。",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "如果从自信上讲。燃灯佛跟佛受记这一个事情，他从来没有",
+      "to": "如果从自性上讲，燃灯佛给佛授记这一个事情，它从来没有",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "么时候不再受气呢？所以说",
+      "to": "么时候不在授记呢？所以说",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "什么时候受祭的佛成佛的早我晚",
+      "to": "什么时候授记的，佛成佛得早或晚",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "有这五百是这么个时",
+      "to": "有这五百世这么个时",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "长度。这样是当值，这样是最多。还犹如是",
+      "to": "长度，这样就是“当知犹是仙人”，还犹如是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "个还没有受记的这样",
+      "to": "个还没有授记的这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "已经将这个衣服全部都放下了也无法可得了",
+      "to": "已经将这一切法全部都放下了，也无一法可得了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
+    },
+    {
+      "from": "们自己在设计。好，我们今",
+      "to": "们自己在授记。 好，我们今",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 32,
+      "learned_version": "6.29"
     }
   ]
 }
