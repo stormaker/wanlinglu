@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.29",
-    "date": "2026-11-09",
-    "source": "黄檗祖师《宛陵录》第 1-32 讲 ASR 与人工精校差异归纳",
+    "version": "6.30",
+    "date": "2026-11-18",
+    "source": "黄檗祖师《宛陵录》第 1-33 讲 ASR 与人工精校差异归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 降序替换；同优先级时上下文锚定规则优先，锚定规则再按 from 长度降序，未标记历史规则保持词典顺序",
-    "total_entries": 6918,
+    "total_entries": 7060,
     "changelog": [
       {
         "version": "1.0",
@@ -198,15 +198,20 @@
         "version": "6.29",
         "date": "2026-11-09",
         "note": "L32 人工终校回流 167 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；保留 feedback_training_history；L1-31 输出逐字不变。"
+      },
+      {
+        "version": "6.30",
+        "date": "2026-11-18",
+        "note": "L33 人工终校回流 142 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；保留 feedback_training_history；L1-32 输出逐字不变。"
       }
     ],
     "feedback_training": {
-      "lecture": 32,
-      "asr_sha256": "c8e807dcb9314532e216e3d254512cee6af8c03b79c216c1882f3e7cbd7ceb9d",
-      "gold_sha256": "5f0918d9a5a0b7506263d69b35a6c54095635165c0b1793984c650ceab188c5a",
-      "decisions_sha256": "2b9d05f441d0e767be8d45e6c03c2498fa6c1989456b1e2e5095291d672e95a8",
-      "diff_sha256": "0cc1e0727cfb9b338849f1726e7ca53a1ec790fd65b437dc2eb88d5247500b26",
-      "baseline_sha256": "c4ea5882dbacca3d8df7d4c916f442952048f7e5f7155ede7de175dbd6221fb2"
+      "lecture": 33,
+      "asr_sha256": "7675eebc4e1c4f759fe3111aa975047d232121b69ddcea3cdbf2c40f26234f92",
+      "gold_sha256": "14edd484ac8a4c524d6300f9b52ebf945552543a96da734b63d46b44c2355176",
+      "decisions_sha256": "2cccc959315acc8b0de88b36ecd9ae2c74f9cc6a07909f3fde76d220ea4453ed",
+      "diff_sha256": "cb671cdf6e753f23b7e35fbbe518965df81cf1da8be59cb380951dc17256f0d6",
+      "baseline_sha256": "74fb73dab9fa6ebfdb70a28d91fdeb8df9dcb330cee82d4f2a25f0f7dad6271b"
     },
     "feedback_training_history": [
       {
@@ -240,6 +245,14 @@
         "decisions_sha256": "2b9d05f441d0e767be8d45e6c03c2498fa6c1989456b1e2e5095291d672e95a8",
         "diff_sha256": "0cc1e0727cfb9b338849f1726e7ca53a1ec790fd65b437dc2eb88d5247500b26",
         "baseline_sha256": "c4ea5882dbacca3d8df7d4c916f442952048f7e5f7155ede7de175dbd6221fb2"
+      },
+      {
+        "lecture": 33,
+        "asr_sha256": "7675eebc4e1c4f759fe3111aa975047d232121b69ddcea3cdbf2c40f26234f92",
+        "gold_sha256": "14edd484ac8a4c524d6300f9b52ebf945552543a96da734b63d46b44c2355176",
+        "decisions_sha256": "2cccc959315acc8b0de88b36ecd9ae2c74f9cc6a07909f3fde76d220ea4453ed",
+        "diff_sha256": "cb671cdf6e753f23b7e35fbbe518965df81cf1da8be59cb380951dc17256f0d6",
+        "baseline_sha256": "74fb73dab9fa6ebfdb70a28d91fdeb8df9dcb330cee82d4f2a25f0f7dad6271b"
       }
     ]
   },
@@ -52776,6 +52789,1284 @@
       "context_anchored": true,
       "source_lecture": 32,
       "learned_version": "6.29"
+    },
+    {
+      "from": "一起继续学习王博段忌祖师的宛陵路。问，叫中云霄，我一级颠倒侠，不利生计或发生者如何？有位学生他办出了楞严经这两句话",
+      "to": "一起继续来学习黄檗断际祖师的《宛陵录》。 问：教中云“销我亿劫颠倒想，不历僧祇获法身”者，如何？有位学人，搬出了《楞严经》的这两句话",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "话是出自人眼睛的，消我一劫颠倒想，不利升级或发生",
+      "to": "话是出自《楞严经》的“销我亿劫颠倒想，不历僧祇获法身",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "三大阿僧姐姐的漫长修行了，当下就能",
+      "to": "三大阿僧祇劫的漫长修行，当下就能",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "修行三大圣境界才能够成佛",
+      "to": "修行三大阿僧祇劫才能够成佛",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "怎么扔眼睛上？他又说不激烈升级。就能够获",
+      "to": "怎么《楞严经》上又说不经历僧祇就能够获",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "雪人，他把阿森吉杰",
+      "to": "学人，他把阿僧祇劫",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "以这个学生他所问的问",
+      "to": "以这个学人所问的问",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "告诉你。你竟很好杀机的休息。也证不得",
+      "to": "告诉你，你尽恒河沙劫地修行也证不得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "这个三大二十几节讲一下",
+      "to": "这个“三大阿僧祇劫”讲一下",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "阿森集结它的真正的意",
+      "to": "阿僧祇劫，真正的意",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "可思议，是理性意识",
+      "to": "可思议，是离心意识",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "呢？这个阿森几节他在什么地",
+      "to": "呢？这个阿僧祇劫在什么地",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "生，所谓的安生结节那也就消失",
+      "to": "生，所谓的阿僧祇劫也就消失",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "放不下修正的念头",
+      "to": "放不下修证念头",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "眼下一年，邓见真如本性",
+      "to": "言下一念，顿见真如本性",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "找一个阿森集结，到哪里去寻觅一个符？再说这个所有所震得。这个法",
+      "to": "找一个阿僧祇劫，到哪里去寻觅一个佛？再说这个“有所证得”，这个法",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "我们本质句子的这个信",
+      "to": "我们本自具足的这个性",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "要修、我要正、我要成佛",
+      "to": "要修、我要证、我要成佛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "以祖师说，静恒善皆不得。不是",
+      "to": "以祖师说：尽恒沙劫不得。不是",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "因为旺心不息，积极休息。挤挤。都在生死",
+      "to": "因为妄心不息，劫劫修行，劫劫都在生死",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "这个未来星是不可得",
+      "to": "这个未来心是不可得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "禅宗邓门的一个加分",
+      "to": "禅宗顿门的一个家风",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "光狂心顿，西西即是菩提",
+      "to": "光，狂心顿歇，歇即是菩提",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "获得法身，知了见性者，有时三层教子及待机台也",
+      "to": "获得法身，直了见性者，犹是三乘教之极谈也",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "我不要塞到阿森集结",
+      "to": "我不要三大阿僧祇劫",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "有此三臣，教子即台",
+      "to": "犹是三乘教之极谈也",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "破，我们立即在建修",
+      "to": "破我们历劫渐修",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "悟了，我见信了",
+      "to": "悟了”“我见性了",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "所谓倾城一念无明月，蝎思明",
+      "to": "所谓“情存一念悟，宁越昔时迷",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "也是一个劲。金刚经加反手有下，皆是虚妄",
+      "to": "也是一个境。《金刚经》讲：凡所有相，皆是虚妄",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "如人饮水，仍然自知",
+      "to": "如人饮水，冷暖自知",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "子也都。不利了",
+      "to": "子也都不立了",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "如果还有一个物的见解在",
+      "to": "如果还有一个悟的见解在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "师西来的义子。毫不相干。在祖师的中文之下，见性",
+      "to": "师西来的意旨毫不相干。在祖师的宗门之下，见性",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "身可获，故接受不了。以教中收",
+      "to": "身可获故，皆属不了义教中收",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那通通收归于不良一角",
+      "to": "那统统收归于不了义教",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那么什么叫做了意呢？什么叫做不了意呢？所谓的两翼，就是檐下穷尽，更无胜法。所谓的不聊医，那就是随顺众生更替，还留一个",
+      "to": "那么什么叫作“了义”呢？什么叫作“不了义”呢？所谓的“了义”，就是言下穷尽，更无剩法。所谓的“不了义”，那就是随顺众生根器，还留一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "众生的执着是有，佛就是有个法身",
+      "to": "众生执着实有，佛就说有个法身",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "将来可以挣得",
+      "to": "将来可以证得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "说这是金服，你不要哭",
+      "to": "说：这是金子，你不要哭",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "哭了。这一批王爷是真正的精致吗？当然不",
+      "to": "哭了。这一片黄叶是真正的金子吗？当然不",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "还瞅着这批王爷子",
+      "to": "还守着这片黄叶子",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "一切不了解。的一个根本",
+      "to": "一切不了义的一个根本",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那么这个发生便是身外",
+      "to": "那么这个法身便是身外",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "个能获得自己，有一个所获得法身，那么就能所对立对待晚然。那正是生命性的行楚",
+      "to": "个能获得的自己、有一个所获得的法身，那么能所对立，对待宛然，那正是生灭心的行处",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "这哪里是真正的发生了？所谓的法身，它是无形无",
+      "to": "这哪里是真正的法身呢？所谓的法身，是无形无",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "当下存档，无心知道",
+      "to": "当下承当，无心是道",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "翁。建发登了组。见祖师if",
+      "to": "问：见法顿了者，见祖师意否",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "有一个学生，他问祖师，他说听说。顿",
+      "to": "有一个学人问祖师说：听说顿",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "他所谓的剑法瞪了。其实他大部分都是从京郊里面，从文",
+      "to": "他所谓的见法顿了，其实大部分都是从经教里面、从文",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "听扇子是说明心见性",
+      "to": "听善知识说“明心见性",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "其实。都是字节上的一个等量。都是他从意识性里面分别领会",
+      "to": "其实都是知解上的一个顿了，都是他从意识心里分别领会",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "自己真正的清正道德。亲自误导的，所以叫下巴这一种误触叫做如雷彩",
+      "to": "自己真正亲证到的、亲自悟到的。所以教下把这一种悟处叫作如来禅",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "下的祖师才。恰恰的这一个明",
+      "to": "下的祖师禅，恰恰这一个明",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "诗云，主思心测徐琨怀",
+      "to": "师云：祖师心出虚空外",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "方世界都藏在虚空里",
+      "to": "方世界都装在虚空里",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "界以内，十八届当中。又想去寻找祖师的新意识，那是找不到的",
+      "to": "界以内、十法界当中，要想去寻找祖师的心意识，是找不到的",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "们的思维国度里面，那",
+      "to": "们的思维卜度里面，那",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "自己的直觉去。体会主时代E",
+      "to": "自己的知解去体会祖师的意",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "我们还在去疑惑，还在",
+      "to": "我们还在起疑惑，还在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "今年著作的祖师的意义到底是什么样",
+      "to": "一念住着在“祖师的意到底是什么",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "我们疫情，疫情还在",
+      "to": "我们疑情还在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "个门路。有有B界，那就有",
+      "to": "个门路。有边界，那就有",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "就有门可落。这就是。有违法的一种",
+      "to": "就有门可入。这就是有为法的一种",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "师云吴献祭持戒数量对待自罚。主持回答说。说有限制也好，说无限制也好。这些",
+      "to": "师云：有无限剂，此皆数量对待之法。祖师回答说，说有限剂也好，说无限剂也好，这些",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "量的。对待执法。与解脱",
+      "to": "量的对待之法，与解脱",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "法呢？就是由于无对边与无边，对线与无限队。这些都是",
+      "to": "法呢？就是有与无对，边与无边对，限与无限对。这些都是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "边无边这个衬衫可以称量的",
+      "to": "边、无边这杆秤上可以称量的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "去称一个阴森一样。阴森是称不出",
+      "to": "去称一个音声一样，音声是称不出",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "师就说有献祭不对，无限极也不对，这",
+      "to": "师就说：有限剂不对，无限剂也不对，这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "主持人，千非有限量",
+      "to": "祖师心且非有限量",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "量，非非有限量，一绝对故",
+      "to": "量，非非有无限量，以绝待故",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "泥芯接触洞念结关",
+      "to": "拟心即错，动念即乖",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "拿着这些话磊做烧酒",
+      "to": "拿着这些话来做扫帚",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "能出得三成教外真换做阐述。就是接着说，像",
+      "to": "能出得三乘教外，争唤作禅师？祖师接着说：像",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "三层教法的文字字节",
+      "to": "三乘教法的文字知解",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "文思修的吃第名相义",
+      "to": "闻思修的次第，名相义",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "休闲沉重的一个残忍",
+      "to": "修习禅宗的禅人",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "不是他这样讲，确",
+      "to": "祖师这样讲，确",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "一个真正在宣传的人",
+      "to": "一个真正学禅的人",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "与中蒙的实现。有相应",
+      "to": "与宗门的实相有相应",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那些自建观念、法治",
+      "to": "那些知见、观念、法执",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "说明他就还进不了真正的。重了，所以才重重的。就像。是一块很神奇的一块橡皮。把从",
+      "to": "说明他还进不了真正的宗门。 所以，禅宗真的就像一块很神奇的橡皮，把从",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "也包括大成辽仪经典里对",
+      "to": "也包括大乘了义经典里对",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "得以。开始弱于中文",
+      "to": "得以开始入于宗门",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "分明相如道一等，学才莫取次。旺盛意见",
+      "to": "分明向汝道，一等学禅，莫取次妄生异见",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "不要去刺，不要妄生意见",
+      "to": "不要取次，不要妄生异见",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "生念了。在黏黏住着了一年，接着一年，一层一层把自己给踩进去了，把",
+      "to": "生念了，在念念住着了；一念接着一念，一层一层把自己给缠进去了，把",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "古人讲无多歧之见着下求菩提，这",
+      "to": "古人讲：无端起知见，着相求菩提。这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "想法。这些事件、这些问题",
+      "to": "想法、这些知见、这些问题",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "些问题知件里面打转",
+      "to": "些问题、知见里面打转",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "面那个学论，他就从剑法定了，一直问到有限给付，一问接着",
+      "to": "面那个学人，他就从见法顿了，一直问到有限剂否，一问接着",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "如人饮水，仍然自治区",
+      "to": "如人饮水，冷暖自知",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "用言语，用字节，那是没有",
+      "to": "用言语，用知解，那是没有",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "所以主使他千言万语",
+      "to": "所以祖师千言万语",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "一句，你自己去也",
+      "to": "一句：你自证去也",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "行也是惨，坐也是才女，墨动静体现黯然",
+      "to": "行亦禅，坐亦禅，语默动静体安然",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "就叫活的注释。如果心一",
+      "to": "就叫活的祖师。如果心一",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "这样子性与下就割裂成两件了",
+      "to": "这样子性与相就割裂成两截",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "不生意见，不断妄想",
+      "to": "不生异见，不打妄想",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "一切始终自信自如",
+      "to": "一切时中自性自如",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "做不到念念不忘，做不到不生一见",
+      "to": "做不到念念不异、做不到不生异见",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "样子就不迷轮回生死",
+      "to": "样子就不免轮回生死",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "来，念念不忘，念念不住",
+      "to": "来，念念不异，念念不住",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "下就已经处于轮回",
+      "to": "下就已经出于轮回",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "破我们的肢解，到扫除",
+      "to": "破我们的知解，到扫除",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "里念念不忘平常日用",
+      "to": "里念念不异，平常日用",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "同情我们。要维持去尊重",
+      "to": "同修们，要唯此尊重",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "问佛生无为，不堕",
+      "to": "问：佛身无为，不堕",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "数，何故佛生舍利，八斛",
+      "to": "数，何故佛身舍利八斛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "道理。但是像还是归向。把象与佛法分成两级了。从他的",
+      "to": "道理，但是相还是归相，把相与佛法分成两截了。从他的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "然在说法声无下。但是他的",
+      "to": "然在说法身无相，但是他的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那个有像的佛。有效的舍利",
+      "to": "那个有相的佛、有相的舍利",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "诗云，你作如是见，只见假手里不减震慑力。祖师他在这个地方，他也不跟这个学生去辩论，八虎四的舍利子",
+      "to": "师云：你作如是见，祇见假舍利，不见真舍利。祖师在这个地方，也不跟这个学人去辩论“八斛四斗的舍利子",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "打碎。所以合适的说，你这样",
+      "to": "打碎。所以呵斥他说：你这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "那什么才是真实力呢？在我们",
+      "to": "那什么才是真舍利呢？在我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "我们的自信利己不坏",
+      "to": "我们的自性历劫不坏",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "也就是舍利佛拈花嘉实微笑。他传",
+      "to": "也就是释迦佛拈花，迦叶微笑。他传",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "就是一个震慑力，所以震慑力他就在我们",
+      "to": "就是一个真舍利。所以真舍利就在我们",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "经烧过的裹头去琢磨",
+      "to": "经烧过的骨头去琢磨",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "原设立维持朋友为否功勋是云非是本有一非功勋",
+      "to": "云：舍利为是本有，为复功勋？师云：非是本有，亦非功勋",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "但尽凡情，别无甚解",
+      "to": "但尽凡情，别无圣解",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "念其即觉，觉之即无不得妄想",
+      "to": "念起即觉，觉之即无，不打妄想",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "云，若非朋友，又非功勋",
+      "to": "云：若非本有，又非功勋",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "魏联，魏联，魏京，巾帼长城",
+      "to": "唯炼唯精，金骨常存",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "来这个学生家。主席，我刚才问",
+      "to": "来。这个学人讲：祖师，我刚才问",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "金色的果头千年不",
+      "to": "金色的骨头千年不",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "口就呵斥。之奈何云。你作如此见解，甄嬛着血残忍，你见虚空曾有过佛，诸佛心同虚空，迷什么国？就是说你",
+      "to": "口就呵斥。师乃呵云：你作如此见解，争唤作学禅人？你见虚空曾有骨否？诸佛心同太虚，觅什么骨？就是说：你",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "站在一个见闻接字上问东问西",
+      "to": "站在见闻觉知上问东问西",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "无国、无弱、无生无灭",
+      "to": "无骨无肉，无生无灭",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "自己给问到了。有人要",
+      "to": "自己给问倒了。 有人要",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "云，如今建有舍利，此事合法。诗云，此中你妄想心生，即将设立",
+      "to": "云：如今见有舍利，此是何法？师云：此从你妄想心生，即见舍利",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "心若止泄，此向有自望",
+      "to": "心若止歇，此相就自亡",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "这两个生命家风动哈斯反动",
+      "to": "跟两个僧人讲“幡动还是风动",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "神通妙用向好光明。只",
+      "to": "神通妙用、相好光明，只",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "佛是三大二圣集结修成的佛",
+      "to": "佛是三大阿僧祇劫修成的，佛",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "在剑上，在练剑，在头上、在案头",
+      "to": "在见上立见，在头上安头",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "见自信的这个念头",
+      "to": "见自性的念头",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "清清楚楚，林林逋妹那是什么？那就是征服，那就是真",
+      "to": "清清楚楚、灵灵不昧，那是什么？那就是真佛，那就是真",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "不加外求，本自具者",
+      "to": "不假外求，本自具足",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "是当我们林觉不昧，十",
+      "to": "是当我们灵觉不昧，十",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
+    },
+    {
+      "from": "扇子是同修，吉祥如意，清风贺喜",
+      "to": "善知识同修，吉祥如意，清风合十",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 33,
+      "learned_version": "6.30"
     }
   ]
 }

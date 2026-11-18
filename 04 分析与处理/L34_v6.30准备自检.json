@@ -1,0 +1,22 @@
+{
+  "lecture": 34,
+  "state": "自动粗校完成，待逐条规则复核、原典核对、逐段AI校对及听音人工终校",
+  "dictionary_version": "6.30",
+  "proofreader_version": "1.16",
+  "dictionary_sha256": "f883949df26970168dfd5c2571829abc50c05acf641c5c92b97b401d7b624156",
+  "asr_sha256": "386273673661815f3a6c60967135674949eb64eae4f5e3455f644afec5710e24",
+  "input_identity": [
+    "386273673661815f3a6c60967135674949eb64eae4f5e3455f644afec5710e24",
+    []
+  ],
+  "timestamp_blocks": 72,
+  "triggered_rules": 25,
+  "replacements": 67,
+  "warning_rules": 14,
+  "warning_replacements": 49,
+  "new_l33_rules_triggered": 0,
+  "same_output_as_v6_29": true,
+  "audio_reviewed": false,
+  "source_reviewed": false,
+  "human_final": false
+}

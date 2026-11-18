@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-18",
+  "scope": "L33回流与L34交付文档同步",
+  "dictionary_version": "6.30",
+  "dictionary_rules": 7060,
+  "proofreader_version": "1.16",
+  "training_lectures": "L1–33",
+  "latest_ai_draft": 34,
+  "pending_audio_groups": 29,
+  "audio_reviewed": false,
+  "human_final_l34": false,
+  "software_tests": "沿用L33回流记录：103项，99通过，4项既有跳过；文档同步未重跑",
+  "evidence_hashes_checked": 29,
+  "evidence_hash_mismatches": [],
+  "local_links_checked": 145,
+  "missing_links": [],
+  "documents": {
+    "README.md": "e62f1fbc9d74a2c4e96bf6ba96f8f189ce2e026bacbafe954e5e7a40c00aca0d",
+    "项目指南.md": "7e94e5bb49fc175002f7cb080f164c220c6760dc613101b477026d37eecb7057",
+    "CLAUDE.md": "76b09ae60f389f4d7b19006d5d87d6a7344ec765c3c1c7143e0829120174e5dc",
+    "04 分析与处理/README.md": "90ed1b81cf624502cb44188802e7b1d6f39df1b01c3f00a84d3ffce919c9143c",
+    "04 分析与处理/工作进度_收工记录_2026-11-18.md": "19c0e7793644b59e624bc8169ce0827ea7767b844cf852c028e6e57064d6eeb7",
+    "04 分析与处理/项目状态历史快照_2026-10-24至2026-11-09.md": "530e100822a5fa10d8820a9b76d9a7c9921a1c906fc7d92e98a18d0192ee4617"
+  },
+  "git_delivery": "用户已要求commit并push origin/main；结果以Git历史及远程分支为准",
+  "deployment": "本轮无网页部署"
+}

@@ -30,6 +30,26 @@ class FeedbackReportTests(unittest.TestCase):
                 'gold_sha256': 'b'*64, 'decisions_sha256': 'c'*64}}
         report = asr_proofread.make_report({}, [], [], 0, meta)
         self.assertNotIn('当前输入关系', report)
+        self.assertNotIn('本输入为训练集复跑', report)
+
+    def test_unseen_input_does_not_claim_training_fit(self):
+        meta = {'feedback_training': {'lecture': 33, 'asr_sha256': 'a'*64,
+                'gold_sha256': 'b'*64, 'decisions_sha256': 'c'*64}}
+        report = asr_proofread.make_report({}, [], [], 0, meta, {'sha256': 'd'*64})
+        self.assertNotIn('本讲回归相似度属于训练拟合', report)
+        self.assertNotIn('本输入为训练集复跑', report)
+        self.assertIn('不能推定新讲准确率', report)
+
+    def test_earlier_training_uses_its_own_gold_hash(self):
+        latest = {'lecture': 33, 'asr_sha256': 'a'*64,
+                  'gold_sha256': 'b'*64, 'decisions_sha256': 'c'*64}
+        earlier = dict(latest, lecture=32, asr_sha256='d'*64, gold_sha256='e'*64)
+        report = asr_proofread.make_report({}, [], [], 0,
+                {'feedback_training': latest,
+                 'feedback_training_history': [earlier, latest]}, {'sha256': 'd'*64})
+        self.assertIn('匹配训练真值：L32；人工稿 SHA-256：`' + 'e'*64, report)
+        self.assertNotIn('匹配训练真值：L33', report)
+        self.assertIn('本输入为训练集复跑', report)
 
 class AnchoredSourceReportTests(unittest.TestCase):
     def test_anchored_source_counts_only_triggered_rules(self):

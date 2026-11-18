@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.15
+宁波口音佛教讲经 ASR 自动校对工具 v1.16
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -32,6 +32,7 @@
 v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
 也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
 
+v1.16 按输入哈希展示实际匹配训练讲次及人工稿哈希；新讲报告不再误称本讲为训练拟合。
 v1.15 报告列出历讲上下文规则命中来源，避免混淆训练拟合与新讲泛化。
 v1.14 可选 meta.feedback_training_history 记录各回流讲次的训练输入哈希；
 输入 ASR 命中任一讲时报告为该讲训练集复跑，不再只比对最近一讲。
@@ -400,10 +401,11 @@ def make_report(
     feedback = dict_meta.get('feedback_training')
     if feedback:
         digest = input_meta.get('sha256')
+        matched = [item for item in
+                   [feedback] + (dict_meta.get('feedback_training_history') or [])
+                   if digest and item['asr_sha256'] == digest]
         if digest:
-            trained = [item['lecture'] for item in
-                       [feedback] + (dict_meta.get('feedback_training_history') or [])
-                       if item['asr_sha256'] == digest]
+            trained = sorted({item['lecture'] for item in matched})
             if digest == feedback['asr_sha256']:
                 relation = '与最近回流的训练ASR相同，属于训练集复跑'
             elif trained:
@@ -411,9 +413,14 @@ def make_report(
             else:
                 relation = '与最近回流的训练ASR不同，需独立原典与听音核对'
             lines.append(f'- 当前输入关系：{relation}。')
+        if matched:
+            for lecture, gold_hash in sorted({(item['lecture'], item['gold_sha256'])
+                                              for item in matched}):
+                lines.append(f'- 匹配训练真值：L{lecture}；人工稿 SHA-256：`{gold_hash}`。')
+            lines.append('- 本输入为训练集复跑；与上述人工稿比较的相似度属于训练拟合。')
         lines += [
-            f"- 最近人工反馈来源：L{feedback['lecture']}；本讲回归相似度属于训练拟合，不能推定新讲准确率。",
-            f"- 人工稿 SHA-256：`{feedback['gold_sha256']}`",
+            f"- 最近人工反馈来源：L{feedback['lecture']}；该讲回归相似度属于训练拟合，不能推定新讲准确率。",
+            f"- 最近反馈人工稿 SHA-256：`{feedback['gold_sha256']}`",
             f"- 审阅决策 SHA-256：`{feedback['decisions_sha256']}`",
             "",
         ]

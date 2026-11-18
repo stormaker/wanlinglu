@@ -1,0 +1,30 @@
+{
+  "lecture": 34,
+  "dictionary_version": "6.30",
+  "proofreader_version": "1.16",
+  "source_blocks": 72,
+  "reviewed_blocks": 72,
+  "aligned_blocks": 72,
+  "body_paragraphs": 83,
+  "asr_net_characters": 7110,
+  "body_net_characters": 6971,
+  "body_asr_ratio": 0.9804500703234881,
+  "pending_audio_groups": 29,
+  "scripture_excerpt_groups": 8,
+  "audio_reviewed": false,
+  "human_final": false,
+  "training_truth": false,
+  "coverage_note": "字数比、逐段文本审阅及字符定位不代表听音准确率",
+  "hashes": {
+    "02 语音稿/黄檗祖师_宛陵录_34_语音稿.md": "386273673661815f3a6c60967135674949eb64eae4f5e3455f644afec5710e24",
+    "04 分析与处理/回归测试输出/L34_AI校对稿.md": "e7c1a16c7a1d9d05b6b7603c5ea3a2789f194cce8741450e131012d242f433c2",
+    "处理脚本和语料/宁波口音佛教讲经_ASR词典.json": "f883949df26970168dfd5c2571829abc50c05acf641c5c92b97b401d7b624156",
+    "04 分析与处理/L34_原典核对.json": "0c223b1a582f8333614a67a0e02c73b6ec52fe8577cd644b40a51546171d3eb3",
+    "04 分析与处理/L34_原典核对.md": "1ac0e867d7b9a085169a949a4260b9d87194711e2ba88e3714d5706d8bd942ab",
+    "04 分析与处理/L34_AI校对分段审阅.tsv": "679dcf4eed40dbc27e1b83ddd777381095283610805af7e1e246309b34252bce",
+    "04 分析与处理/L34_AI校对分段核验.tsv": "c1df528cec1184bc05a6466647d1653150e6bd2dbff07ea1952d9b9eb9142656",
+    "04 分析与处理/L34_自动规则复核.tsv": "5a1ca490c0768c876b1d69484a1bbf43542f6e7dcfbc5cebd98856d33526f7d8",
+    "04 分析与处理/L34处理报告_AI校对.md": "b878eb27656d550cdcde473f112ca8d9aa79674d42f37b0b2e5a231197da62c7",
+    "04 分析与处理/_check_l34_draft.py": "5976ba131e213fc43c57afa55bb556c15344f2d7ca4359063cac3e6cfcf9fff3"
+  }
+}
