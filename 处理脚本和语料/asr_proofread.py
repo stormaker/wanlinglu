@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.16
+宁波口音佛教讲经 ASR 自动校对工具 v1.17
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -9,6 +9,7 @@
     python3 asr_proofread.py <input.txt> [output.txt] --overwrite-report
 
     python3 asr_proofread.py <input.txt> [output.txt] --dict-path <历史词典.json>
+    python3 asr_proofread.py <input.md> [output.txt] --new-lecture
 
 报告位置（v1.8 起）：
     默认写到输入同目录的 <输入名>_校对报告.md。若该文件已存在（已交付讲次
@@ -32,6 +33,7 @@
 v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
 也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
 
+v1.17 新讲首跑可用 --new-lecture，要求显式输入路径存在，并拒绝训练稿及跨讲重复稿。
 v1.16 按输入哈希展示实际匹配训练讲次及人工稿哈希；新讲报告不再误称本讲为训练拟合。
 v1.15 报告列出历讲上下文规则命中来源，避免混淆训练拟合与新讲泛化。
 v1.14 可选 meta.feedback_training_history 记录各回流讲次的训练输入哈希；
@@ -158,14 +160,15 @@ def resolve_input_path(input_path):
     return input_path, False
 
 
-def audit_input_identity(input_path):
+def audit_input_identity(input_path, *, payload=None):
     """计算输入 SHA-256，并查找同目录中其他讲次的逐字重复稿。
 
     同一讲次的 .txt/.md 双格式存档不视为误用；不同讲次之间
     哈希相同时返回预警清单，供新讲首跑前核对。
     """
     current = Path(input_path)
-    payload = current.read_bytes()
+    if payload is None:
+        payload = current.read_bytes()
     digest = hashlib.sha256(payload).hexdigest()
     lecture_match = re.search(r'_(\d+)_语音稿$', current.stem)
     lecture = lecture_match.group(1) if lecture_match else None
@@ -180,6 +183,13 @@ def audit_input_identity(input_path):
         if hashlib.sha256(candidate.read_bytes()).hexdigest() == digest:
             duplicates.append(str(candidate))
     return digest, duplicates
+
+
+def matching_feedback(dict_meta, digest):
+    feedback = dict_meta.get('feedback_training')
+    history = dict_meta.get('feedback_training_history') or []
+    return [item for item in ([feedback] if feedback else []) + history
+            if digest and item['asr_sha256'] == digest]
 
 
 def find_occurrence_contexts(text, needle, context_chars=18, limit=5):
@@ -313,7 +323,7 @@ def parse_cli(argv):
     """解析 argv[1:]：返回 (输入, 输出或 None, 选项 dict)。"""
     positional, options = [], {
         'report': False, 'report_path': None, 'overwrite_report': False,
-        'dict_path': None,
+        'dict_path': None, 'new_lecture': False,
     }
     index = 0
     while index < len(argv):
@@ -322,6 +332,8 @@ def parse_cli(argv):
             options['report'] = True
         elif arg == '--overwrite-report':
             options['overwrite_report'] = True
+        elif arg == '--new-lecture':
+            options['new_lecture'] = True
         elif arg in {'--report-path', '--dict-path'}:
             if index + 1 >= len(argv) or argv[index + 1].startswith('--'):
                 raise ValueError(f'{arg} 需要一个路径参数')
@@ -401,9 +413,7 @@ def make_report(
     feedback = dict_meta.get('feedback_training')
     if feedback:
         digest = input_meta.get('sha256')
-        matched = [item for item in
-                   [feedback] + (dict_meta.get('feedback_training_history') or [])
-                   if digest and item['asr_sha256'] == digest]
+        matched = matching_feedback(dict_meta, digest)
         if digest:
             trained = sorted({item['lecture'] for item in matched})
             if digest == feedback['asr_sha256']:
@@ -537,7 +547,9 @@ def main():
     except ValueError as exc:
         print(f"✗ 参数错误：{exc}", file=sys.stderr)
         sys.exit(2)
-    input_path, used_fallback = resolve_input_path(requested_input_path)
+    input_path, used_fallback = requested_input_path, False
+    if not options['new_lecture']:
+        input_path, used_fallback = resolve_input_path(requested_input_path)
     report_only = options['report']
 
     if not os.path.exists(input_path):
@@ -554,15 +566,30 @@ def main():
         print(f"✗ 找不到词典：{dict_path}", file=sys.stderr)
         sys.exit(1)
 
-    # 读取
-    with open(input_path, 'r', encoding='utf-8') as f:
-        original = f.read()
-    input_digest, duplicate_inputs = audit_input_identity(input_path)
+    try:
+        payload = Path(input_path).read_bytes()
+        original = payload.decode('utf-8').replace('\r\n', '\n').replace('\r', '\n')
+        input_digest, duplicate_inputs = audit_input_identity(input_path, payload=payload)
+    except (OSError, UnicodeError) as exc:
+        print(f"✗ 无法读取语音稿：{exc}", file=sys.stderr)
+        sys.exit(1)
     try:
         dictionary = load_dict(dict_path)
     except (OSError, json.JSONDecodeError, ValueError) as exc:
         print(f"✗ 词典校验失败：{exc}", file=sys.stderr)
         sys.exit(1)
+
+    if options['new_lecture']:
+        training = sorted({item['lecture'] for item in
+                           matching_feedback(dictionary['meta'], input_digest)})
+        if training or duplicate_inputs:
+            print(f"✗ 新讲首跑输入重复：{input_path}", file=sys.stderr)
+            if training:
+                lectures = '、'.join(f'L{number}' for number in training)
+                print(f"   命中训练语音稿：{lectures}", file=sys.stderr)
+            for duplicate in duplicate_inputs:
+                print(f"   同文语音稿：{duplicate}", file=sys.stderr)
+            sys.exit(1)
 
     print(f"→ 词典文件：{Path(dict_path).resolve()}")
     print(f"→ 词典 SHA-256：{hashlib.sha256(Path(dict_path).read_bytes()).hexdigest()}")

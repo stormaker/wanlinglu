@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "6.30",
-    "date": "2026-11-18",
-    "source": "黄檗祖师《宛陵录》第 1-33 讲 ASR 与人工精校差异归纳",
+    "version": "6.31",
+    "date": "2026-11-19",
+    "source": "黄檗祖师《宛陵录》第 1–34 讲 ASR 与人工精校差异归纳",
     "language": "zh-CN",
     "accent": "宁波/浙东口音",
     "domain": "佛教讲经 / 禅宗",
     "usage": "按 priority 降序替换；同优先级时上下文锚定规则优先，锚定规则再按 from 长度降序，未标记历史规则保持词典顺序",
-    "total_entries": 7060,
+    "total_entries": 7241,
     "changelog": [
       {
         "version": "1.0",
@@ -203,15 +203,20 @@
         "version": "6.30",
         "date": "2026-11-18",
         "note": "L33 人工终校回流 142 条上下文锚定规则；排除纯增删与编辑性顺稿；绑定训练输入及审阅决策哈希；保留 feedback_training_history；L1-32 输出逐字不变。"
+      },
+      {
+        "version": "6.31",
+        "date": "2026-11-19",
+        "note": "L34 回流 181 条上下文锚定规则，绑定人工稿及审阅哈希。按语境修正舍利、受法、父亲、寿者相等旧规则误伤，L1–33 输出逐字一致。"
       }
     ],
     "feedback_training": {
-      "lecture": 33,
-      "asr_sha256": "7675eebc4e1c4f759fe3111aa975047d232121b69ddcea3cdbf2c40f26234f92",
-      "gold_sha256": "14edd484ac8a4c524d6300f9b52ebf945552543a96da734b63d46b44c2355176",
-      "decisions_sha256": "2cccc959315acc8b0de88b36ecd9ae2c74f9cc6a07909f3fde76d220ea4453ed",
-      "diff_sha256": "cb671cdf6e753f23b7e35fbbe518965df81cf1da8be59cb380951dc17256f0d6",
-      "baseline_sha256": "74fb73dab9fa6ebfdb70a28d91fdeb8df9dcb330cee82d4f2a25f0f7dad6271b"
+      "lecture": 34,
+      "asr_sha256": "386273673661815f3a6c60967135674949eb64eae4f5e3455f644afec5710e24",
+      "gold_sha256": "29aa949e4af06f404e6db7b280f8cb0bacc17ab202c36338ab0bde9f7e93e362",
+      "decisions_sha256": "35d7d8956a250c505bedf74365b621636d5c76fe2086575f488e9df9e83f0778",
+      "diff_sha256": "f0b59405d8ac76dc3389370eddfba7be4dfa07dfb232df653112db127f7698fa",
+      "baseline_sha256": "f883949df26970168dfd5c2571829abc50c05acf641c5c92b97b401d7b624156"
     },
     "feedback_training_history": [
       {
@@ -253,6 +258,14 @@
         "decisions_sha256": "2cccc959315acc8b0de88b36ecd9ae2c74f9cc6a07909f3fde76d220ea4453ed",
         "diff_sha256": "cb671cdf6e753f23b7e35fbbe518965df81cf1da8be59cb380951dc17256f0d6",
         "baseline_sha256": "74fb73dab9fa6ebfdb70a28d91fdeb8df9dcb330cee82d4f2a25f0f7dad6271b"
+      },
+      {
+        "lecture": 34,
+        "asr_sha256": "386273673661815f3a6c60967135674949eb64eae4f5e3455f644afec5710e24",
+        "gold_sha256": "29aa949e4af06f404e6db7b280f8cb0bacc17ab202c36338ab0bde9f7e93e362",
+        "decisions_sha256": "35d7d8956a250c505bedf74365b621636d5c76fe2086575f488e9df9e83f0778",
+        "diff_sha256": "f0b59405d8ac76dc3389370eddfba7be4dfa07dfb232df653112db127f7698fa",
+        "baseline_sha256": "f883949df26970168dfd5c2571829abc50c05acf641c5c92b97b401d7b624156"
       }
     ]
   },
@@ -54067,6 +54080,1635 @@
       "context_anchored": true,
       "source_lecture": 33,
       "learned_version": "6.30"
+    },
+    {
+      "from": "还有舍利佛请假出来看。前面这个学生",
+      "to": "还有舍利否？请将出来看。前面这个学人",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "舍利是佛涅盘以后烧出",
+      "to": "舍利是佛涅槃以后烧出",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "大家磕头。李bad。觉得这样",
+      "to": "大家磕头礼拜的。他觉得这样",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "当做了修行这种惩戒",
+      "to": "当作了修行的一种成绩",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "其实这个学生他在问这",
+      "to": "其实这个学人，他在问这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "跑到外景的这个线上去了",
+      "to": "跑到外境的相上去了",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "他还在我。那是为什",
+      "to": "他还在问。那是为什",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "有所得的心，这个邪气实在是",
+      "to": "有所得的心、这个习气，实在是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "人这一种扎取心。是一模一样的",
+      "to": "人这一种抓取心，是一模一样的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "思云真舍利难见你带以食指射进妙高峰，为微尘接见增设力",
+      "to": "师云：真舍利难见，你但以十指撮尽妙高峰为微尘，即见真舍利",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "纠缠什么，手里到底有没",
+      "to": "纠缠什么舍利到底有没",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "主使他直接把提莫给这个学生换掉了",
+      "to": "祖师直接把题目给这个学人换掉了",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不是真舍利。真手链你是看不",
+      "to": "不是真舍利。真舍利你是看不",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "么见不到增舍利？因为增舍利",
+      "to": "么见不到真舍利？因为真舍利",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "那么征收率是什么呢？它是我们的自信，也就是发生法身无相",
+      "to": "那么真舍利是什么呢？是我们的自性，也就是法身。法身无相",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "给学生下了一句中文的一句短语",
+      "to": "给学人下了一句宗门的转语",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一把一把射成灰尘，那么真实力你就见到",
+      "to": "一把一把撮成灰尘，那么真舍利你就见到",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这里是指训练赛，也就是最",
+      "to": "这里是指须弥山，也就是最",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "把虚拟3。钟德渠认为是一",
+      "to": "把须弥山真的去认为是一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "头，其实都提着一座庙，高峰训练赛。那是什么",
+      "to": "头，其实都立着一座妙高峰、须弥山。那是什么",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "相得舍相。他呆的就像虚拟",
+      "to": "相、得舍相，堆的就像须弥山",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "主是说。你用手指头把它射成微尘",
+      "to": "祖师说：你用手指头把它撮成微尘",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "你能够把我值把这个支架，把这个能手一把一把",
+      "to": "你能够把这个我执、把这个知见、把这个能所，一把一把",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "时候，你能射的也没有了，所设的也没有，也消失，能所双忘了，虚空粉碎了，那么这个增舍力当下就现前了",
+      "to": "时候，你能撮的也没有了，所撮的也消失了，能所双亡，虚空粉碎，那么这个真舍利当下就现前了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "见到了，那征舍利在哪",
+      "to": "见到了。那真舍利在哪",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "捏碎须弥三分。这不是说",
+      "to": "捏碎须弥山峰，这不是说",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这才是真实力，这才是佛",
+      "to": "这才是真舍利，这才是佛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "夫开采学道。须得一切处不胜心",
+      "to": "夫参禅学道，须得一切处不生心",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "个功夫呢？主持是啊一个真正",
+      "to": "个功夫呢？祖师说，一个真正",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一切处不省心。同学们，我们要",
+      "to": "一切处不生心。同修们，我们要",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这个一切错，他不只是在圣经、在念佛",
+      "to": "这个“一切处”，不只是在诵经、在念佛",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "的时候不省心，也不是也不只是",
+      "to": "的时候不生心，也不只是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "时候不生气。而是说在",
+      "to": "时候不生心，而是说，在",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "迎宾送客，送进聂境，处处都是人才的这个道",
+      "to": "迎宾送客、顺境逆境，处处都是行禅的这个道",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "都是我们中盟的一个考",
+      "to": "都是我们宗门的一个考",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "什么叫不身心呢？这个不伤心，他不是叫我",
+      "to": "什么叫不生心呢？不生心，不是叫我",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "个念头不升起来，把心",
+      "to": "个念头不生起来，把心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这是不是的不顺心。只是当我们念头升起来的时",
+      "to": "不是的。这个不生心，只是当我们念头生起来的时",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "着走。这样市民是不生心，也",
+      "to": "着走，这样是名“不生心”。也",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "圣经来了不欢喜，不是欢喜得手",
+      "to": "顺境来了，不欢喜，不欢喜得手",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一面镜子，忽来忽眼忽忽来，忽现害来害去来什么造什么造完了在镜子里面",
+      "to": "一面镜子，胡来胡现，汉来汉现，来什么照什么，照完了，镜子里面",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "在一起处一切，始终我们这个",
+      "to": "在一切处、一切时中，我们这个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "只能忘记接不到龙分别兼莫琼胜。什么叫旺季呢",
+      "to": "祇论忘机即佛道隆，分别即魔军盛。什么叫忘机呢",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "也就是心急重重念头在套着，念头",
+      "to": "也就是心机重重，念头套着念头",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "过来分别接模中模军甚什么是分",
+      "to": "过来，“分别即魔军盛”。什么是分",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "我们的这个封闭性一动，那么这个魔君就浩浩荡",
+      "to": "我们的分别心一动，那么这个魔军就浩浩荡",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "开进来了。这个魔军他不是青迷聊青迷獠牙从外",
+      "to": "开进来了。魔军，不是青面獠牙从外",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "憎，有了爱情那就有取",
+      "to": "憎；有了爱憎，那就有取",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "就被困在这个山涧里面出不来了",
+      "to": "就被困在三界里面出不来了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "全部都是盟军的部队",
+      "to": "全部都是魔军的部队",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "以说分别解魔君胜",
+      "to": "以说：分别即魔军盛",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "把外面的膜全部都引",
+      "to": "把外面的魔全部都引",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "只能忘记，不认别的，这是看我们这个机芯忘了没有，分别心些了没有",
+      "to": "只论忘机，不论别的，只是看我们这个机心忘了没有，分别心歇了没有",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "竟。无毛头绪，少法可得",
+      "to": "竟无毛头许少法可得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "最后主持他做了一个总",
+      "to": "祖师最后作了一个总",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "那么少的一点点发也不可得",
+      "to": "那么少的一点点法也不可得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "呢？因为自信本来圆满，本质具足，我们",
+      "to": "呢？因为自性本来圆满，本自具足，我们",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "么呢？这个德它是对蛇来讲的，从",
+      "to": "么呢？这个“得”，是对“舍”来讲的，从",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "么如今也。不可得。所以",
+      "to": "么如今也无可得。所以",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "诸翁祖传法，付与何人？诗云，无法与",
+      "to": "祖传法付与何人？师云：无法与",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "师傅传个徒弟，这就像父亲揣家产给儿",
+      "to": "师父传给徒弟，就像父亲传家产给儿",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "传，有人能瘦。那就有一",
+      "to": "传、有人能受，那就有一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "相、众生相收下了。如果这",
+      "to": "相、众生相、寿者相了。如果这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这个自信它本来就是",
+      "to": "这个自性，本来就是",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "东西可以提来提去祖师。他这是指给我",
+      "to": "东西可以递来递去。祖师只是指给我",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这个圆满的复兴。所以说无",
+      "to": "这个圆满的佛性。所以说，无",
+      "priority": 90,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "人无人受罚，这就是实",
+      "to": "人，无人受法，这就是实",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "也是第一滴。在祖师的",
+      "to": "也是第一义谛。在祖师的",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "讲的传法护法也好",
+      "to": "讲的传法、付法",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "随顺我们四时地讲的一个",
+      "to": "随顺我们世俗谛讲的一个",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "法进入到做猛力来",
+      "to": "法进入到宗门里来",
+      "priority": 90,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "既然落了这个中盟。那就要把",
+      "to": "既然入了宗门，那就要把",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "抱着这个船法，这个护法得法，当做了一种死法",
+      "to": "抱着这个传法、付法、得法，当作一种实法",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "云。云河二组寝室安心",
+      "to": "云：云何二祖请师安心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "二组会可到时请达摩",
+      "to": "二祖慧可当时请达摩",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "二组会可他当年力学断臂，求达摩大师爱心。达摩大师几句话，20会客的心就安",
+      "to": "二祖慧可当年立雪断臂，求达摩大师安心，达摩大师几句话，二祖慧可的心就安",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "他错就错在了他把爱心当成了",
+      "to": "错就错在，他把安心当成了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "为达摩大寺有一个法宝，他设设个。20、会客的心理疗。所以二组会客，他的心就安",
+      "to": "为达摩大师有一个法宝，塞到二祖慧可的心里头，所以二祖慧可的心就安",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "知道，如果爱心是一个",
+      "to": "知道，如果安心是一个",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "思云，你若道游，二者结合，迷得心迷，心不可得",
+      "to": "师云：你若道有二祖，即合觅得心，觅心不可得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "与你安心静，若有所得，全归神秘",
+      "to": "与你安心竟。若有所得，全归生灭",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "有法可得告诉会客这个时候",
+      "to": "有法可得，二祖慧可这个时候",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "二组黑客他就应该把这个新找出来给",
+      "to": "二祖慧可就应该把这个心找出来给",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "看。但是二组会客他找到心了吗？没有。扼住他迷信迷了老半天，他说迷信了不可得",
+      "to": "看。但是二祖慧可找到心了吗？没有。二祖觅心，觅了老半天，他说：觅心了不可得",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "正因为他迷心造心不可得",
+      "to": "正因为他觅心、找心不可得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "大师才说玉儒安心境",
+      "to": "大师才说：与汝安心竟",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "二组当年说我心为您起誓与",
+      "to": "二祖当年说：我心未宁，乞师与安",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "摩大师说蒋心来玉茹",
+      "to": "摩大师说：将心来，与汝安",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "达摩大师他不跟二柱讲什么道",
+      "to": "达摩大师不跟二祖讲什么道",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "直接叫二组，你把心拿",
+      "to": "直接叫二祖：你把心拿",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这个时候二主他回光返照",
+      "to": "这个时候，二祖回光返照",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "过去他已灭，未来他还未知，现在他不做",
+      "to": "过去已灭，未来还未至，现在不住",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "时给了二组什么法没",
+      "to": "时给了二祖什么法没",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "法也没有割那么二组，他得了什",
+      "to": "法也没有给。那么二祖他得了什",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "没有得。二组只是这样",
+      "to": "没有得。二祖只是这样",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "的、纷飞的这个妄想性。当地全是空的",
+      "to": "的、纷飞的妄想心，当体全是空的",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不到这个新的当下，他的心也就挨了。所以",
+      "to": "不到这个心的当下，他的心也就安了。所以",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一物，何处若尘埃。所以达摩大师说，心静",
+      "to": "一物，何处惹尘埃。”达摩大师说“安心竟",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不安的心。迷到无心可迷，这样子言下心就",
+      "to": "不安的心。觅到无心可觅，言下心就",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "吾爱吾，不爱吾心可爱",
+      "to": "无安无不安，无心可安",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "生死之大怪。凡是我们",
+      "to": "生死之大关。凡是我们",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一定是生命的。今天得",
+      "to": "一定是生灭的。今天得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "得的法能说对待一起",
+      "to": "得的法，能所对待一起",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "本有的常驻的人中心",
+      "to": "本有的、常住的真心",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "的就是无芯可用，那传的是什么法？传的是无",
+      "to": "的就是无心可印；那传的是什么法呢？传的是无",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "得。所以二叔得了达摩",
+      "to": "得。所以二祖得了达摩",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "也没有二祖，更没有护法的人，也没有受罚的人，也没",
+      "to": "没有二祖，更没有付法的人，也没有受法的人，也没",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "脉、衣钵，这通通则是世界地理那种方便的事实，是专门接",
+      "to": "脉、衣钵，这统统只是世俗谛里一种方便的施设，是专门接",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "法也空。三人体空，那才",
+      "to": "法也空，三轮体空，那才",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "传。所以二叔说迷心不可得",
+      "to": "传。所以二祖说“觅心不可得",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "才是真的爱心，真的爱心那才是",
+      "to": "才是真的安心；真的安心，那才是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "所以同学们。我们在以后也不要再",
+      "to": "所以同修们，我们以后不要再",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "我们也学校二组会口沿下回光返",
+      "to": "我们也学下二祖慧可，言下回光返",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "最后迷来迷去迷心了，不可",
+      "to": "最后觅来觅去，觅心了不可",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "自己的真正的反面",
+      "to": "自己真正的法脉",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "就是达摩在西来等等心等着像学的",
+      "to": "就是达摩西来、心灯相续的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "得无明否？诗云，无明即",
+      "to": "得无明否？师云：无明即",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "切诸佛得到此处。所以缘",
+      "to": "切诸佛得道之处。所以缘",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "场所见一城一色，变合无边理",
+      "to": "场，所见一尘一色，便合无边理",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "佛他是不是已经把无名彻底断干",
+      "to": "佛是不是已经把无明彻底断干",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "看这个学生他问的问题",
+      "to": "看这个学人问的问题",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "心里已经列了一个无名这样一个",
+      "to": "心里已经立了一个“无明”这样一个",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "认为无名是不好的",
+      "to": "认为无明是不好的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "只要把无名这一堆垃",
+      "to": "只要把无明这一堆垃",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "方。离开无名，我们上哪",
+      "to": "方，离开无明，我们上哪",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "如果我们造舰它本来是空结的",
+      "to": "如果我们照见它本来是空寂的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "菩提，生死纪念盘。这不是说",
+      "to": "菩提，生死即涅槃。这不是说",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "烦恼的当地本来就是空的",
+      "to": "烦恼的当体本来就是空的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "人说缘起及时到场",
+      "to": "人说：缘起即是道场",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "无名缘、行行缘是一路在这",
+      "to": "无明缘行，行缘识，一路在这",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这一串的姻缘，当地清净。它正是发生全体的启用而已",
+      "to": "这一串的因缘，当体清净，正是法身全体在起用而已",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "是的，所见的一城一色变合无边理",
+      "to": "是的！“所见一尘一色，便合无边理",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "所有的一层一色，当下",
+      "to": "所有的一尘一色，当下",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "也不用和他本来就是喝的",
+      "to": "也不用合，本来就是合的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "们静坐的葡萄上。真正的",
+      "to": "们静坐的蒲团上。真正的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "那到底什么叫做倒仓呢",
+      "to": "那到底什么叫作道场呢",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "道场。都是人为有所得的地方的清净的开悟的功德。可是",
+      "to": "道场，都是认为有所得的地方，得清净、得开悟、得功德。可是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "能所对立，这就是二法了。十二法，那就是生命法了。所以",
+      "to": "能所对立，那么这就是二法了。是二法，那就是生灭法了。所以",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不求依法，不断依法不得一",
+      "to": "不求一法，不断一法，不得一",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "我向你道，则无所得，名为坐道场",
+      "to": "我向你道：祇无所得，名为坐道场",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "得。那就叫做真正的做到场",
+      "to": "得，那就叫作真正的坐道场",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "屁股坐在坡头上，那个叫做做道场。不是",
+      "to": "屁股坐在蒲团上，那个叫作坐道场。不是",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "求落定，那都不是在做道场",
+      "to": "求入定，那都不是在坐道场",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "无所得故明得阿耨多",
+      "to": "无所得，故名得阿耨多",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "那个向外在持球的心也真正写下来了",
+      "to": "那个向外驰求的心真正歇下来了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "做道场的葡萄走到哪里就做到哪里",
+      "to": "坐道场的蒲团，走到哪里就坐到哪里",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "云无名者为民为爱子。云非明非暗，明暗是兑现。执法无名千不明也不爱，不明则是本名",
+      "to": "云：无明者，为明为暗？师云：非明非暗。明暗是代谢之法，无明且不明亦不暗，不明祇是本明",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "到底无名是名，还是爱呢",
+      "to": "到底无明是明还是暗呢",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "概念，把无名给框住",
+      "to": "概念，把无明给框住",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "在问无名是名还是爱",
+      "to": "在问无明是明还是暗",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "明暗都是兑现之法名来爱去爱去明来，这",
+      "to": "明暗都是代谢之法，明来暗去，暗去明来，这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "灭法，是两变之法。这个无名他不属于这两边",
+      "to": "灭法，是两边之法。无明，不属于这两边",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这个本名它不是与爱相悖的这个名如果是相对的这个名",
+      "to": "这个本明，不是与暗相对的这个明，如果是相对的这个明",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "所以强民叫他为本名",
+      "to": "所以强名叫它为本明",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不明。不暗这一这这这一句乱却天下人也",
+      "to": "不明不暗，祇这一句子，乱却天下人眼",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "是在对学生的一个典型",
+      "to": "是在对学人的一个点醒",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "不明又不爱，这究竟是",
+      "to": "不明又不暗，这究竟是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "高深的一个定性，如果这样一琢磨",
+      "to": "高深的定境？如果这样一琢磨",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "就是兑现生命之心，就是在用生灭心的测度不生不灭",
+      "to": "就是代谢生灭之心，就是用生灭心在测度不生不灭",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "黎明离爱理与思量分别",
+      "to": "离明离暗，离于思量分别",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "是去默契遇到去自证而",
+      "to": "是去默契于道、去自证而",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "执着。这种职责与职者明职者暗，其实没",
+      "to": "执着。这种执着与执着明、执着暗，其实没",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "他所说的法都是李强所说",
+      "to": "他所说的法都是勉强所说",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "去理解，去自解什么。如",
+      "to": "去理解、去知解什么。如",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "的语言去肢解，那么与",
+      "to": "的语言去知解，那么与",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "所以道假释满世界皆如舍利佛，尽思共度",
+      "to": "所以道：假使满世间，皆如舍利弗，尽思共度",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "与舍利佛一样，把这么多的大智慧的",
+      "to": "与舍利弗一样，把这么多大智慧的",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "样子，那也彻底不到佛的",
+      "to": "样子，那也测度不到佛的",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "没有一个石油佛的智慧",
+      "to": "没有一个实有佛的智慧",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "没有一个石油的自己能",
+      "to": "没有一个实有的自己能",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "都是妄想型，所测度的那也不是妄想镜",
+      "to": "都是妄想心；所测度的，那也都是妄想境",
+      "priority": 100,
+      "category": "心性见知",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "一个问题，留住大师他怎么回答",
+      "to": "一个问题，六祖大师怎么回答",
+      "priority": 100,
+      "category": "公案专名",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "是四个字，坏在度量。也就是说这",
+      "to": "是四个字：患在度量。就是说，这",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "当你一生气，这个思量测度的这个心",
+      "to": "当你一生起这个思量测度的心",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "离了这个局，已经把已经与陈和尚了",
+      "to": "离了这个觉，而合于尘了",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "放下度量理于心，一生无私无虑的那",
+      "to": "放下度量、离于心意识、无思无虑的那",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "我们本有的星光。它不是",
+      "to": "我们本有的性光。它不是",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "是属于修正呈现的。当",
+      "to": "是属于修证呈现的。当",
+      "priority": 90,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "每一个举止下者，那都是他在我们见",
+      "to": "每一个举足下足，那都是它；在我们见",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "在我们任何的一城一室当中无不是他",
+      "to": "在我们任何的一尘一色当中，无不是它",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
+    },
+    {
+      "from": "这里，清风何时？同学们吉祥如",
+      "to": "这里。清风合十，同修们吉祥如",
+      "priority": 100,
+      "category": "经文整句",
+      "context_anchored": true,
+      "source_lecture": 34,
+      "learned_version": "6.31"
     }
   ]
 }
