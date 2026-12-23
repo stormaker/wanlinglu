@@ -79,6 +79,6 @@
 
 ## 版权说明
 
-《宛陵录》原文为公有领域文献（大正藏 T48n2012B）。校对脚本、词典和分析报告以学习交流为目的开放，欢迎参考、复用和改进。
+《宛陵录》原文为公有领域文献（大正藏 T48n2012B）。讲解内容版权归讲者所有。校对脚本、词典和分析报告以学习交流为目的开放，欢迎参考、复用和改进。
 
 本项目在 [CNB](https://cnb.cool/stormaker/Wanling_Record_AI_proofreading) 和 [GitHub](https://github.com/stormaker/wanlinglu) 同步更新。
