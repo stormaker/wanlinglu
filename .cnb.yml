@@ -1,0 +1,15 @@
+$:
+  tag_push:
+    - stages:
+        - name: 创建 Release
+          type: git:release
+          options:
+            title: 《宛陵录讲记》全 35 讲 · PDF 与 EPUB
+            descriptionFromFile: release/NOTES.md
+            latest: true
+        - name: 上传书籍
+          image: cnbcool/attachments:latest
+          settings:
+            attachments:
+              - "./release/*.pdf"
+              - "./release/*.epub"
