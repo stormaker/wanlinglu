@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-L34 人工精校已回流到词典 v6.31，当前校对器 v1.17。L35 已完成时间轴转写及 AI 校对，稿末有 27 组待听音核对。待人工终校后开展 L35 反馈回流。[L35 AI 稿](04%20分析与处理/回归测试输出/L35_AI校对稿.md)回流证据和新讲操作见 [L34 回流报告](04%20分析与处理/L34处理报告_v6.31.md)。
+L1–35 人工精校齐备，L35 回流完成，讲记圆满完结。当前词典 v6.32（7397 条），校对器 v1.18。 [完结报告](04%20分析与处理/L35处理报告_v6.32.md)
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -15,10 +15,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 工作目录说明
 
-项目指南中的路径 `/Volumes/Docs/IO/proof/` 与实际目录 `/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对/` 是同一项目。运行命令时须用实际路径：
+项目根目录如下。
 
 ```bash
-cd "/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对"
+cd "/Volumes/Docs/IO/善知识/黄檗祖师_宛陵录 AI校对"
 ```
 
 ## ⚠️ 目录约定（重要）
@@ -36,12 +36,12 @@ cd "/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对"
 ### 新讲自动校对（第一步，约 5 秒）
 
 ```bash
-cd "/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对"
+cd "/Volumes/Docs/IO/善知识/黄檗祖师_宛陵录 AI校对"
 
 python3 "处理脚本和语料/asr_proofread.py" \
     "02 语音稿/黄檗祖师_宛陵录_N_语音稿.txt" \
-    "04 分析与处理/回归测试输出/LN_v6.31自动校对.txt" \
-    --report-path "04 分析与处理/回归测试输出/LN_v6.31校对报告.md" \
+    "04 分析与处理/回归测试输出/LN_v6.32自动校对.txt" \
+    --report-path "04 分析与处理/回归测试输出/LN_v6.32校对报告.md" \
     --new-lecture
 ```
 
@@ -52,7 +52,7 @@ python3 "处理脚本和语料/asr_proofread.py" \
 ### 差异分析与报告（新增精校稿后重跑）
 
 ```bash
-cd "/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对/04 分析与处理"
+cd "/Volumes/Docs/IO/善知识/黄檗祖师_宛陵录 AI校对/04 分析与处理"
 python3 _analyze.py        # 产物：错误对_去重.tsv、_intermediate.json
 python3 _build_reports.py  # 产物：所有分析报告（默认不动生产词典；--legacy-dict 才执行历史 v2.0 归并，勿用）
 ```
@@ -65,7 +65,7 @@ python3 _build_reports.py  # 产物：所有分析报告（默认不动生产词
 
 ```bash
 # 推荐：直接看 L1..N 相似度/残差基线表（_residual.py 已动态探测全部精校稿）
-cd "/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对/04 分析与处理"
+cd "/Volumes/Docs/IO/善知识/黄檗祖师_宛陵录 AI校对/04 分析与处理"
 python3 _residual.py            # L1-10 全量基线
 python3 _residual.py 10         # 仅看第 10 讲并导出 L10_残差候选.tsv
 ```
@@ -156,6 +156,7 @@ grep -E "自信|本性|王博|主使|主持|这是说|留住|雪人|齐鲁|玩�
 | **v6.29** | **2026-11-09** | **6918** | L32回流167条，校对器v1.15；L1–31输出不变 |
 | **v6.30** | **2026-11-18** | **7060** | L33回流142条，校对器v1.16；L1–32输出不变；99通过、4跳过 |
 | **v6.31** | **2026-11-19** | **7241** | L34 回流 181 条，校对器 v1.17，L1–33 输出逐字一致 |
+| **v6.32** | **2026-11-26** | **7397** | L35 回流 156 条，校对器 v1.18，L1–34 输出逐字一致 |
 
 ## 底本-讲解对应（当前进度）
 
@@ -188,13 +189,13 @@ grep -E "自信|本性|王博|主使|主持|这是说|留住|雪人|齐鲁|玩�
 
 ## 当前关键文件
 
-- 词典：`处理脚本和语料/宁波口音佛教讲经_ASR词典.json` **v6.31（7241 条）**，回滚基线 `*.v6.30.bak.json`。
+- 词典：`处理脚本和语料/宁波口音佛教讲经_ASR词典.json` **v6.32（7397 条）**，回滚基线 `*.v6.31.bak.json`。
 - 自动校对工具：`处理脚本和语料/asr_proofread.py`
-- **回流规则机器抽取**：`04 分析与处理/_align_dump.py`（`python3 _align_dump.py N [GAP=8] [K=4]` → 句级整列 + 时间戳硬断点切分 + 两侧等价锚定 + from/to 真实子串还原 → `LN_整列差分.tsv`；ASR 文件 `.txt`/`.md` 自适应）
+- **回流规则机器抽取**：`04 分析与处理/_align_dump.py`（`python3 _align_dump.py N [GAP=8] [K=4]` → 句级整列 + 时间戳硬断点切分 + 两侧等价锚定 + from/to 真实子串还原 → `LN_整列差分.tsv`；支持 `.txt`、`.md` 和 `_时间轴.txt`）
 - 差异分析：`04 分析与处理/_analyze.py` + `_build_reports.py`
-- 残差/相似度分析：`04 分析与处理/_residual.py`（**已动态化，自动探测 L1..N**，`python3 _residual.py [N]`；ASR 文件 `.txt`/`.md` 自适应）
+- 残差/相似度分析：`04 分析与处理/_residual.py`（**已动态化，自动探测 L1..N**，`python3 _residual.py [N]`；支持 `.txt`、`.md` 和 `_时间轴.txt`）
 - **裸规则精度审计**：`04 分析与处理/_rule_audit.py`（`python3 _rule_audit.py --skip 19` → `规则精度审计.tsv`；逐处局部判定 ✓/✗/?，比整讲相似度消融更可靠——后者受 SequenceMatcher autojunk 噪声影响）
-- L34 升级入口 `04 分析与处理/_upgrade_v6_31.py`，逐讲证据 `L34_v6.31回归指标.json`，审阅表 `L34_规则学习决策.tsv`。
+- L35 升级入口 `04 分析与处理/_upgrade_v6_32.py`，逐讲证据 `L35_v6.32回归指标.json`，审阅表 `L35_规则学习决策.tsv`。
 - L20 回归输出：`04 分析与处理/回归测试输出/L20_v6.16自动校对.txt` + `02 语音稿/黄檗祖师_宛陵录_20_语音稿_校对报告.md`
 - L21 校对交付：`04 分析与处理/L21校对交付报告_v6.16.md` + `04 分析与处理/回归测试输出/L21_AI校对稿.md`
 - L22 回流交付：`04 分析与处理/回归测试输出/L22_v6.18自动校对.txt` + `04 分析与处理/L22处理报告_v6.18.md`
@@ -213,6 +214,6 @@ grep -E "自信|本性|王博|主使|主持|这是说|留住|雪人|齐鲁|玩�
 - L34 历史 AI 稿：`04 分析与处理/回归测试输出/L34_AI校对稿.md`；交付报告 `L34处理报告_AI校对.md`、自检 `L34_AI校对自检.json`、原典 `L34_原典核对.json`。
 - L20–21 网页发布：`https://chinese-philosophy.qitaijia.com/wisdom/zen/huangbo-wanling?episode=20`；Poetry `81cb382a8a95`，生产 release `/Alidata/poetry/releases/81cb382a8a95`
 
-## L35 AI 校对
+## L35 AI 首跑历史记录
 
 L35 已从 [时间轴语音稿](02%20语音稿/黄檗祖师_宛陵录_35_语音稿_时间轴.txt) 运行 [L35 首跑](04%20分析与处理/L34处理报告_v6.31.md#复跑与-l35-首跑)，17 条规则触发 29 次。稿首收录本讲主文及旁引出处，正文采用 L30 人工稿段落格式。听音位置见 [AI 稿末尾](04%20分析与处理/回归测试输出/L35_AI校对稿.md#校注与听音待核)，命中规则见 [首跑报告](04%20分析与处理/回归测试输出/L35_v6.31校对报告.md)。

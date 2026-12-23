@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-宁波口音佛教讲经 ASR 自动校对工具 v1.17
+宁波口音佛教讲经 ASR 自动校对工具 v1.18
 
 用法：
     python3 asr_proofread.py <input.txt> [output.txt]
@@ -33,6 +33,7 @@
 v1.10 报告列出所有实际触发的非锚定规则及原始 ASR 位置，即使未标 warning，
 也需逐条复核；原始出现次数与实际替换次数分别展示，避免混淆级联命中。
 
+v1.18 输入身份审计识别句级时间轴 TXT，检查不同讲次的同文稿。
 v1.17 新讲首跑可用 --new-lecture，要求显式输入路径存在，并拒绝训练稿及跨讲重复稿。
 v1.16 按输入哈希展示实际匹配训练讲次及人工稿哈希；新讲报告不再误称本讲为训练拟合。
 v1.15 报告列出历讲上下文规则命中来源，避免混淆训练拟合与新讲泛化。
@@ -160,6 +161,9 @@ def resolve_input_path(input_path):
     return input_path, False
 
 
+ASR_LECTURE_STEM = re.compile(r'_(\d+)_语音稿(?:_时间轴)?$')
+
+
 def audit_input_identity(input_path, *, payload=None):
     """计算输入 SHA-256，并查找同目录中其他讲次的逐字重复稿。
 
@@ -170,15 +174,17 @@ def audit_input_identity(input_path, *, payload=None):
     if payload is None:
         payload = current.read_bytes()
     digest = hashlib.sha256(payload).hexdigest()
-    lecture_match = re.search(r'_(\d+)_语音稿$', current.stem)
+    lecture_match = ASR_LECTURE_STEM.search(current.stem)
     lecture = lecture_match.group(1) if lecture_match else None
     duplicates = []
-    for candidate in sorted(current.parent.glob('*_语音稿.*')):
-        if candidate == current or candidate.suffix.lower() not in {'.txt', '.md'}:
+    for candidate in sorted(current.parent.glob('*_语音稿*.*')):
+        if (candidate == current or candidate.suffix.lower() not in {'.txt', '.md'}
+                or not candidate.is_file()):
             continue
-        candidate_match = re.search(r'_(\d+)_语音稿$', candidate.stem)
-        candidate_lecture = candidate_match.group(1) if candidate_match else None
-        if lecture is not None and candidate_lecture == lecture:
+        candidate_match = ASR_LECTURE_STEM.search(candidate.stem)
+        if not candidate_match and not candidate.stem.endswith('_语音稿'):
+            continue
+        if candidate_match and candidate_match.group(1) == lecture:
             continue
         if hashlib.sha256(candidate.read_bytes()).hexdigest() == digest:
             duplicates.append(str(candidate))

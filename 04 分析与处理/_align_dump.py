@@ -8,15 +8,25 @@ asr 子串直接从原始 ASR 抽取（保证 _upgrade recover 一定能命中�
 
 用法：python3 _align_dump.py 10   # 导出 L10_整列差分.tsv
 """
-import re, sys, json, difflib
+import argparse
+import difflib
+import re
 from pathlib import Path
 
-ROOT = Path('/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对')
+ROOT = Path(__file__).resolve().parents[1]
 ASR_DIR = ROOT / '02 语音稿'
 GOLD_DIR = ROOT / '03 精校稿'
 OUT_DIR = ROOT / '04 分析与处理'
 
 PUNCT = r'[。，、；：？！“”‘’「」『』（）()【】《》〈〉—…·"\'\.]'
+TIMED_PREFIX = re.compile(r'^\[\d{2}:\d{2}:\d{2}\.\d{3} --> \d{2}:\d{2}:\d{2}\.\d{3}\][ \t]*', re.M)
+
+
+def resolve_asr_path(directory, lecture):
+    stem = f'黄檗祖师_宛陵录_{lecture}_语音稿'
+    candidates = [directory / f'{stem}{suffix}' for suffix in ('.txt', '.md', '_时间轴.txt')]
+    return next((path for path in candidates if path.is_file()), candidates[0])
+
 
 def clean_with_map(text):
     """去时间戳/说话人/markdown/空格/标点/数字，返回 (clean串, clean_idx->orig_idx 映射)"""
@@ -25,6 +35,8 @@ def clean_with_map(text):
     drop = set()
     # 标记需删除的区段（时间戳/说话人）
     for m in re.finditer(r'发言人\s*\d+\s*\d+:\d+', text):
+        drop.update(range(m.start(), m.end()))
+    for m in TIMED_PREFIX.finditer(text):
         drop.update(range(m.start(), m.end()))
     for m in re.finditer(r'\d+:\d+:\d+|\d+:\d+', text):
         drop.update(range(m.start(), m.end()))
@@ -57,15 +69,19 @@ def restore(text, cmap, i1, i2):
     return text[s:e]
 
 def main():
-    n = int(sys.argv[1])
-    ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt'
-    if not ap.exists():
-        ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.md'
-    asr = ap.read_text(encoding='utf-8')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('lecture', type=int)
+    parser.add_argument('gap', type=int, nargs='?', default=8)
+    parser.add_argument('anchor', type=int, nargs='?', default=4)
+    parser.add_argument('--asr', type=Path)
+    parser.add_argument('--gold', type=Path)
+    args = parser.parse_args()
+    n = args.lecture
+    asr = (args.asr or resolve_asr_path(ASR_DIR, n)).read_text(encoding='utf-8')
     gp = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.md'
     if not gp.exists():
         gp = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
-    gold = gp.read_text(encoding='utf-8')
+    gold = (args.gold or gp).read_text(encoding='utf-8')
 
     a_clean, a_map, a_breaks = clean_with_map(asr)
     g_clean, g_map, _ = clean_with_map(gold)
@@ -75,7 +91,7 @@ def main():
 
     # 合并到「节级」：从一个非 equal 起，向后吞掉所有 equal_run <= GAP 的 equal
     # 段（以及其后的非 equal），直到遇到一个 equal_run > GAP 才收口。
-    GAP = int(sys.argv[2]) if len(sys.argv) > 2 else 8
+    GAP = args.gap
     blocks = []  # (ai1, ai2, gi1, gi2)
     i = 0
     while i < len(ops):
@@ -126,7 +142,7 @@ def main():
     blocks = [sb for b in blocks for sb in split_block(*b)]
 
     # 锚定：两侧各取 K 个「等价」上下文字符，使 1-字置换也成为安全规则
-    K = int(sys.argv[3]) if len(sys.argv) > 3 else 4
+    K = args.anchor
     def anchor_len(side, ai, gi):
         """side='L': 返回 ai/gi 左侧最长等价前缀长度(<=K)；遇硬断点即止"""
         k = 0
@@ -150,8 +166,8 @@ def main():
         if a_clean_sub == g_clean_sub:
             continue
         la, lg = len(a_clean_sub), len(g_clean_sub)
-        kl = min(anchor_len('L', ai1, gi1), anchor_len('L', ai1, gi1))
-        kr = min(anchor_len('R', ai2, gi2), anchor_len('R', ai2, gi2))
+        kl = anchor_len('L', ai1, gi1)
+        kr = anchor_len('R', ai2, gi2)
         af = a_clean[ai1-kl:ai2+kr]
         # from_raw：从 ASR 还原带标点的真实子串（asr_proofread literal 命中）
         from_raw = restore(asr, a_map, ai1-kl, ai2+kr).replace('\n', '')

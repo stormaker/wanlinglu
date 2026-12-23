@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path('/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对')
+ROOT = Path(__file__).resolve().parents[1]
 DICT_PATH = ROOT / '处理脚本和语料' / '宁波口音佛教讲经_ASR词典.json'
 ASR_PATH = ROOT / '02 语音稿' / '黄檗祖师_宛陵录_25_语音稿.md'
 GOLD_PATH = ROOT / '03 精校稿' / '黄檗祖师_宛陵录_25_精校稿.md'

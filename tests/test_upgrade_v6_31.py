@@ -35,7 +35,6 @@ class L34FeedbackTests(unittest.TestCase):
         for misrepair in ('舍利弗请假', '佛心揣家产', '受筏', '寿者相收下'):
             self.assertNotIn(misrepair, revised)
         meta = dictionary['meta']
-        self.assertEqual(meta['feedback_training']['lecture'], 34)
         self.assertEqual({entry['lecture']
                           for entry in matching_feedback(meta, upgrade.HASHES[upgrade.ASR])}, {34})
 

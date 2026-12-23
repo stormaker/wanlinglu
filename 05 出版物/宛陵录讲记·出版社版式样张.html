@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宛陵录讲记 · 第一讲完整试读</title>
+<style>
+:root{color-scheme:light;--mm:1mm;--pt:1pt;--ink:#2a241d;--muted:#63564a;--line:#d8cab8;--red:#813526;--ground:#ede6da;--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--kai:"Kaiti SC","KaiTi","STKaiti","Songti SC",serif;--sans:"Hiragino Sans GB","PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f3ea;color:var(--ink);font-family:var(--sans)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+a{color:var(--red);text-underline-offset:.23em}
+.shell{max-width:1520px;margin:auto;padding:0 clamp(16px,3vw,52px)}
+.mast{border-top:4px solid var(--red);padding:26px 0 20px;display:flex;align-items:end;gap:20px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.mast h1{font:700 clamp(29px,4.2vw,57px)/1.08 var(--serif);margin:0;letter-spacing:.03em}
+.mast p{margin:8px 0 0;color:var(--muted);font-size:14px}
+.mast>a{font-size:13px;white-space:nowrap;margin-bottom:2px}
+.layout{display:grid;grid-template-columns:244px minmax(0,1fr);gap:0;padding-top:22px;align-items:start}
+.side{padding:7px 21px 24px 0;min-width:0}
+.side h2{margin:0 0 11px;font:700 18px var(--serif)}
+.choices{display:grid;gap:8px}
+.choice{position:relative;border:1px solid var(--line);background:#fbf8ef;text-align:left;padding:13px 12px 12px;width:100%;border-radius:2px;display:grid;gap:4px}
+.choice[aria-pressed=true]{border-color:var(--red);background:#f1e5d6;box-shadow:inset 3px 0 var(--red);padding-left:15px}
+.choice strong{font:700 17px var(--serif)}
+.choice .dims{font:13px Georgia,var(--sans);color:var(--muted)}
+.choice .note{font-size:12px;color:var(--muted);line-height:1.45}
+.metrics{border-top:1px solid var(--line);margin:21px 0 0;padding-top:12px;display:grid;grid-template-columns:auto 1fr;gap:8px 13px;font-size:13px}
+.metrics dt{color:var(--muted)}
+.metrics dd{margin:0;font-weight:650;font-variant-numeric:tabular-nums}
+.desk{background:var(--ground);border:1px solid var(--line);min-width:0}
+.bar{min-height:51px;padding:8px 13px;border-bottom:1px solid var(--line);display:flex;gap:9px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.group{display:flex;gap:4px;align-items:center}
+.group button{padding:6px 9px;border:1px solid transparent;border-radius:2px;background:transparent;font-size:12px}
+.group button[aria-pressed=true],.group button:hover{background:#f9f5eb;border-color:#cdb99f;color:#6e2d21}
+.group button:disabled{cursor:default;color:#756958;background:transparent;border-color:transparent}
+.preview{display:flex;justify-content:center;align-items:start;min-width:0;padding:20px 12px 25px;overflow:hidden;background:radial-gradient(ellipse at 50% 8%,#f1ebe0,#e6dbcb 100%)}
+.paper{flex:none;position:relative;width:calc(var(--mm)*var(--w));height:calc(var(--mm)*var(--h));background:#fffcf5;box-shadow:0 8px 20px #39281827;display:flex;flex-direction:column;padding-top:calc(var(--mm)*var(--top));padding-bottom:calc(var(--mm)*var(--bottom));font-family:var(--serif);font-size:calc(var(--pt)*var(--size));line-height:calc(var(--pt)*var(--lead));font-synthesis:none}
+.paper[hidden]{display:none}
+.paper.even{padding-left:calc(var(--mm)*var(--outer));padding-right:calc(var(--mm)*var(--inner))}
+.paper.odd{padding-left:calc(var(--mm)*var(--inner));padding-right:calc(var(--mm)*var(--outer))}
+.dual .even{background:linear-gradient(90deg,#fffcf5 calc(100% - 11px),#f0e8db)}
+.dual .odd{background:linear-gradient(90deg,#f0e8db,#fffcf5 11px)}
+.running{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #c9b79f;padding:0 0 calc(var(--mm)*1.5);margin-top:calc(var(--mm)*-6);margin-bottom:calc(var(--mm)*3.6);font-size:calc(var(--pt)*8.1);line-height:1.45;letter-spacing:.04em;color:#685240}
+.contents{min-height:0;flex:1;display:flow-root}
+.paper h2{font:700 calc(var(--pt)*var(--title))/1.13 var(--serif);margin:0 0 calc(var(--mm)*4);letter-spacing:.035em}
+.paper h3{font:700 calc(var(--pt)*10.1)/1.25 var(--sans);color:var(--red);margin:calc(var(--mm)*3.8) 0 calc(var(--mm)*1.8);letter-spacing:.07em}
+.paper p{margin:0 0 calc(var(--pt)*var(--gap));overflow-wrap:anywhere;line-break:strict;word-break:normal}
+.paper .bodyp{text-indent:2em}
+.paper .source{font-family:var(--source-font);font-size:calc(var(--pt)*15);line-height:calc(var(--pt)*24);border-top:1px solid #c3a98d;padding-top:calc(var(--mm)*2.5);padding-inline:calc(var(--mm)*1.7);color:#412f24}
+.paper .source p{margin-bottom:calc(var(--pt)*6)}
+.paper .footnotes{border-top:1px solid #d1baa0;padding-top:calc(var(--mm)*1.8);font-size:calc(var(--pt)*var(--note-size));line-height:1.5;color:#625140}
+.paper .footnotes p{margin:0}
+.paper sup{color:var(--red);line-height:0}
+.folio{position:absolute;bottom:calc(var(--mm)*6.5);font:calc(var(--pt)*8) Georgia,var(--serif);color:#79624c;letter-spacing:.12em}
+.even .folio{left:calc(var(--mm)*var(--outer))}
+.odd .folio{right:calc(var(--mm)*var(--outer))}
+.caption{padding:9px 13px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);line-height:1.55}
+.adjust{border:0;border-top:1px solid var(--line);padding:12px 0 0;margin:16px 0 0;min-width:0}
+.adjust legend{font:700 14px var(--serif);padding:0 7px 0 0}
+.font-label,.slider-head{font-size:12px;display:flex;justify-content:space-between;align-items:center;gap:7px;margin-bottom:3px}
+.font-label{margin-bottom:12px}
+.adjust select{border:1px solid var(--line);background:#fffaf0;border-radius:2px;padding:4px 6px;min-width:74px}
+.slider-head output{font:700 13px Georgia,var(--sans);color:var(--red);font-variant-numeric:tabular-nums}
+.adjust input{width:100%;margin:2px 0 10px;accent-color:var(--red);cursor:ew-resize}
+.adjust>button{border:1px solid var(--line);background:#fbf8ef;font-size:12px;padding:5px 8px;border-radius:2px}
+.adjust>button:hover{border-color:var(--red)}
+.paper{font-family:var(--body-font,var(--serif))}
+strong.quote{color:var(--quote-color,var(--red));font-weight:700}
+@media(max-width:900px){.layout{grid-template-columns:186px minmax(0,1fr)}
+.side{padding-right:14px}
+}
+@media(max-width:670px){.mast{align-items:start;flex-direction:column;gap:7px;padding:18px 0 13px}
+.layout{grid-template-columns:minmax(0,1fr);padding-top:14px}
+.side{padding:0 0 13px}
+.choices{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.choice{padding:9px 7px;min-height:71px}
+.choice[aria-pressed=true]{padding-left:9px}
+.choice strong{font-size:15px}
+.choice .note{display:none}
+.metrics{grid-template-columns:auto 1fr auto 1fr;gap:7px 8px;margin-top:11px;font-size:11px}
+.preview{padding:13px 7px 17px}
+.bar{padding:6px 7px}
+.group button{padding:6px 7px}
+}
+
+
+@page{size:170mm 228mm;margin:0}
+#measure{position:fixed;top:0;left:-10000px;visibility:hidden;pointer-events:none}
+.page-frame{flex:none;width:calc(var(--mm)*var(--w)*var(--scale));height:calc(var(--mm)*var(--h)*var(--scale));box-shadow:0 8px 20px #39281827}
+.page-frame[hidden]{display:none}
+.page-frame>.paper{transform:scale(var(--scale));transform-origin:top left;box-shadow:none}
+.paper .continued{text-indent:0}
+.paper .citation{text-decoration:none;margin-inline-start:.18em;font-size:.95em}
+#page-select{font-size:12px;background:#fbf8ef;border:1px solid var(--line);border-radius:2px;padding:4px 5px}
+#page-count{white-space:nowrap;color:var(--muted);font-size:12px;padding:0 3px;font-variant-numeric:tabular-nums}
+@media print{
+  body{background:#fff}
+  .shell{max-width:none;padding:0}
+  .mast,.side,.bar,.caption{display:none}
+  .layout{display:block;padding:0}
+  .desk{border:0}
+  .preview{display:block;padding:0;background:none;overflow:visible}
+  .page-frame,.page-frame[hidden]{display:block;width:170mm;height:auto;box-shadow:none;break-inside:avoid;break-after:page}
+  .page-frame:last-child{break-after:auto}
+  .page-frame>.paper{transform:none;background:#fff!important}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast"><div><h1>宛陵录讲记</h1><p>第一讲完整试读 · 787 × 960 mm · 1/16 异16开</p></div><a href="古籍出版物版式调研.md">版式调研与出处 ↗</a></header>
+<div class="layout">
+<aside class="side" aria-label="版式设置">
+<h2>选择排版预设</h2>
+<div class="choices" id="presets">
+<button type="button" class="choice" data-id="desk" aria-pressed="false"><strong>案头版</strong><span class="dims">10.5 / 16.5 pt</span><span class="note">紧凑 · 较小正文与行距</span></button>
+<button type="button" class="choice" data-id="reading" aria-pressed="true"><strong>通读版</strong><span class="dims">15 / 24 pt</span><span class="note">楷体原典 · 宋体讲记</span></button>
+<button type="button" class="choice" data-id="large" aria-pressed="false"><strong>大字版</strong><span class="dims">16 / 26 pt</span><span class="note">疏朗 · 放大正文字号</span></button>
+</div>
+<fieldset class="adjust"><legend>手动微调</legend>
+<label class="font-label">正文字体<select id="body-family"><option value="serif">宋体</option><option value="kai">楷体</option><option value="sans">黑体</option></select></label>
+<label class="slider-head" for="font-size">正文字号<output id="size-value" for="font-size">15 pt</output></label>
+<input type="range" id="font-size" min="9" max="16" step="0.5" value="15">
+<label class="slider-head" for="line-height">基线行距<output id="lead-value" for="line-height">24 pt</output></label>
+<input type="range" id="line-height" min="13" max="28" step="0.5" value="24">
+<button id="reset" type="button">恢复当前预设</button>
+</fieldset>
+<dl class="metrics" id="metrics"></dl>
+</aside>
+<section class="desk" aria-label="内页预览">
+<div class="bar">
+<div class="group" aria-label="翻页">
+<button type="button" id="previous">上一页</button>
+<select id="page-select" aria-label="跳转页码"></select>
+<output id="page-count" aria-live="polite"></output>
+<button type="button" id="next">下一页</button>
+</div>
+<div class="group" aria-label="预览方式">
+<button type="button" id="spread" aria-pressed="true">对页</button>
+<button type="button" id="single" aria-pressed="false">单页</button>
+<button type="button" id="print">打印整讲</button>
+</div>
+</div>
+<div class="preview" id="preview" aria-label="第一讲分页"></div>
+<div class="caption">打印版包含第一讲全部页面，成品 170 × 228 mm。调整正文字号或行距后会重新分页。</div>
+<noscript><p class="caption">请启用 JavaScript 以阅读分页样章。</p></noscript>
+</section>
+</div>
+</div>
+<div id="measure" aria-hidden="true"></div>
+<script type="application/json" id="chapter">{"source":[{"title":"","items":[{"text":"裴相公问师曰。山中四五百人。几人得和尚法。师云：得者莫测其数。何故。道在心悟。岂在言说。言说只是化童蒙耳问如何是佛。师云：即心是佛。无心是道。但无生心动念有无长短彼我能所等心。心本是佛。佛本是心。心如虚空。所以云。佛真法身犹若虚空。不用别求。有求皆苦。设使恒沙劫行六度万行得佛菩提。亦非究竟。何以故。为属因缘造作故。因缘若尽还归无常。所以云。报化非真佛。亦非说法者。但识自心。无我无人本来是佛","ref":1}]}],"body":[{"spans":[{"type":"commentary","text":"善知识同修。我们从今天开始一起来学习黄檗祖师的《宛陵录》，这部《宛陵录》也就是《传心法要》续集的一部根本论著。《宛陵录》全称是《黄檗断际禅师宛陵录》。这部经典的核心内容，是由唐代宰相裴休居士，在安徽宣州宛陵任职期间，记录黄檗祖师在宛陵开元寺的开示法语和法要，以及黄檗祖师与裴休居士之间、宗门学法者的机缘对话。"}],"refs":[]},{"spans":[{"type":"commentary","text":"在唐武宗会昌灭佛期间，佛教遭受了空前的打击。身为宰相的裴休居士，以世俗之身、护法之心，在暗中极力周旋，保存了宗门这一法。唐武宗之后继位的唐宣宗，早年也曾遁迹丛林，对佛教颇为亲近。因此，灭佛禁令得以解除，为佛教短暂的复兴创造了良好条件。"}],"refs":[]},{"spans":[{"type":"commentary","text":"公元848年，裴休居士仰慕黄檗希运祖师的禅门道行，出任江西观察使时，在钟陵首次记录黄檗祖师语录，后称之为《钟陵录》，也就是我们前面学习的《传心法要》。同年，裴休居士移镇到宛陵（今安徽宣州），任宣州刺史。裴休居士再次虔诚迎请黄檗希运祖师到当地开元寺，朝夕参学问道，并详细记录祖师的精妙开示法要，将这些珍贵记录辑录成卷，命名为《宛陵录》。"}],"refs":[]},{"spans":[{"type":"commentary","text":"公元857年，裴休居士将《钟陵录》与《宛陵录》两部录的精华合编，亲自撰写序言，最终汇结成《黄檗断际禅师传心法要》，这是禅宗的根本论著。"}],"refs":[]},{"spans":[{"type":"commentary","text":"这部论著被收录于《大正藏》第48册，《宛陵录》作为其中在宛陵所记录的禅宗核心部分，独立流传于世。书中记录了黄檗祖师与裴休居士之间最透彻的15段问答。这部《宛陵录》的核心宗旨，在于继承达摩大师以来"},{"type":"source","text":"“为说一心”“为传一法”"},{"type":"commentary","text":"的传承。"}],"refs":[]},{"spans":[{"type":"commentary","text":"黄檗希运祖师主张"},{"type":"source","text":"“为传一心，即心是佛”"},{"type":"commentary","text":"这一禅宗核心思想，他认为山河大地、日月星辰，总不出汝心；三千世界，都是汝自己。黄檗祖师提出"},{"type":"source","text":"“即心是佛，无心是道”"},{"type":"commentary","text":"这八字禅门纲领，强调道在心悟，岂在言授，反对执着于文字，直指众生心性本自具足。《宛陵录》虽仅一卷，在禅宗史上的地位却至关重要。黄檗希运是禅宗发展史上承上启下的关键人物，弟子有临济义玄禅师。临济禅师在黄檗祖师座下开悟后，以弘扬黄檗宗旨为己任，最终创立禅宗五家七宗之中影响最广的临济宗。临济宗的禅法与主张，在《宛陵录》中均可找到原型，因此《宛陵录》也被称为临济宗基础思想典籍，深刻影响了整个临济宗的宗风。《宛陵录》也标志着禅宗史上一次重要的方法论变革。"}],"refs":[]},{"spans":[{"type":"commentary","text":"黄檗祖师在《宛陵录》中特别强调公案对于顿悟的重要性，这标志着自黄檗祖师开始，禅林已将公案作为参禅的特殊法门。这一开创性做法，为后世禅宗实修方法奠定理论基础，也对宋代及以后的禅宗修行模式产生深远影响。"}],"refs":[1]},{"spans":[{"type":"commentary","text":"《宛陵录》更是修行心要的传世瑰宝，以简洁明快的问答方式，反复阐明"},{"type":"source","text":"“即心是佛，无心是道”"},{"type":"commentary","text":"这一究竟禅宗义理，强调修行不在外求，而在直下承担自心即佛。书中记载诸多金句，如"},{"type":"source","text":"“不是一番寒彻骨，怎得梅花扑鼻香”"},{"type":"commentary","text":"等等，这些金句早已超越佛教范畴，成为中华文化中激励人性的精神财富。"}],"refs":[]},{"spans":[{"type":"commentary","text":"接下来，我们来学习黄檗祖师《宛陵录》正文："},{"type":"source","text":"“裴相公问师曰：山中四五百人，几人得和尚法？师云：得者莫测其数。何故？道在心悟，岂在言说？言说只是化童蒙耳。问：如何是佛？师云：即心是佛，无心是道。但无生心动念、有无长短、彼我能所等心。心本是佛，佛本是心，心如虚空。所以云：佛真法身，犹若虚空。不用别求，有求皆苦。设使恒沙劫行六度万行得佛菩提，亦非究竟。何以故？为属因缘造作故。因缘若尽，还归无常。所以云：报化非真佛，亦非说法者。但识自心，无我无人，本来是佛。”"},{"type":"commentary","text":"裴休居士问：几百人里面有几个人得了你的法？祖师答：得者莫测其数。当时黄檗祖师常住安徽宣州开元寺，在弘法林中修行。开元寺里有四五百名学法弟子跟随黄檗祖师学法，裴休居士便问：祖师您有四五百个弟子在学法，有几人真正得您的黄檗禅法，得了您的法？"},{"type":"source","text":"师云：得者莫测其数。"},{"type":"commentary","text":"黄檗祖师说得法的人多到数不清。祖师这句话并非以世俗谛作答，因为在实相当中，并没有人在得法。"},{"type":"source","text":"“不测其数”"},{"type":"commentary","text":"，是说没有数量、不可测度、无量无边。因为心本来得法，哪有多少人在得法？所以说"},{"type":"source","text":"“莫测其数”"},{"type":"commentary","text":"，也就是没有人在得法的意思。"}],"refs":[1]},{"spans":[{"type":"commentary","text":"其实黄檗祖师是在告诉裴休居士，不要执着得法的人和得法人的数量。裴休居士所问的得法人与数量，都是世俗谛，并非实相。在实相当中，没有人在得法，也没有得法人的数量。自心本自具足法，所以当年六祖曾对惠明上座说："},{"type":"source","text":"“密在汝边。”"},{"type":"commentary","text":"就是说：法就在你那里，不在任何地方。正如临济禅师所说："},{"type":"source","text":"“你念念常反照自己，莫向外求。”"},{"type":"commentary","text":"又问："},{"type":"source","text":"如何是佛？师云：即心是佛，无心是道。"},{"type":"commentary","text":"这时裴休居士再问黄檗祖师：什么是佛？黄檗祖师回答："},{"type":"source","text":"“即心是佛，无心是道。”"},{"type":"commentary","text":"这两句话其实是同一回事。所谓即心是佛，就是我们现在能问"},{"type":"source","text":"“如何是佛”"},{"type":"commentary","text":"的这个心，能听、能觉、能悟、也能烦恼的这个，当下即名为佛。这个佛，不是另外去找一尊金光闪闪、坐在莲花上的佛。祖师虽说即心即是佛，但我们也不能执着有这样一个心就是佛，所以祖师紧接着说：无心是道。道与佛，其实都是假名、概念，本体皆是无心。无心即佛，无心即名为道。如果执着有心，那就非佛也、非道也。心即无心，无心合于道。所以即心是佛，也不要执着心，也不要执着有个佛。即心无心、即佛无佛、即法无法，是名为佛，是名为法，是名为道。无心是道，若一抓住"},{"type":"source","text":"“心就是佛”"},{"type":"commentary","text":"，便又错了。所以连"},{"type":"source","text":"“心”"},{"type":"commentary","text":"这个念头也不生起，没有我在用心，没有我是佛，就连"},{"type":"source","text":"“佛”"},{"type":"commentary","text":"这个名字都要彻底放下，这样才名为道。好比我们在清水中看见映出的月亮，却非要说水面就是月亮，那就错了。水并不会挂上月亮这样的标签。"}],"refs":[1]},{"spans":[{"type":"commentary","text":"祖师接着说：但无生心动念、有无长短、彼我能所等性。生心动念，是指起念：我要开悟、我是凡夫、我是僧人、我修行很精进、我修行很用功等等，这些都是生心动念。有无长短，是别去分别有佛还是无佛，道是长还是短，修行需要多长时间等等，这样一分别，就落入相里了。彼我能所，彼是对方，我是自己，能是能修的我，所是所修的法。这一对对的分别，全是我们的枷锁，因为都是概念。其实以上这几句话，祖师已经把见地、修行、功夫全部包含在内了。"}],"refs":[]},{"spans":[{"type":"commentary","text":"首先讲不生心、不动念，因为没有实有的心，所以说起心动念即乖，这是见地，也是实相道理。日常修行，就是不要生心动念，不要随便起心，不要随便生起能所的心、是非的心、善恶的心、得舍的心、好丑的心等等。所以说，无一切执着心即名为佛。佛即是空，不可得，无执着的当下就是本心，本心即名为本佛。"},{"type":"source","text":"心本是佛，佛本是心，心如虚空。"},{"type":"commentary","text":"息下这些二元对立的念头就会发现，心本来没有形状，没有来去，没有垢净，就像虚空一样。虚空不会因为乌云来过就变得肮脏，乌云散去、天气晴朗，虚空也没有变得干净，因为虚空本来不染不着。我们的心也是如此。心就像一面镜子，镜子上本来没有美与丑，来美女便映现美女相，来丑人便映现丑人相，来小孩映现小孩相，来老人映现老人相，但镜子不会沾上一丝一毫美丑、老小的痕迹。所以说，心像镜子一样，如果以为要擦去镜中影子的脏东西才能成佛，那就错了。因为镜子上所谓的脏、不好、不干净，只是影子，无需执着影子。"}],"refs":[]},{"spans":[{"type":"commentary","text":"所以马祖道一大师说：道不用修，但莫污染。什么叫污染？就是我们的生心动念、取舍分别，这就是污染。马祖道一大师又说：平常心是道。什么是平常心？无有造作，无有是非，无取舍，无凡圣，名为平常心。"},{"type":"source","text":"所以云：佛真法身，犹如虚空，不用别求，有求皆苦。"},{"type":"commentary","text":"佛真法身不是报身佛，也不是千变万化的化身佛。法身就是我们的自性，如同虚空，无处不在。所以，即便色身死去、化成灰，法身也不灭。"}],"refs":[]},{"spans":[{"type":"commentary","text":"所以说，色身活着，法身不增加；色身死去，法身不减少。不用别求，本来就在虚空里，却还要问虚空在哪里；本来就是佛，却还要问佛是怎么修成的，岂不糊涂？有求皆苦，为什么？因为求的心就是执着的心，一切执着都是苦因。所以傅大士在《心王铭》当中说：决定不求，决定不着。"}],"refs":[]},{"spans":[{"type":"commentary","text":"黄檗祖师也说：诸佛与一切众生唯识一心，更无别法。其实在禅宗修行里，没有别的方法，不是靠修，只需要我们悟得根本，识得本心，息虑忘缘，言下就能相应。止息妄心，做到无求，无求无得，便与实相相应。有求就与实相违背，因为实相本无有法，无法却去求一个法，只能背道而驰，转远于真源。所以一切有求皆是苦。"}],"refs":[]},{"spans":[{"type":"source","text":"设使恒沙劫行六度万行得佛菩提，亦非究竟。何以故？"},{"type":"commentary","text":"这句话意思是，即使以三大阿僧祇劫修成佛道、成就无上菩提，也只是有为法、生灭法，不是真佛，最多只是声闻佛。就算在恒河沙劫中修六度万行——修布施波罗蜜、持戒波罗蜜、忍辱波罗蜜、精进波罗蜜、禅定波罗蜜、智慧波罗蜜——修成圆满报身佛，也不是究竟，因为这是报化佛，非真如佛，所以说报化非真佛。为什么不究竟？因为这样修出来的，只是因缘造作。凡是有修就有不修，有得就有失，有成就有坏。佛果是修出来的，由因缘造作而得，造作之物必有生灭。就像盖房子，砖瓦水泥堆积而成，终会倒塌。所以真如佛非修得、非成就而得，因为本来成就，非修非证，不假修添。举个例子，释迦牟尼佛是报化佛，为什么他80岁时，要在娑罗双树间示现灭度？那些有为的修行还都是在因缘造作出来的修行的二元当中，只要是修得出来的，都就是二元法，那它就是有生灭的。"},{"type":"source","text":"因缘若尽，还归无常，"},{"type":"commentary","text":"为什么说还归无常呢？就是说凡是修出来的佛，也就是说都是靠用功靠精进这个因缘，就是依靠六度万行这个缘，但它是因缘法，是有为法，是生灭法。当有一天因缘落尽，还归无常，如果哪一天有一念现倒了，因缘散尽了，就算我们的释迦牟尼佛的紫磨金身他修出来的三十二相、八十种随形好，其实这个相也是无常的，因为最后还是要幻灭的，所以那个佛相到最后就没有了，那都不是真实的。当因缘一散，还得回到无常里面去，也就是还得要坏掉、要空掉，就像盖了一栋房子，那都是各种材料组合出来的，组合成一栋房子，到时间因缘到了，一样会灭掉、会空掉。当房子的材料一拆掉，这个房子就没有了。"}],"refs":[]},{"spans":[{"type":"commentary","text":"所以《金刚经》当中说：凡所有相，皆是虚妄。当我们修出来的能放光的一种境界、得大神通的一种智慧，其实都是相，全部都是个虚妄。"},{"type":"source","text":"所以云：报化非真佛，亦非说法者。"},{"type":"commentary","text":"凡是有相、有功用、能度众生的报身佛和化身佛，不是真正的佛；包括那个能开口说法的，他也不是真正的说法者。就是说能够放光动地的报身佛，那个千百亿的化身佛都不是真佛，因为真正的佛，在相上是连一个影子也找不到的、也没有的。所以说能说法的也不是真佛。"}],"refs":[]},{"spans":[{"type":"commentary","text":"那么真正在说法的是谁呢？是那个无说的、现前的、不加造作的自性。山河大地、溪水云雾、鸟叫虫鸣，都在说此法。当我们一念不生时，自己也在说此法。所以《华严经》当中说：一切诸法皆如幻化。禅宗也常说：说是一物即不中。也就是说，当我们说佛、说法、说道时，已经错了，已经离真佛、离中道很遥远了。"}],"refs":[]},{"spans":[{"type":"source","text":"但识自心，无我无人，本来是佛。"},{"type":"commentary","text":"就是说，认得自己的心，了知本来没有我、没有人，没有一切二元对立与分别，当下即名为佛。佛本来不用修、不用求，本自具足。只因迷惑，才自认为是凡夫。就像做梦，梦里被老虎追赶，拼命逃跑呼救，突然醒来，一身大汗。问自己：刚才的老虎在哪里？哪里有老虎？梦里的老虎只是能所对立，醒来便知老虎是自己，吓得逃跑的也是自己，全是一场梦。"}],"refs":[]},{"spans":[{"type":"commentary","text":"我们本来是佛，本来就没离开过本质的清净，没有离开过本有的清醒。只是我们在梦里，以为自己迷惑了，以为自己是凡夫。所以释迦牟尼佛在菩提树下七七四十九天，成道时说：奇哉奇哉，一切众生皆具如来智慧德相，皆因妄想执着而不能证得。我们看，佛不是修来的，是本来具足的，只要去掉妄想执着，不迷就好。所以只要认识本心，无我无能，无修无不修，无法非法，自觉圣智境界。心本是佛，认识本心本性，无能所，无我相、人相、众生相、寿者相，这个本心，假名为本佛。"}],"refs":[]},{"spans":[{"type":"commentary","text":"黄檗祖师以上开示，归根结底就是一句话：别向外求，也别向修求。以为佛在远处、在经典里、在讲法者口中、在自己修行功夫里，那就大错特错。佛就是我们能起念头、能知能觉、无形象、本来清净的本性，也就是自性。一念回头认得它、识得它，就是本性、自性，即名为佛，更无别佛。若一念去求、去修，求果位、求境界、求感应，便完全跑到门外，离本佛越来越远。"}],"refs":[]},{"spans":[{"type":"commentary","text":"所以黄檗祖师跟裴休居士说，在我的山里有四五百人，是谁得了这个法呢？黄檗祖师回答裴休居士，就是当谁他已经认识了自己这个本心、自心，那么谁就名为得法了。所以黄檗祖师说得法的人，数都数不清。祖师这句话并非以世俗谛作答，因为真正得法的人，不是实际有多少人在得法，因为在实相当中是并没有人在得法，也并没有人多少人，数量得法。黄檗祖师说不测其数，就是没有数量，不可测度，无边无际的这样一个意思。因为本心得法，是心本来得法，所以哪有多少人在得法呢。所以说莫测其数，也是没有人在得法，就是这个意思。其实是在告诉裴休居士不要执着得法的人，不要住在得法人的这个数量上，因为裴休居士他问的是个世俗谛，它并不是一个实相。"}],"refs":[]},{"spans":[{"type":"commentary","text":"好，我们今天就学习到这里。善知识同修，吉祥如意！"}],"refs":[]}],"refs":[{"text":"黄檗断际禅师宛陵录 卷一","url":"https://deerpark.qitaijia.com/cbeta/T2012B#0384a27"}]}</script>
+<script>
+const presets={
+ desk:{name:'案头版',w:170,h:228,inner:20,outer:17,top:21,bottom:22,size:10.5,lead:16.5,gap:3,note:8.5,title:23},
+ reading:{name:'通读版',w:170,h:228,inner:20,outer:17,top:21,bottom:22,size:15,lead:24,gap:6,note:9,title:24},
+ large:{name:'大字版',w:170,h:228,inner:20,outer:17,top:21,bottom:22,size:16,lead:26,gap:6,note:10,title:27}
+};
+const chapter = JSON.parse(document.querySelector('#chapter').textContent);
+const preview = document.querySelector('#preview');
+const measure = document.querySelector('#measure');
+const spread = document.querySelector('#spread');
+const single = document.querySelector('#single');
+const previous = document.querySelector('#previous');
+const next = document.querySelector('#next');
+const pageSelect = document.querySelector('#page-select');
+const small = matchMedia('(max-width: 850px)');
+const bodyFamily = document.querySelector('#body-family');
+const fontSize = document.querySelector('#font-size');
+const lineHeight = document.querySelector('#line-height');
+const familyName = {serif:'宋体', kai:'楷体', sans:'黑体'};
+const tuning = {};
+let preset = 'reading';
+let mode = null;
+let currentPage = 1;
+let frames = [];
+let pendingLayout;
+
+function settings() {
+  return {...presets[preset], family:'serif', ...tuning[preset]};
+}
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function citation(parent, number) {
+  const marker = element('a', 'citation', '[' + number + ']');
+  marker.href = '#reference-' + number;
+  marker.setAttribute('aria-label', '查看注释 ' + number);
+  const sup = element('sup');
+  sup.append(marker);
+  parent.append(sup);
+}
+
+function opening() {
+  const block = element('div');
+  const heading = element('h2', '', '第一讲');
+  heading.id = 'lecture-title';
+  block.append(heading, element('h3', '', '本讲原典'));
+  const source = element('section', 'source');
+  for (const group of chapter.source) {
+    if (group.title) source.append(element('h4', '', group.title));
+    for (const item of group.items) {
+      const paragraph = element('p', '', item.text);
+      if (item.ref) citation(paragraph, item.ref);
+      source.append(paragraph);
+    }
+  }
+  block.append(source, element('h3', '', '本讲讲记'));
+  return block;
+}
+
+function notes() {
+  const block = element('section', 'notes');
+  block.append(element('h3', '', '引用出处'));
+  const list = element('div', 'footnotes');
+  chapter.refs.forEach(({text, url}, index) => {
+    const number = index + 1;
+    const note = element('p', '', '[' + number + '] ');
+    const link = element('a', '', text);
+    note.id = 'reference-' + number;
+    note.tabIndex = -1;
+    link.href = url;
+    note.append(link);
+    list.append(note);
+  });
+  block.append(list);
+  return block;
+}
+
+const paragraphs = chapter.body.map(({spans, refs}, index) => {
+  let length = 0;
+  const runs = spans.map(({text, type}) => {
+    const start = length;
+    const letters = Array.from(text);
+    length += letters.length;
+    return {letters, type, start, end:length};
+  });
+  return {runs, refs, length, index, letters:runs.flatMap(run => run.letters)};
+});
+
+function fillParagraph(node, paragraph, start, end) {
+  const children = [];
+  for (const run of paragraph.runs) {
+    if (run.start >= end || run.end <= start) continue;
+    const text = run.letters.slice(Math.max(0, start - run.start), end - run.start).join('');
+    children.push(run.type === 'source' ? element('strong', 'quote', text) : document.createTextNode(text));
+  }
+  node.replaceChildren(...children);
+  if (end === paragraph.length) {
+    for (const number of paragraph.refs) citation(node, number);
+  }
+}
+
+function paper(number) {
+  const sheet = element('article', 'paper ' + (number % 2 ? 'odd' : 'even'));
+  sheet.setAttribute('aria-label', '第 ' + number + ' 页');
+  const running = element('div', 'running');
+  running.append(element('span', '', '宛陵录讲记'), element('span', '', '第一讲'));
+  const contents = element('div', 'contents');
+  sheet.append(running, contents, element('span', 'folio', String(number)));
+  return {sheet, contents};
+}
+
+function paginate() {
+  const p = settings();
+  const values = {
+    w:p.w, h:p.h, inner:p.inner, outer:p.outer, top:p.top, bottom:p.bottom,
+    size:p.size, lead:p.lead, gap:p.gap, title:p.title, 'note-size':p.note,
+    'source-font':'var(--kai)', 'body-font':'var(--' + p.family + ')',
+    'quote-color':preset === 'desk' ? 'var(--ink)' : 'var(--red)'
+  };
+  for (const [key, value] of Object.entries(values)) {
+    document.documentElement.style.setProperty('--' + key, value);
+  }
+
+  const pages = [];
+  let page = paper(1);
+  measure.append(page.sheet);
+  page.contents.append(opening());
+
+  function turnPage() {
+    pages.push(page.sheet);
+    page = paper(pages.length + 1);
+    measure.replaceChildren(page.sheet);
+  }
+
+  function fits(node) {
+    return node.getBoundingClientRect().bottom <= page.contents.getBoundingClientRect().bottom - 0.5;
+  }
+
+  const line = p.lead * 96 / 72;
+  for (const paragraph of paragraphs) {
+    let offset = 0;
+    while (offset < paragraph.length) {
+      const fragment = element('p', offset ? 'bodyp continued' : 'bodyp');
+      fragment.dataset.paragraph = paragraph.index + 1;
+      page.contents.append(fragment);
+      fillParagraph(fragment, paragraph, offset, paragraph.length);
+      if (fits(fragment)) break;
+
+      // Find the longest prefix that fits in the current page.
+      let low = offset;
+      let high = paragraph.length - 1;
+      while (low < high) {
+        const mid = Math.ceil((low + high) / 2);
+        fillParagraph(fragment, paragraph, offset, mid);
+        if (fits(fragment)) low = mid;
+        else high = mid - 1;
+      }
+
+      // Leave two lines on each side of a page break where possible.
+      const available = page.contents.getBoundingClientRect().bottom - fragment.getBoundingClientRect().top;
+      if (page.contents.children.length > 1 && (low === offset || available < 2 * line - 0.5)) {
+        fragment.remove();
+        turnPage();
+        continue;
+      }
+
+      const following = element('p', 'bodyp continued');
+      fragment.after(following);
+      fillParagraph(following, paragraph, low, paragraph.length);
+      if (following.getBoundingClientRect().height < 1.5 * line && available >= 3 * line) {
+        let start = offset + 1;
+        let end = low;
+        const limit = fragment.getBoundingClientRect().top + available - line - 0.5;
+        while (start < end) {
+          const mid = Math.ceil((start + end) / 2);
+          fillParagraph(fragment, paragraph, offset, mid);
+          if (fragment.getBoundingClientRect().bottom <= limit) start = mid;
+          else end = mid - 1;
+        }
+        low = start;
+      }
+      following.remove();
+      while (low > offset + 1 && /^[，。；：、！？）】》」』”’…]/u.test(paragraph.letters[low])) low--;
+      low = Math.max(offset + 1, low);
+      fillParagraph(fragment, paragraph, offset, low);
+      offset = low;
+      turnPage();
+    }
+  }
+
+  const references = notes();
+  page.contents.append(references);
+  if (!fits(references)) {
+    references.remove();
+    turnPage();
+    page.contents.append(references);
+  }
+  pages.push(page.sheet);
+  frames = pages.map(sheet => {
+    const frame = element('div', 'page-frame');
+    frame.append(sheet);
+    return frame;
+  });
+  preview.replaceChildren(...frames);
+  pageSelect.replaceChildren(...frames.map((_, index) => {
+    const option = element('option', '', '第 ' + (index + 1) + ' 页');
+    option.value = index + 1;
+    return option;
+  }));
+  currentPage = Math.min(currentPage, frames.length);
+  showPages();
+}
+
+function showPages() {
+  if (!frames.length) return;
+  const p = settings();
+  const facing = mode === 'spread' || (mode === null && !small.matches);
+  const first = facing && currentPage > 1 ? currentPage - currentPage % 2 : currentPage;
+  const last = facing && first > 1 ? Math.min(first + 1, frames.length) : first;
+  const count = last - first + 1;
+  const available = preview.clientWidth - 2 * parseFloat(getComputedStyle(preview).paddingLeft);
+  const scale = Math.min(1, available / (count * p.w * 96 / 25.4));
+  preview.style.setProperty('--scale', scale);
+  preview.classList.toggle('dual', count === 2);
+  frames.forEach((frame, index) => { frame.hidden = index + 1 < first || index + 1 > last; });
+  spread.setAttribute('aria-pressed', String(facing));
+  single.setAttribute('aria-pressed', String(!facing));
+  previous.disabled = first === 1;
+  next.disabled = last === frames.length;
+  previous.onclick = () => goTo(first - 1);
+  next.onclick = () => goTo(last + 1);
+  pageSelect.value = currentPage;
+  const range = first === last ? String(first) : first + '–' + last;
+  document.querySelector('#page-count').textContent = range + ' / ' + frames.length + ' 页';
+}
+
+function goTo(number) {
+  currentPage = number;
+  showPages();
+}
+
+function updateControls() {
+  const p = settings();
+  bodyFamily.value = p.family;
+  fontSize.value = p.size;
+  lineHeight.min = Math.max(13, p.size + 2);
+  lineHeight.value = p.lead;
+  document.querySelector('#size-value').textContent = p.size + ' pt';
+  document.querySelector('#lead-value').textContent = p.lead + ' pt';
+  fontSize.setAttribute('aria-valuetext', p.size + ' 点');
+  lineHeight.setAttribute('aria-valuetext', p.lead + ' 点');
+  document.querySelector('#metrics').innerHTML = [
+    ['成品','170 × 228 mm'], ['正文',familyName[p.family] + ' ' + p.size + ' pt'],
+    ['原典','楷体 15 pt'], ['正文行距',p.lead + ' pt'], ['原典行距','24 pt'],
+    ['段后',p.gap + ' pt'], ['版心','133 × 185 mm'],
+    ['订口 / 外口','20 / 17 mm'], ['天头 / 地脚','21 / 22 mm']
+  ].map(([key, value]) => '<dt>' + key + '</dt><dd>' + value + '</dd>').join('');
+  document.querySelectorAll('[data-id]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.id === preset));
+  });
+}
+
+function refresh() {
+  updateControls();
+  cancelAnimationFrame(pendingLayout);
+  pendingLayout = requestAnimationFrame(paginate);
+}
+
+function changeSettings(changes) {
+  const p = {...settings(), ...changes};
+  tuning[preset] = {family:p.family, size:p.size, lead:Math.max(p.lead, p.size + 2)};
+  refresh();
+}
+
+bodyFamily.addEventListener('change', () => changeSettings({family:bodyFamily.value}));
+fontSize.addEventListener('input', () => changeSettings({size:Number(fontSize.value)}));
+lineHeight.addEventListener('input', () => changeSettings({lead:Number(lineHeight.value)}));
+document.querySelector('#reset').addEventListener('click', () => { delete tuning[preset]; refresh(); });
+document.querySelectorAll('[data-id]').forEach(button => button.addEventListener('click', () => {
+  preset = button.dataset.id;
+  refresh();
+}));
+spread.addEventListener('click', () => { mode = 'spread'; showPages(); });
+single.addEventListener('click', () => { mode = 'single'; showPages(); });
+pageSelect.addEventListener('change', () => goTo(Number(pageSelect.value)));
+preview.addEventListener('click', event => {
+  const citation = event.target.closest('.citation');
+  if (!citation) return;
+  const target = document.getElementById(citation.hash.slice(1));
+  const index = frames.indexOf(target?.closest('.page-frame'));
+  if (index < 0) return;
+  event.preventDefault();
+  goTo(index + 1);
+  target.focus();
+});
+document.querySelector('#print').addEventListener('click', () => window.print());
+new ResizeObserver(showPages).observe(preview);
+small.addEventListener('change', showPages);
+addEventListener('beforeprint', () => {
+  cancelAnimationFrame(pendingLayout);
+  paginate();
+});
+refresh();
+document.fonts.ready.then(refresh);
+</script>
+</body>
+</html>

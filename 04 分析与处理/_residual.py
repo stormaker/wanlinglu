@@ -16,7 +16,9 @@ import re, sys, json, difflib
 from pathlib import Path
 from collections import Counter
 
-ROOT = Path('/Volumes/Docs/IO/黄檗祖师_宛陵录 AI校对')
+from _align_dump import TIMED_PREFIX, resolve_asr_path
+
+ROOT = Path(__file__).resolve().parents[1]
 ASR_DIR = ROOT / '02 语音稿'
 GOLD_DIR = ROOT / '03 精校稿'
 OUT_DIR = ROOT / '04 分析与处理'
@@ -27,6 +29,7 @@ from asr_proofread import apply_rules as apply_proofread_rules
 PUNCT = r'[。，、；：？！“”‘’「」『』（）()【】《》〈〉—…·"\']'
 
 def normalize(text: str) -> str:
+    text = TIMED_PREFIX.sub('', text)
     text = re.sub(r'^黄檗祖师.*\n.*\n', '', text)
     text = re.sub(r'发言人\s*\d+\s*\d+:\d+', '', text)
     text = re.sub(r'\d+:\d+:\d+', '', text)
@@ -44,9 +47,7 @@ def apply_rules(text, rules):
     return revised, sum(stats.values())
 
 def load_pair(n):
-    ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.txt'
-    if not ap.exists():
-        ap = ASR_DIR / f'黄檗祖师_宛陵录_{n}_语音稿.md'
+    ap = resolve_asr_path(ASR_DIR, n)
     asr = ap.read_text(encoding='utf-8')
     gp = GOLD_DIR / f'黄檗祖师_宛陵录_{n}_精校稿.txt'
     if not gp.exists():
