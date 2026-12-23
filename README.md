@@ -2,6 +2,8 @@
 
 > **当前状态（2026-11-26）**　《宛陵录》L1–35 人工精校齐备，末讲反馈已回流，讲记至 L35 圆满完结。当前词典 **v6.32（7397 条）**，校对器 **v1.18**。
 
+**下载全 35 讲书籍（PDF 342 页 / EPUB）**：[CNB Release](https://cnb.cool/stormaker/Wanling_Record_AI_proofreading/-/releases/tag/v1.0.0) · [GitHub Release](https://github.com/stormaker/wanlinglu/releases/tag/v1.0.0)　**仓库**：[CNB](https://cnb.cool/stormaker/Wanling_Record_AI_proofreading) · [GitHub 镜像](https://github.com/stormaker/wanlinglu)
+
 L35 审阅 430 个差分块，新增 156 条规则，排除 252 项，保留 22 项规则候选待核。L35 字符拟合相似度 81.36% → 90.76%，残差 639 → 390，高置信残差 163 → 59。L1–34 输出逐字一致，501 个 L35 时间段原样保留。测试 109 项通过、4 项既有跳过，另有 9 个子测试通过。
 
 [L35 人工精校稿](03%20精校稿/黄檗祖师_宛陵录_35_精校稿.md) · [完结报告](04%20分析与处理/L35处理报告_v6.32.md) · [全量回归指标](04%20分析与处理/L35_v6.32回归指标.json) · [逐项决策](04%20分析与处理/L35_规则学习决策.tsv)
