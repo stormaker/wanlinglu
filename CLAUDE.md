@@ -2,6 +2,8 @@
 
 L1–35 人工精校齐备，L35 回流完成，讲记圆满完结。当前词典 v6.32（7397 条），校对器 v1.18。 [完结报告](04%20分析与处理/L35处理报告_v6.32.md)
 
+文档分工：`README.md` 是面向读者的项目介绍（阅读、下载、目录），不写工程细节。校对流程、指标、词典版本和进度写入 `工程说明.md`。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## 项目性质
